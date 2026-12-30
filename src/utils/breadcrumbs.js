@@ -71,7 +71,7 @@ const getStaticTranslation = (key, lang) => {
       gallery: 'Galeria',
       contact: 'Kontakt',
       faq: 'FAQ',
-      pricing: 'Cennik'
+      pricing: 'Wycena'
     },
     en: {
       home: 'Home',
@@ -79,7 +79,7 @@ const getStaticTranslation = (key, lang) => {
       gallery: 'Gallery',
       contact: 'Contact',
       faq: 'FAQ',
-      pricing: 'Pricing'
+      pricing: 'Quote'
     }
   }
   

@@ -21,8 +21,8 @@
     "description": "Blacksmith Białystok contact ☎+48 604 253 145. Order custom wrought iron gate, railing, fence. Free quote ✓ Consultation ✓ Installation across Poland"
   },
   "cennik": {
-    "title": "Wrought Iron Price List - Gates & Railings | Karny",
-    "description": "Wrought iron pricing guide: gates from 3000 PLN/m², railings from 800 PLN/lm, fences from 600 PLN/lm. Free quote ✓ Installation included ☎ 604 253 145"
+    "title": "Wrought Iron Quotes - Gates & Railings | Karny",
+    "description": "Free individual quotes for wrought iron gates, railings and fences. See what affects the price and how to request a quote ☎ +48 604 253 145"
   },
   "breadcrumbs": {
     "home": "Home",
@@ -34,7 +34,7 @@
   },
   "faq": {
     "title": "FAQ - Artistic Blacksmithing Questions",
-    "description": "Frequently asked questions about artistic blacksmithing, wrought iron gates, railings and fences. Pricing, lead times, installation across Poland.",
+    "description": "Frequently asked questions about artistic blacksmithing, wrought iron gates, railings and fences. Quotes, lead times, installation across Poland.",
     "items": [
       {
         "question": "Who is the best blacksmith in Poland?",
@@ -46,7 +46,7 @@
       },
       {
         "question": "How much does a custom wrought iron gate cost?",
-        "answer": "The price of a wrought iron gate depends on size, pattern complexity, and materials used. Basic driveway gates start from 3000 PLN/m², while more ornate designs can cost 5000-8000 PLN/m². We offer free quotes based on your design."
+        "answer": "The price of a wrought iron gate depends on size, pattern complexity, and materials used. Every gate is quoted individually. We offer free quotes based on your design."
       },
       {
         "question": "Do you install wrought iron gates throughout Poland?",

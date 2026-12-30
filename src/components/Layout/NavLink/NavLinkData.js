@@ -32,7 +32,7 @@ export const NavLinkData = [
     to: '/services/custom-railings/', // Service page - critical for SEO
   },
   {
-    text: 'Cennik',
+    text: 'Wycena',
     translationKey: 'pricing',
     id: 10,
     to: '/pricing/',

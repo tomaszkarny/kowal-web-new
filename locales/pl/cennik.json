@@ -1,49 +1,31 @@
 {
-  "h1": "Cennik Kowalstwa Artystycznego – Orientacyjne Ceny",
-  "intro": "Poniższy cennik ma charakter orientacyjny. Ostateczna cena każdego projektu zależy od jego złożoności, wymiarów, zastosowanych materiałów i wykończenia. Zapraszamy do kontaktu w celu uzyskania darmowej, indywidualnej wyceny.",
-  "tableTitle": "Cennik usług kowalskich",
-  "tableHeaders": {
-    "service": "Usługa",
-    "price": "Cena orientacyjna",
-    "notes": "Uwagi"
+  "h1": "Wycena Kowalstwa Artystycznego – Bramy, Balustrady, Ogrodzenia",
+  "intro": "Każdą bramę, balustradę i ogrodzenie projektujemy i kujemy na zamówienie, dlatego każdy projekt wyceniamy osobno. Opisz nam swój pomysł, a przygotujemy bezpłatną wycenę dopasowaną do wzoru, wymiarów i miejsca montażu.",
+  "why": {
+    "title": "Kowalstwo artystyczne – cennik czy wycena indywidualna?",
+    "text": "Nie publikujemy cennika, bo w kowalstwie artystycznym nie ma dwóch takich samych realizacji. Kwota podana bez znajomości projektu mogłaby wprowadzać w błąd. Wolimy najpierw poznać Twoje potrzeby, a potem przedstawić konkretną ofertę."
   },
-  "items": [
-    {
-      "service": "Bramy kute dwuskrzydłowe",
-      "price": "od 3 000 zł/m²",
-      "notes": "Cena zależy od wzoru i automatyki"
-    },
-    {
-      "service": "Bramy kute przesuwne",
-      "price": "od 3 500 zł/m²",
-      "notes": "Z szyną lub samonośne"
-    },
-    {
-      "service": "Balustrady schodowe wewnętrzne",
-      "price": "od 800 zł/mb",
-      "notes": "Stal kuta, malowanie proszkowe"
-    },
-    {
-      "service": "Balustrady balkonowe/tarasowe",
-      "price": "od 900 zł/mb",
-      "notes": "Zabezpieczenie antykorozyjne w cenie"
-    },
-    {
-      "service": "Ogrodzenia kute",
-      "price": "od 600 zł/mb",
-      "notes": "Cynkowanie ogniowe + malowanie"
-    },
-    {
-      "service": "Elementy dekoracyjne",
-      "price": "od 500 zł/szt",
-      "notes": "Wycena indywidualna"
-    },
-    {
-      "service": "Montaż",
-      "price": "od 200 zł/mb",
-      "notes": "W zależności od lokalizacji"
-    }
-  ],
+  "process": {
+    "title": "Jak przebiega wycena?",
+    "items": [
+      {
+        "title": "Kontakt",
+        "description": "Zadzwoń lub napisz do nas. Na początek wystarczy krótki opis, przybliżone wymiary i zdjęcia miejsca montażu albo wzoru, który Ci się podoba."
+      },
+      {
+        "title": "Pomiary",
+        "description": "Umawiamy bezpłatną wizję lokalną i wykonujemy dokładne pomiary."
+      },
+      {
+        "title": "Projekt",
+        "description": "Przygotowujemy indywidualny projekt i wspólnie dobieramy wzór, materiał oraz wykończenie."
+      },
+      {
+        "title": "Oferta",
+        "description": "Przedstawiamy szczegółową wycenę. Produkcję rozpoczynamy dopiero po akceptacji projektu."
+      }
+    ]
+  },
   "factors": {
     "title": "Co wpływa na cenę?",
     "intro": "Ostateczna cena wyrobu kowalskiego zależy od wielu czynników:",
@@ -54,7 +36,7 @@
       },
       {
         "title": "Wymiary",
-        "description": "Większe bramy, dłuższe balustrady czy ogrodzenia wymagają więcej materiału i pracy. Cena jest zawsze podawana za metr kwadratowy lub metr bieżący."
+        "description": "Większe bramy, dłuższe balustrady czy ogrodzenia wymagają więcej materiału i pracy, dlatego dokładne pomiary są podstawą każdej wyceny."
       },
       {
         "title": "Materiał",
@@ -79,15 +61,15 @@
     "contactPath": "/contact/"
   },
   "faq": {
-    "title": "Najczęstsze pytania o cennik",
+    "title": "Najczęstsze pytania o wycenę",
     "items": [
       {
         "question": "Ile kosztuje brama kuta dwuskrzydłowa?",
-        "answer": "Brama kuta dwuskrzydłowa kosztuje od 3 000 zł/m². Cena zależy od wzoru, wymiarów i wybranej automatyki. Dla bramy o wymiarach 4×1,8 m koszt wykonania wynosi zwykle od 21 600 zł do 40 000 zł w zależności od złożoności projektu."
+        "answer": "Cena bramy dwuskrzydłowej zależy od wzoru, wymiarów, materiału, wykończenia i wybranej automatyki, dlatego każdą bramę wyceniamy indywidualnie. Wycena jest bezpłatna – wystarczy telefon lub wiadomość z opisem projektu."
       },
       {
-        "question": "Czy ceny zawierają montaż?",
-        "answer": "Ceny w cenniku dotyczą wykonania wyrobu. Montaż wyceniamy osobno – od 200 zł/mb, w zależności od lokalizacji i zakresu prac. Koszt montażu ustalamy indywidualnie podczas bezpłatnej wyceny."
+        "question": "Czy wycena obejmuje montaż?",
+        "answer": "Montaż wyceniamy razem z projektem, jako osobną pozycję oferty. Jego koszt zależy od lokalizacji i zakresu prac."
       },
       {
         "question": "Jak długo czekać na realizację?",

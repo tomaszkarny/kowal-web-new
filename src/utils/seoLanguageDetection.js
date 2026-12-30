@@ -59,7 +59,7 @@ export const getSEOTranslations = (language, pageType) => {
       },
       faq: {
         title: 'FAQ - Artistic Blacksmithing Questions',
-        description: 'Frequently asked questions about artistic blacksmithing, wrought iron gates, railings and fences. Pricing, lead times, installation across Poland.'
+        description: 'Frequently asked questions about artistic blacksmithing, wrought iron gates, railings and fences. Quotes, lead times, installation across Poland.'
       }
     },
     pl: {
@@ -83,7 +83,7 @@ export const getSEOTranslations = (language, pageType) => {
       },
       faq: {
         title: 'FAQ - Pytania o Kowalstwo Artystyczne',
-        description: 'Najczęściej zadawane pytania o kowalstwo artystyczne, bramy kute, balustrady i ogrodzenia. Cennik, terminy realizacji, montaż w całej Polsce.'
+        description: 'Najczęściej zadawane pytania o kowalstwo artystyczne, bramy kute, balustrady i ogrodzenia. Wycena, terminy realizacji, montaż w całej Polsce.'
       }
     }
   };

@@ -97,7 +97,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: 'Ile kosztują bramy kute widoczne w galerii?',
-        answer: `Ceny bram kutych prezentowanych w galerii zaczynają się od około 3000 zł/m² i zależą od stopnia złożoności wzoru, wymiarów oraz zastosowanych materiałów. Każdy projekt wyceniamy indywidualnie — oferujemy bezpłatną wycenę. Zadzwoń pod numer ${PHONE_NUMBER_FORMATTED}, aby omówić szczegóły i otrzymać dokładną ofertę.`,
+        answer: `Ceny bram kutych prezentowanych w galerii zależą od stopnia złożoności wzoru, wymiarów oraz zastosowanych materiałów. Każdy projekt wyceniamy indywidualnie — oferujemy bezpłatną wycenę. Zadzwoń pod numer ${PHONE_NUMBER_FORMATTED}, aby omówić szczegóły i otrzymać dokładną ofertę.`,
       },
       {
         question: 'Jak długo trwa wykonanie bramy lub balustrady na zamówienie?',
@@ -212,7 +212,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: 'How much do the wrought iron gates shown in the gallery cost?',
-        answer: `Prices for wrought iron gates featured in the gallery start from approximately 3000 PLN/m² and depend on the complexity of the design, dimensions, and materials used. Each project is individually quoted — we offer free estimates. Call ${PHONE_NUMBER_FORMATTED} to discuss the details and receive an accurate offer.`,
+        answer: `Prices for wrought iron gates featured in the gallery depend on the complexity of the design, dimensions, and materials used. Each project is individually quoted — we offer free estimates. Call ${PHONE_NUMBER_FORMATTED} to discuss the details and receive an accurate offer.`,
       },
       {
         question: 'How long does it take to make a custom gate or railing?',

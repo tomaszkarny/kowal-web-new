@@ -1,49 +1,31 @@
 {
-  "h1": "Artistic Blacksmithing Pricing – Estimated Costs",
-  "intro": "The following price list is for guidance only. The final price of each project depends on its complexity, dimensions, materials used and finish. Contact us for a free, individual quote.",
-  "tableTitle": "Blacksmithing services price list",
-  "tableHeaders": {
-    "service": "Service",
-    "price": "Estimated price",
-    "notes": "Notes"
+  "h1": "Wrought Iron Quotes – Tailored to Every Project",
+  "intro": "Every gate, railing and fence is designed and forged to order, so we quote each project individually. Tell us about your idea and we will prepare a free quote tailored to the design, dimensions and installation site.",
+  "why": {
+    "title": "Why we quote individually instead of using a price list",
+    "text": "We do not publish a price list because no two artistic blacksmithing projects are the same. A figure given without knowing the project could be misleading. We prefer to understand your needs first and then present a specific offer."
   },
-  "items": [
-    {
-      "service": "Double-leaf wrought iron gates",
-      "price": "from 3,000 PLN/m²",
-      "notes": "Price depends on pattern and automation"
-    },
-    {
-      "service": "Sliding wrought iron gates",
-      "price": "from 3,500 PLN/m²",
-      "notes": "Rail-guided or cantilever"
-    },
-    {
-      "service": "Interior stair railings",
-      "price": "from 800 PLN/lm",
-      "notes": "Wrought steel, powder coated"
-    },
-    {
-      "service": "Balcony/terrace railings",
-      "price": "from 900 PLN/lm",
-      "notes": "Anti-corrosion protection included"
-    },
-    {
-      "service": "Wrought iron fences",
-      "price": "from 600 PLN/lm",
-      "notes": "Hot-dip galvanizing + painting"
-    },
-    {
-      "service": "Decorative elements",
-      "price": "from 500 PLN/piece",
-      "notes": "Individual quote"
-    },
-    {
-      "service": "Installation",
-      "price": "from 200 PLN/lm",
-      "notes": "Depending on location"
-    }
-  ],
+  "process": {
+    "title": "How does the quote process work?",
+    "items": [
+      {
+        "title": "Contact",
+        "description": "Call or write to us. A short description, approximate dimensions and photos of the installation site or a design you like are enough to start."
+      },
+      {
+        "title": "Measurements",
+        "description": "We arrange a free on-site visit and take precise measurements."
+      },
+      {
+        "title": "Design",
+        "description": "We prepare an individual design and choose the pattern, material and finish together with you."
+      },
+      {
+        "title": "Offer",
+        "description": "We present a detailed quote. Production starts only after you approve the design."
+      }
+    ]
+  },
   "factors": {
     "title": "What affects the price?",
     "intro": "The final price of a blacksmith product depends on many factors:",
@@ -54,7 +36,7 @@
       },
       {
         "title": "Dimensions",
-        "description": "Larger gates, longer railings or fences require more material and labour. Prices are always quoted per square metre or per linear metre."
+        "description": "Larger gates, longer railings or fences require more material and labour, which is why precise measurements are the basis of every quote."
       },
       {
         "title": "Material",
@@ -79,15 +61,15 @@
     "contactPath": "/en/contact/"
   },
   "faq": {
-    "title": "Frequently asked questions about pricing",
+    "title": "Frequently asked questions about quotes",
     "items": [
       {
         "question": "How much does a double-leaf wrought iron gate cost?",
-        "answer": "A double-leaf wrought iron gate costs from 3,000 PLN/m². The price depends on the pattern, dimensions and chosen automation. For a gate measuring 4×1.8 m, the manufacturing cost is usually between 21,600 PLN and 40,000 PLN depending on project complexity."
+        "answer": "The price of a double-leaf gate depends on the pattern, dimensions, material, finish and chosen automation, so we quote every gate individually. The quote is free – just call or send us a description of your project."
       },
       {
-        "question": "Do prices include installation?",
-        "answer": "Prices in the price list cover manufacturing only. Installation is quoted separately – from 200 PLN/lm, depending on location and scope of work. We determine installation costs individually during a free quote."
+        "question": "Does the quote include installation?",
+        "answer": "We quote installation together with the project, as a separate item in the offer. Its cost depends on the location and scope of work."
       },
       {
         "question": "How long does it take to complete an order?",

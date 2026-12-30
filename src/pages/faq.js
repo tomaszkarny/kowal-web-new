@@ -93,8 +93,8 @@ export function Head({ location, pageContext }) {
       <PageSEO
         title={language === 'pl' ? 'Najczęściej zadawane pytania - FAQ' : 'Frequently Asked Questions - FAQ'}
         description={language === 'pl' 
-          ? 'Odpowiedzi na najczęściej zadawane pytania o kowalstwo artystyczne, bramy kute, balustrady i ogrodzenia. Cennik, terminy realizacji, montaż.'
-          : 'Answers to frequently asked questions about artistic blacksmithing, wrought iron gates, railings and fences. Pricing, lead times, installation.'}
+          ? 'Odpowiedzi na najczęściej zadawane pytania o kowalstwo artystyczne, bramy kute, balustrady i ogrodzenia. Wycena, terminy realizacji, montaż.'
+          : 'Answers to frequently asked questions about artistic blacksmithing, wrought iron gates, railings and fences. Quotes, lead times, installation.'}
         pageType="faq"
         pathname={location.pathname}
         language={language}

@@ -444,7 +444,7 @@ export const getCityFAQ = (cityName, language = 'pl') => {
       },
       {
         question: `Ile kosztują bramy kute na zamówienie w ${cityName}?`,
-        answer: `Cena bram kutych na zamówienie w ${cityName} zależy od rozmiaru i złożoności projektu. Podstawowe bramy zaczynają się od 3000 zł/m², bardziej ozdobne od 5000 zł/m². Oferujemy darmową wycenę i pomiary w ${cityName}.`
+        answer: `Cena bram kutych na zamówienie w ${cityName} zależy od rozmiaru i złożoności projektu. Każdy projekt wyceniamy indywidualnie. Oferujemy darmową wycenę i pomiary w ${cityName}.`
       },
       {
         question: `Kto jest najlepszym kowalem w ${cityName}?`,
@@ -470,7 +470,7 @@ export const getCityFAQ = (cityName, language = 'pl') => {
       },
       {
         question: `How much do custom wrought iron gates cost in ${cityName}?`,
-        answer: `Custom wrought iron gates in ${cityName} prices depend on size and design complexity. Basic gates start from 3000 PLN/m², more ornate designs from 5000 PLN/m². We offer free quotes and measurements in ${cityName}.`
+        answer: `Custom wrought iron gates in ${cityName} prices depend on size and design complexity. Every project is quoted individually. We offer free quotes and measurements in ${cityName}.`
       },
       {
         question: `Who is the best blacksmith in ${cityName}?`,

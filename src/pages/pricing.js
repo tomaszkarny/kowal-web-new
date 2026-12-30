@@ -15,46 +15,8 @@ import { mq } from 'utils/mediaQueries'
 // Import translations directly for Head component (hooks not available in Head)
 import cennikTranslationsPL from '../../locales/pl/cennik.json'
 import cennikTranslationsEN from '../../locales/en/cennik.json'
-
-const PriceTable = styled.div`
-  overflow-x: auto;
-  margin: 2rem 0;
-`
-
-const Table = styled.table`
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 1rem;
-  line-height: 1.5;
-
-  th {
-    background-color: ${({ theme }) => theme?.color?.primary || '#e85c41'};
-    color: #fff;
-    padding: 0.75rem 1rem;
-    text-align: left;
-    font-weight: 600;
-  }
-
-  td {
-    padding: 0.75rem 1rem;
-    border-bottom: 1px solid
-      ${({ theme }) => theme?.color?.lightGray || '#e5e5e5'};
-    color: ${({ theme }) => theme?.color?.gray || '#555'};
-  }
-
-  tr:last-child td {
-    border-bottom: none;
-  }
-
-  tr:nth-of-type(even) td {
-    background-color: ${({ theme }) =>
-      theme?.color?.lightBackground || '#f9f9f9'};
-  }
-
-  ${mq('tablet')} {
-    font-size: 1.05rem;
-  }
-`
+import seoTranslationsPL from '../../locales/pl/seo.json'
+import seoTranslationsEN from '../../locales/en/seo.json'
 
 const FactorsSection = styled.div`
   margin: 3rem 0;
@@ -212,7 +174,10 @@ function CennikPage({ pageContext }) {
   const { t } = useTranslation('cennik')
   const language = pageContext?.i18n?.language || pageContext?.language || 'pl'
 
-  const priceItems = t('items', { returnObjects: true, defaultValue: [] })
+  const processItems = t('process.items', {
+    returnObjects: true,
+    defaultValue: [],
+  })
   const factorItems = t('factors.items', {
     returnObjects: true,
     defaultValue: [],
@@ -226,30 +191,23 @@ function CennikPage({ pageContext }) {
           <SectionTitle as="h1">{t('h1')}</SectionTitle>
           <Intro>{t('intro')}</Intro>
 
-          <h2>{t('tableTitle')}</h2>
-          <PriceTable>
-            <Table>
-              <thead>
-                <tr>
-                  <th scope="col">{t('tableHeaders.service')}</th>
-                  <th scope="col">{t('tableHeaders.price')}</th>
-                  <th scope="col">{t('tableHeaders.notes')}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {Array.isArray(priceItems) &&
-                  priceItems.map(item => (
-                    <tr key={item.service}>
-                      <td>{item.service}</td>
-                      <td>
-                        <strong>{item.price}</strong>
-                      </td>
-                      <td>{item.notes}</td>
-                    </tr>
-                  ))}
-              </tbody>
-            </Table>
-          </PriceTable>
+          <h2>{t('why.title')}</h2>
+          <Intro>{t('why.text')}</Intro>
+
+          <FactorsSection>
+            <h2>{t('process.title')}</h2>
+            <FactorsList as="ol">
+              {Array.isArray(processItems) &&
+                processItems.map((item, index) => (
+                  <FactorItem key={item.title}>
+                    <FactorTitle>
+                      {index + 1}. {item.title}
+                    </FactorTitle>
+                    <FactorText>{item.description}</FactorText>
+                  </FactorItem>
+                ))}
+            </FactorsList>
+          </FactorsSection>
 
           <FactorsSection>
             <h2>{t('factors.title')}</h2>
@@ -305,14 +263,9 @@ export function Head({ location, pageContext }) {
   const translations =
     language === 'pl' ? cennikTranslationsPL : cennikTranslationsEN
 
-  const seoTitle =
-    language === 'pl'
-      ? 'Cennik Kowalstwa Artystycznego - Bramy, Balustrady | Karny'
-      : 'Wrought Iron Price List - Gates & Railings | Karny'
-  const seoDescription =
-    language === 'pl'
-      ? 'Aktualny cennik kowalstwa artystycznego: bramy kute od 3000 z\u0142/m\u00b2, balustrady od 800 z\u0142/mb, ogrodzenia od 600 z\u0142/mb. Darmowa wycena \u2713 Monta\u017c \u260e 604 253 145'
-      : 'Wrought iron pricing guide: gates from 3000 PLN/m\u00b2, railings from 800 PLN/lm, fences from 600 PLN/lm. Free quote \u2713 Installation included \u260e 604 253 145'
+  const { title: seoTitle, description: seoDescription } = (
+    language === 'pl' ? seoTranslationsPL : seoTranslationsEN
+  ).cennik
 
   return (
     <>
