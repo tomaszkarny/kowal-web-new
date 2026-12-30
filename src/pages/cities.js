@@ -7,10 +7,12 @@ import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
 import { CitiesIndex } from 'components/Cities/CitiesIndex'
 
 import { WEBSITE_URL } from 'consts/contactDetails'
+import { buildLanguagePath } from 'consts/languageConfig'
 import citiesData from 'data/cities'
+import cityCalculatorUtils from 'utils/cityDistanceCalculator'
 import { getCityPath } from 'utils/cityUtils'
 
-const cities = citiesData.CITIES || citiesData.default || citiesData
+const cities = cityCalculatorUtils.processAllCities(citiesData.CITIES)
 
 function CitiesPage() {
   return (
@@ -83,14 +85,14 @@ export function Head({ location, pageContext }) {
             "itemListElement": cities.map((city, index) => ({
               "@type": "ListItem",
               "position": index + 1,
-              "url": `${WEBSITE_URL}${getCityPath(city)}`,
+              "url": `${WEBSITE_URL}${buildLanguagePath(getCityPath(city), language)}`,
               "name": city.name[language],
               "item": {
                 "@type": "City",
                 "name": city.name[language],
                 "description": language === 'pl' 
-                  ? `Profesjonalne usługi kowalskie w ${city.name[language]}, ${city.region[language]}. ${city.distance}km od naszego warsztatu.`
-                  : `Professional blacksmithing services in ${city.name[language]}, ${city.region[language]}. ${city.distance}km from our workshop.`,
+                  ? `Bramy, balustrady i ogrodzenia kute w ${city.nameIn.pl} (${city.region.pl}). Ok. ${city.distance} km od naszego warsztatu.`
+                  : `Wrought iron gates, railings and fences in ${city.nameIn.en} (${city.region.en}). About ${city.distance} km from our workshop.`,
                 "geo": {
                   "@type": "GeoCoordinates",
                   "latitude": city.coordinates.lat,

@@ -21,27 +21,12 @@ import {
   BusinessHours,
   HoursTitle,
   HoursGrid,
-  EmergencyInfo,
 } from './CityContact.styles'
 
-export function CityContact({ city, templateData, pathname }) {
+export function CityContact({ pathname }) {
   const { t } = useTranslation('cities')
   const actualLanguage = useActualLanguage(pathname)
-
-  const title = t('cityPage.contact.title', templateData)
-  const subtitle = t('cityPage.contact.subtitle')
-
-  // Get real contact information
   const napInfo = getNapInfo(actualLanguage)
-
-  const contactInfo = {
-    workshop: t('cityPage.contact.info.workshop'),
-    workshopAddress: napInfo.address.full,
-    phone: napInfo.phoneFormatted,
-    serviceArea: t('cityPage.contact.info.serviceArea'),
-    travelTime: t('cityPage.contact.info.travelTime', templateData),
-    freeDelivery: t('cityPage.contact.info.freeDelivery', templateData),
-  }
 
   const handleContactClick = () => {
     const contactPath = buildLanguagePath('/contact/', actualLanguage)
@@ -51,12 +36,12 @@ export function CityContact({ city, templateData, pathname }) {
   return (
     <CitySection $bg={FORGE_COLORS.white} id="city-contact">
       <CityContainer>
-        <CityTitle $size="lg">{title}</CityTitle>
-        <CitySubtitle>{subtitle}</CitySubtitle>
+        <CityTitle>{t('cityPage.contact.title')}</CityTitle>
+        <CitySubtitle>{t('cityPage.contact.subtitle')}</CitySubtitle>
 
         <ContactGrid>
           <CityInfoBox>
-            <CityInfoTitle>{contactInfo.workshop}</CityInfoTitle>
+            <CityInfoTitle>{t('cityPage.contact.info.workshop')}</CityInfoTitle>
             <InfoItem>
               <strong>
                 {t('cityPage.contact.labels.address')}
@@ -67,7 +52,7 @@ export function CityContact({ city, templateData, pathname }) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {contactInfo.workshopAddress}
+                {napInfo.address.full}
               </a>
             </InfoItem>
             <InfoItem>
@@ -76,21 +61,16 @@ export function CityContact({ city, templateData, pathname }) {
               </strong>
               <br />
               <a href={`tel:${napInfo.phone.replace(/\s/g, '')}`}>
-                {contactInfo.phone}
+                {napInfo.phoneFormatted}
               </a>
             </InfoItem>
             <InfoItem>
-              <strong>{contactInfo.serviceArea}</strong>
+              <strong>
+                {t('cityPage.contact.labels.email')}
+              </strong>
               <br />
-              {city.name[actualLanguage]}{' '}
-              {t('cityPage.contact.labels.surroundings')}
+              <a href={`mailto:${napInfo.email}`}>{napInfo.email}</a>
             </InfoItem>
-            <InfoItem>{contactInfo.travelTime}</InfoItem>
-            {city.freeDelivery && (
-              <InfoItem style={{ color: FORGE_COLORS.success, fontWeight: '600' }}>
-                {t('cityPage.contact.freeTransport')}
-              </InfoItem>
-            )}
 
             <BusinessHours>
               <HoursTitle>
@@ -107,15 +87,6 @@ export function CityContact({ city, templateData, pathname }) {
                 <span>{t('cityPage.contact.businessHours.closed')}</span>
               </HoursGrid>
             </BusinessHours>
-
-            <EmergencyInfo>
-              <svg viewBox="0 0 24 24">
-                <path d="M10 3h4v2h-4V3m0 18h4v-2h-4v2m2-16c1.11 0 2 .89 2 2s-.89 2-2 2-2-.89-2-2 .89-2 2-2m0 4c1.11 0 2 .89 2 2s-.89 2-2 2-2-.89-2-2 .89-2 2-2m0 4c1.11 0 2 .89 2 2s-.89 2-2 2-2-.89-2-2 .89-2 2-2z" />
-              </svg>
-              <p>
-                {t('cityPage.contact.emergencyRepairs')}
-              </p>
-            </EmergencyInfo>
           </CityInfoBox>
 
           <CityCard>
@@ -123,7 +94,7 @@ export function CityContact({ city, templateData, pathname }) {
               {t('cityPage.contact.formSection.title')}
             </CityInfoTitle>
             <p style={{ color: FORGE_COLORS.textSecondary, marginBottom: '1.5rem' }}>
-              {t('cityPage.contact.formSection.description', templateData)}
+              {t('cityPage.contact.formSection.description')}
             </p>
             <CityCtaButton onClick={handleContactClick}>
               {t('cityPage.contact.formSection.buttonText')}

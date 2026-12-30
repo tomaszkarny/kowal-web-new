@@ -75,27 +75,3 @@ export const HoursGrid = styled.div`
     color: ${FORGE_COLORS.iron};
   }
 `
-
-export const EmergencyInfo = styled.div`
-  background: #fff3cd;
-  border: 1px solid #ffeaa7;
-  padding: 1rem;
-  border-radius: ${FORGE_RADIUS.tag};
-  margin-top: 1rem;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-
-  svg {
-    fill: ${FORGE_COLORS.ember};
-    width: 20px;
-    height: 20px;
-    flex-shrink: 0;
-  }
-
-  p {
-    margin: 0;
-    font-size: 0.9rem;
-    color: ${FORGE_COLORS.iron};
-  }
-`

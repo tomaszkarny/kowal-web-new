@@ -5,8 +5,10 @@
  * Includes city page generation and other build-time modifications.
  */
 
+const fs = require('fs')
 const path = require('path')
 const { CITIES } = require('./src/data/cities')
+const { getCityContent } = require('./src/data/cityContent')
 const { processCityData } = require('./src/utils/cityDistanceCalculator')
 
 // Simple example to demonstrate the file exists and is properly configured
@@ -21,6 +23,7 @@ const validateCityData = (city, reporter) => {
   // Check required fields
   if (!city.id) errors.push(`Missing id for city`)
   if (!city.name || !city.name.pl || !city.name.en) errors.push(`Missing name translations for city ${city.id}`)
+  if (!city.nameIn || !city.nameIn.pl || !city.nameIn.en) errors.push(`Missing nameIn forms for city ${city.id}`)
   if (!city.slug || !city.slug.pl || !city.slug.en) errors.push(`Missing slug translations for city ${city.id}`)
   if (!city.coordinates || typeof city.coordinates.lat !== 'number' || typeof city.coordinates.lng !== 'number') {
     errors.push(`Invalid coordinates for city ${city.id}`)
@@ -35,6 +38,27 @@ const validateCityData = (city, reporter) => {
   }
   
   return true
+}
+
+// Texts and photo paths for one city page. A gap stops the build, because
+// the alternative is publishing a city page without its content.
+const getCityPageContent = (city, language, reporter) => {
+  const content = getCityContent(city, language)
+  if (!content) {
+    reporter.panicOnBuild(`No ${language} texts for city ${city.id} in src/data/cityContent`)
+    return {}
+  }
+
+  const heroImage = `cities/${city.heroImage}`
+  const topicImages = content.topics.map(topic => topic.image)
+  const photos = [heroImage, ...topicImages]
+  photos.forEach(image => {
+    if (!fs.existsSync(path.resolve('./src/assets/images', image))) {
+      reporter.panicOnBuild(`City ${city.id} (${language}) uses a missing photo: ${image}`)
+    }
+  })
+
+  return { content, heroImage, topicImages }
 }
 
 // Create city pages programmatically
@@ -75,6 +99,7 @@ exports.createPages = async ({ actions, reporter }) => {
       component: cityTemplate,
       context: {
         city: processedCity,
+        ...getCityPageContent(processedCity, 'pl', reporter),
         language: 'pl',
         cityId: city.id,
         i18n: {
@@ -98,6 +123,7 @@ exports.createPages = async ({ actions, reporter }) => {
       component: cityTemplate,
       context: {
         city: processedCity,
+        ...getCityPageContent(processedCity, 'en', reporter),
         language: 'en',
         cityId: city.id,
         i18n: {
@@ -268,7 +294,9 @@ exports.createPages = async ({ actions, reporter }) => {
 exports.onCreatePage = ({ page }) => {
   // Log page creation and context for debugging
   console.log(`[gatsby-node] Creating page: ${page.path}`);
-  console.log(`[gatsby-node] Page context:`, JSON.stringify(page.context, null, 2));
+  // City texts are left out, they would flood the log
+  const logValue = (key, value) => (key === 'content' ? '(city texts)' : value)
+  console.log(`[gatsby-node] Page context:`, JSON.stringify(page.context, logValue, 2));
   
   // Check if language is in pageContext
   if (page.context && page.context.language) {

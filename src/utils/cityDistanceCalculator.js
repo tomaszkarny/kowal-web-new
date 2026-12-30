@@ -7,6 +7,7 @@ const WORKSHOP_LOCATION = {
 
 // Configuration
 const FREE_DELIVERY_RADIUS = 25 // km
+const DELIVERY_RATE = 2.5 // PLN per km beyond the free radius
 const AVERAGE_SPEED = 70 // km/h for travel time estimation
 
 /**
@@ -38,7 +39,8 @@ const calculateDistance = (lat1, lng1, lat2, lng2) => {
  */
 const calculateTravelTime = (distance) => {
   const hours = distance / AVERAGE_SPEED
-  const totalMinutes = Math.round(hours * 60)
+  // Straight-line estimate, so round to 5 minutes instead of implying precision
+  const totalMinutes = Math.round((hours * 60) / 5) * 5
   
   if (totalMinutes === 0) {
     return {
@@ -94,12 +96,16 @@ const processCityData = (city) => {
   
   const travelTime = calculateTravelTime(distance)
   const freeDelivery = distance <= FREE_DELIVERY_RADIUS
+  const deliveryCost = freeDelivery
+    ? 0
+    : Math.round((distance - FREE_DELIVERY_RADIUS) * DELIVERY_RATE)
   
   return {
     ...city,
     distance,
     travelTime,
-    freeDelivery
+    freeDelivery,
+    deliveryCost
   }
 }
 

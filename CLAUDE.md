@@ -77,6 +77,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
 
 6. **Data Management**:
    - City data centralized in `src/data/cities.js`
+   - City page texts, FAQ, SEO titles and photo choices (PL/EN) live in `src/data/cityContent/{city}.js`, not in `locales/`; the build fails when a text or photo is missing
    - Distance calculations in `src/utils/cityDistanceCalculator.js`
    - Translation files in `locales/[lang]/*.json`
    - Site metadata in `gatsby-config.js`
@@ -90,7 +91,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
 
 2. **City Page Generation**:
    - City pages created programmatically in `gatsby-node.js` using `createPages` API
-   - Each city requires: id, slug (pl/en), name (pl/en), coordinates, region (pl/en)
+   - Each city requires: id, slug (pl/en), name (pl/en), nameIn (pl/en, e.g. "Białymstoku"), coordinates, region (pl/en)
    - Distance from workshop location calculated using Haversine formula
    - Workshop location: Hryniewicze 31 (53.0805839, 23.1371503), not Białystok city center
 
@@ -111,6 +112,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
    - Translation sync: Both language files must have identical keys
    - City validation: All required fields must be present or build fails
    - Image paths: Images must exist in `src/assets/images/`
+   - `gatsby-ssr.js` has no effect: its JSX makes webpack treat it as an ES module, so the `exports.*` hooks are lost. Tags needed on every page (e.g. Google Fonts) go in `src/html.js`
 
 6. **Performance Targets** (enforced by Lighthouse CI):
    - Performance Score: > 80 (desktop & mobile)

@@ -14,6 +14,11 @@ const CITIES = [
       pl: 'Białystok',
       en: 'Białystok'
     },
+    // nazwa po przyimku „w”
+    nameIn: {
+      pl: 'Białymstoku',
+      en: 'Białystok'
+    },
     region: {
       pl: 'województwo podlaskie',
       en: 'Podlaskie Voivodeship'
@@ -26,15 +31,7 @@ const CITIES = [
     },
     heroImage: 'hero-bialystok.webp',
     serviceArea: {
-      radius: 50, // km - promień obsługi dla Białegostoku
-      neighborhoods: {
-        pl: ['Centrum', 'Białostoczek', 'Wysoki Stoczek', 'Dziesięciny', 'Bacieczki'],
-        en: ['City Center', 'Białostoczek', 'Wysoki Stoczek', 'Dziesięciny', 'Bacieczki']
-      }
-    },
-    description: {
-      pl: 'Białystok to stolica województwa podlaskiego i główne miasto naszej działalności. Oferujemy pełen zakres usług kowalskich z bezpłatnym transportem i montażem.',
-      en: 'Białystok is the capital of Podlaskie Voivodeship and the main city of our operations. We offer a full range of blacksmithing services with free transport and installation.'
+      radius: 50 // km - promień obsługi dla Białegostoku
     },
     featured: true // czy pokazywać na stronie głównej
   },
@@ -46,6 +43,11 @@ const CITIES = [
     },
     name: {
       pl: 'Warszawa',
+      en: 'Warsaw'
+    },
+    // nazwa po przyimku „w”
+    nameIn: {
+      pl: 'Warszawie',
       en: 'Warsaw'
     },
     region: {
@@ -60,15 +62,7 @@ const CITIES = [
     },
     heroImage: 'hero-warszawa.webp',
     serviceArea: {
-      radius: 150, // km - promień obsługi dla Warszawy
-      neighborhoods: {
-        pl: ['Śródmieście', 'Mokotów', 'Żoliborz', 'Wola', 'Ochota', 'Praga Północ', 'Praga Południe'],
-        en: ['City Center', 'Mokotów', 'Żoliborz', 'Wola', 'Ochota', 'Praga North', 'Praga South']
-      }
-    },
-    description: {
-      pl: 'Warszawa - stolica Polski. Realizujemy projekty kowalskie na terenie całej Warszawy i aglomeracji. Transport w ramach opłaty za montaż.',
-      en: 'Warsaw - the capital of Poland. We implement blacksmithing projects throughout Warsaw and the metropolitan area. Transport included in installation fee.'
+      radius: 150 // km - promień obsługi dla Warszawy
     },
     featured: true
   },
@@ -80,6 +74,11 @@ const CITIES = [
     },
     name: {
       pl: 'Suwałki',
+      en: 'Suwałki'
+    },
+    // nazwa po przyimku „w”
+    nameIn: {
+      pl: 'Suwałkach',
       en: 'Suwałki'
     },
     region: {
@@ -94,15 +93,7 @@ const CITIES = [
     },
     heroImage: 'hero-suwalki.webp',
     serviceArea: {
-      radius: 100, // km - promień obsługi dla Suwałk
-      neighborhoods: {
-        pl: ['Centrum', 'Północ', 'Południe', 'Zachód'],
-        en: ['Center', 'North', 'South', 'West']
-      }
-    },
-    description: {
-      pl: 'Suwałki - miasto na północy Podlasia. Regularnie realizujemy zlecenia kowalskie w Suwałkach i okolicach. Bezpłatny transport do 25 km.',
-      en: 'Suwałki - a city in northern Podlaskie. We regularly complete blacksmithing orders in Suwałki and surrounding areas. Free transport up to 25 km.'
+      radius: 100 // km - promień obsługi dla Suwałk
     },
     featured: true
   },
@@ -114,6 +105,11 @@ const CITIES = [
     },
     name: {
       pl: 'Augustów',
+      en: 'Augustów'
+    },
+    // nazwa po przyimku „w”
+    nameIn: {
+      pl: 'Augustowie',
       en: 'Augustów'
     },
     region: {
@@ -128,15 +124,7 @@ const CITIES = [
     },
     heroImage: 'hero-augustow.webp',
     serviceArea: {
-      radius: 80, // km - promień obsługi dla Augustowa
-      neighborhoods: {
-        pl: ['Centrum', 'Nadjeziorna', 'Sosnowa', 'Wojska Polskiego'],
-        en: ['Center', 'Lakeside', 'Sosnowa', 'Wojska Polskiego']
-      }
-    },
-    description: {
-      pl: 'Augustów - malownicze miasto nad jeziorami. Specjalizujemy się w bramach i balustradach do domów letniskowych i pensjonatów.',
-      en: 'Augustów - a picturesque city by the lakes. We specialize in gates and railings for holiday homes and guesthouses.'
+      radius: 80 // km - promień obsługi dla Augustowa
     },
     featured: false
   },
@@ -148,6 +136,11 @@ const CITIES = [
     },
     name: {
       pl: 'Łomża',
+      en: 'Łomża'
+    },
+    // nazwa po przyimku „w”
+    nameIn: {
+      pl: 'Łomży',
       en: 'Łomża'
     },
     region: {
@@ -162,15 +155,7 @@ const CITIES = [
     },
     heroImage: 'hero-lomza.webp',
     serviceArea: {
-      radius: 100, // km - promień obsługi dla Łomży
-      neighborhoods: {
-        pl: ['Centrum', 'Tatary', 'Starosielce', 'Podgórze'],
-        en: ['Center', 'Tatary', 'Starosielce', 'Podgórze']
-      }
-    },
-    description: {
-      pl: 'Łomża - historyczne miasto nad Narwią. Oferujemy kompleksowe usługi kowalskie z uwzględnieniem lokalnych tradycji architektonicznych.',
-      en: 'Łomża - a historic city on the Narew River. We offer comprehensive blacksmithing services considering local architectural traditions.'
+      radius: 100 // km - promień obsługi dla Łomży
     },
     featured: false
   }

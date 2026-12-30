@@ -1,116 +1,53 @@
-import React, { lazy, Suspense } from 'react'
+import React from 'react'
 import { graphql } from 'gatsby'
 
 import { Layout } from 'components/Layout/Layout'
 import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
-import { ProductSchema } from 'components/SEO/ProductSchema'
+import { ServiceSchema } from 'components/SEO/ServiceSchema'
 import { FAQSchema } from 'components/SEO/FAQSchema'
 import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema/LocalBusinessSchema'
-import { ErrorBoundary } from 'components/common/ErrorBoundary'
-import { getCityFAQ } from 'data/citiesSeoEnhanced'
-import citiesData from 'data/cities'
-
-// Import translations directly for Head component (hooks not available in Head)
-
-// Above-the-fold components loaded immediately
 import { CityHero } from 'components/Cities/CityHero'
-import { CityServices } from 'components/Cities/CityServices'
-
+import { CityIntro } from 'components/Cities/CityIntro'
+import { CityTopics } from 'components/Cities/CityTopics'
+import { CityDelivery } from 'components/Cities/CityDelivery'
+import { CityFAQ } from 'components/Cities/CityFAQ'
+import { CityContact } from 'components/Cities/CityContact'
+import { RelatedCities } from 'components/Cities/RelatedCities'
 import { WEBSITE_URL } from 'consts/contactDetails'
-import citiesTranslationsEN from '../../locales/en/cities.json'
-import citiesTranslationsPL from '../../locales/pl/cities.json'
+import citiesData from 'data/cities'
 
 const cities = citiesData.CITIES || citiesData.default || citiesData
 
-// Below-the-fold components loaded lazily
-const CityValueProposition = lazy(() => import('components/Cities/CityValueProposition').then(module => ({ default: module.CityValueProposition })))
-const CityServiceOfferings = lazy(() => import('components/Cities/CityServiceOfferings').then(module => ({ default: module.CityServiceOfferings })))
-const CityKeywords = lazy(() => import('components/Cities/CityKeywords').then(module => ({ default: module.CityKeywords })))
-const RelatedCities = lazy(() => import('components/Cities/RelatedCities').then(module => ({ default: module.RelatedCities })))
-const CityServiceArea = lazy(() => import('components/Cities/CityServiceArea').then(module => ({ default: module.CityServiceArea })))
-const CityAbout = lazy(() => import('components/Cities/CityAbout').then(module => ({ default: module.CityAbout })))
-const CityContact = lazy(() => import('components/Cities/CityContact').then(module => ({ default: module.CityContact })))
-const CityFAQ = lazy(() => import('components/Cities/CityFAQ').then(module => ({ default: module.CityFAQ })))
-
 /**
  * Template dla stron miast
- * Tworzone dynamicznie w gatsby-node.js
+ * Tworzone dynamicznie w gatsby-node.js, teksty w src/data/cityContent
  */
-// Simple loading component (module scope — stable identity across renders)
-function LoadingComponent() {
-  return (
-    <div style={{ padding: '2rem', textAlign: 'center' }}>
-      <div style={{ color: '#6c757d' }}>...</div>
-    </div>
-  )
-}
-
-function CityPageTemplate({ pageContext, location }) {
-  const { city, language } = pageContext
-  
-  // Przygotowanie danych dla szablonów tłumaczeń
-  const templateData = {
-    city: city.name[language],
-    region: city.region[language],
-    distance: city.distance,
-    travelTime: city.travelTime[language],
-    radius: city.serviceArea.radius,
-    isFreeDelivery: city.freeDelivery
-  }
+function CityPageTemplate({ data, pageContext, location }) {
+  const { city, content, language } = pageContext
 
   return (
     <Layout>
-      <CityHero city={city} language={language} templateData={templateData} />
-      <CityServices city={city} language={language} templateData={templateData} />
-      
-      <ErrorBoundary>
-        <Suspense fallback={<LoadingComponent />}>
-          <CityValueProposition city={city} language={language} templateData={templateData} />
-        </Suspense>
-      </ErrorBoundary>
-      
-      <ErrorBoundary>
-        <Suspense fallback={<LoadingComponent />}>
-          <CityServiceOfferings city={city} language={language} pathname={location.pathname} />
-        </Suspense>
-      </ErrorBoundary>
-      
-      <ErrorBoundary>
-        <Suspense fallback={<LoadingComponent />}>
-          <CityServiceArea city={city} language={language} templateData={templateData} />
-        </Suspense>
-      </ErrorBoundary>
-      
-      <ErrorBoundary>
-        <Suspense fallback={<LoadingComponent />}>
-          <CityAbout city={city} language={language} templateData={templateData} />
-        </Suspense>
-      </ErrorBoundary>
-      
-      <ErrorBoundary>
-        <Suspense fallback={<LoadingComponent />}>
-          <CityKeywords city={city} language={language} />
-        </Suspense>
-      </ErrorBoundary>
-      
-      <ErrorBoundary>
-        <Suspense fallback={<LoadingComponent />}>
-          <CityContact city={city} language={language} templateData={templateData} pathname={location.pathname} />
-        </Suspense>
-      </ErrorBoundary>
-      
-      <ErrorBoundary>
-        <Suspense fallback={<LoadingComponent />}>
-          <CityFAQ city={city} language={language} templateData={templateData} />
-        </Suspense>
-      </ErrorBoundary>
-      
-      <ErrorBoundary>
-        <Suspense fallback={<LoadingComponent />}>
-          <RelatedCities currentCity={city} allCities={cities} language={language} pathname={location.pathname} />
-        </Suspense>
-      </ErrorBoundary>
+      <CityHero
+        city={city}
+        language={language}
+        title={content.hero.title}
+        subtitle={content.hero.subtitle}
+        photo={data.heroPhoto}
+      />
+      <CityIntro
+        heading={content.intro.heading}
+        paragraphs={content.intro.paragraphs}
+      />
+      <CityTopics topics={content.topics} photos={data.topicPhotos.nodes} />
+      <CityDelivery city={city} language={language} text={content.delivery} />
+      <CityFAQ items={content.faq} />
+      <CityContact pathname={location.pathname} />
+      <RelatedCities
+        currentCity={city}
+        allCities={cities}
+        pathname={location.pathname}
+      />
     </Layout>
   )
 }
@@ -119,37 +56,8 @@ function CityPageTemplate({ pageContext, location }) {
  * Head component for SEO
  */
 export function Head({ pageContext, location }) {
-  const { city, language } = pageContext
+  const { city, content, language } = pageContext
 
-  // Get city-specific SEO from translations (priority) or fall back to templates
-  const translations = language === 'pl' ? citiesTranslationsPL : citiesTranslationsEN
-  const citySpecificSeo = translations.seo?.[city.id]
-
-  // Template fallbacks (used if no city-specific SEO exists)
-  const titleTemplate = language === 'pl'
-    ? 'Kowal {{city}} - Bramy Kute, Balustrady | Tadeusz Karny'
-    : 'Blacksmith {{city}} - Wrought Iron Gates, Railings | Tadeusz Karny'
-
-  const descriptionTemplate = language === 'pl'
-    ? 'Profesjonalne kowalstwo artystyczne w {{city}}. Wykonujemy bramy kute, balustrady i ogrodzenia. {{travelTime}} z naszego warsztatu w Białymstoku.'
-    : 'Professional artistic blacksmithing in {{city}}. We create wrought iron gates, railings and fences. {{travelTime}} from our workshop in Białystok.'
-
-  const templateData = {
-    city: city.name[language],
-    region: city.region[language],
-    distance: city.distance,
-    travelTime: city.travelTime[language],
-    radius: city.serviceArea.radius
-  }
-
-  // Use city-specific SEO if available, otherwise use templates
-  const pageTitle = citySpecificSeo?.title || titleTemplate
-    .replace('{{city}}', templateData.city)
-
-  const pageDescription = citySpecificSeo?.description || descriptionTemplate
-    .replace('{{city}}', templateData.city)
-    .replace('{{travelTime}}', templateData.travelTime)
-  
   // Breadcrumbs
   const breadcrumbs = [
     {
@@ -175,8 +83,8 @@ export function Head({ pageContext, location }) {
   return (
     <>
       <EnhancedSEO
-        title={pageTitle}
-        description={pageDescription}
+        title={content.seo.title}
+        description={content.seo.description}
         pathname={location.pathname}
         pageType="city"
         language={language}
@@ -196,9 +104,6 @@ export function Head({ pageContext, location }) {
       <meta name="geo.position" content={`${city.coordinates.lat};${city.coordinates.lng}`} />
       <meta name="ICBM" content={`${city.coordinates.lat}, ${city.coordinates.lng}`} />
       
-      {/* Performance hints */}
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      
       {/* Mobile optimization */}
       <meta name="theme-color" content="#B8860B" />
       <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -209,7 +114,7 @@ export function Head({ pageContext, location }) {
 
       {/* FAQ Schema */}
       <FAQSchema
-        faqData={getCityFAQ(city.name[language], language)}
+        faqData={content.faq}
         pathname={location.pathname}
         language={language}
       />
@@ -221,20 +126,53 @@ export function Head({ pageContext, location }) {
         language={language}
       />
       
-      {/* Product Schema for services */}
-      <ProductSchema 
-        language={language}
-        cityName={city.name[language]}
-      />
+      {/* Service Schema */}
+      <ServiceSchema language={language} cityName={city.name[language]} />
     </>
   )
 }
 
 export default CityPageTemplate
 
-// GraphQL query dla danych i18n
+// Zdjęcia do treści miasta + dane i18n
 export const query = graphql`
-  query($language: String!) {
+  query($language: String!, $heroImage: String!, $topicImages: [String!]!) {
+    heroPhoto: file(
+      sourceInstanceName: { eq: "images" }
+      relativePath: { eq: $heroImage }
+    ) {
+      childImageSharp {
+        gatsbyImageData(
+          width: 1920
+          height: 800
+          placeholder: BLURRED
+          formats: [AUTO, WEBP, AVIF]
+          quality: 85
+          avifOptions: { quality: 60 }
+          transformOptions: { cropFocus: CENTER, fit: COVER }
+        )
+      }
+    }
+    topicPhotos: allFile(
+      filter: {
+        sourceInstanceName: { eq: "images" }
+        relativePath: { in: $topicImages }
+      }
+    ) {
+      nodes {
+        relativePath
+        childImageSharp {
+          gatsbyImageData(
+            width: 640
+            aspectRatio: 1.333
+            sizes: "(min-width: 769px) min(50vw, 568px), calc(100vw - 48px)"
+            placeholder: BLURRED
+            formats: [AUTO, WEBP, AVIF]
+            avifOptions: { quality: 60 }
+          )
+        }
+      }
+    }
     locales: allLocale(filter: {language: {eq: $language}}) {
       edges {
         node {

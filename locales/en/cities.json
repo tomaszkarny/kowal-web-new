@@ -1,26 +1,4 @@
 {
-  "seo": {
-    "bialystok": {
-      "title": "Blacksmith Białystok - Custom Railings & Wrought Iron Gates | Karny",
-      "description": "Wrought iron railings in Białystok — stair, balcony and exterior — plus custom gates. ✓ Free quote ✓ 30 years experience ✓ Installation and delivery"
-    },
-    "lomza": {
-      "title": "Blacksmith Łomża - Driveway Gates & Railings | Karny",
-      "description": "Custom wrought iron driveway gates and railings in Łomża. ✓ Free quote ✓ Installation and delivery ✓ 30 years experience. Call: +48 604 253 145"
-    },
-    "warszawa": {
-      "title": "Blacksmith Warsaw - Wrought Iron Gates & Fences | Karny",
-      "description": "Professional artistic blacksmithing in Warsaw. Custom wrought iron gates, railings, fences. We serve the entire agglomeration. Call: +48 604 253 145"
-    },
-    "suwalki": {
-      "title": "Blacksmith Suwałki - Railings & Iron Gates | Karny",
-      "description": "Custom railings and wrought iron gates in Suwałki. ✓ Free quote ✓ Regular projects in the region ✓ 30 years experience. Call: +48 604 253 145"
-    },
-    "augustow": {
-      "title": "Blacksmith Augustów - Gates & Fences | Karny",
-      "description": "Custom wrought iron gates and fences in Augustów. ✓ Specializing in summer houses and guesthouses ✓ Free quote ✓ Installation. Call: +48 604 253 145"
-    }
-  },
   "page": {
     "title": "Service Area - Cities served by Karny Blacksmithing",
     "description": "We serve cities in Podlaskie and Masovian voivodeships. Białystok, Warsaw, Suwałki, Augustów, Łomża - check our service area.",
@@ -28,79 +6,41 @@
     "subheading": "Professional artistic blacksmithing in your city"
   },
   "cityPage": {
-    "titleTemplate": "Blacksmith {{city}} - Wrought Iron Gates, Railings | Tadeusz Karny",
-    "descriptionTemplate": "Professional artistic blacksmithing in {{city}}. We create wrought iron gates, railings and fences. {{travelTime}} from our workshop in Białystok.",
     "hero": {
-      "titleTemplate": "Blacksmith {{city}} – Railings, Gates & Fences Made to Order",
-      "subtitleTemplate": "We serve {{city}} and surrounding areas within {{radius}} km radius",
       "ctaButton": "Contact us",
-      "distanceInfo": "Distance from Białystok: {{distance}} km"
+      "distanceInfo": "From our workshop: about {{distance}} km",
+      "imageAlt": "{{city}} – artistic blacksmithing"
     },
-    "services": {
-      "title": "Our services in {{city}}",
-      "subtitle": "Full range of blacksmithing services available in your city",
-      "delivery": {
-        "title": "Transport and installation",
-        "free": "✅ Free transport within {{radius}} km radius",
-        "paid": "🚛 Paid transport - {{distance}} km from workshop",
-        "time": "⏱️ Travel time: {{travelTime}}"
-      },
-      "items": [
-        {
-          "title": "Wrought iron gates",
-          "description": "Design and manufacture of double and single leaf gates for homes in {{city}}"
-        },
-        {
-          "title": "Railings",
-          "description": "Interior and exterior railings adapted to {{city}} architecture"
-        },
-        {
-          "title": "Fences",
-          "description": "Complete wrought iron fencing for properties in {{city}}"
-        },
-        {
-          "title": "Decorative elements",
-          "description": "Ornamental blacksmith elements perfectly fitting into {{city}} landscape"
-        }
-      ]
-    },
-    "serviceArea": {
-      "title": "Service area in {{city}}",
-      "subtitle": "We reach all districts and surrounding areas",
-      "neighborhoods": "Served neighborhoods:",
-      "radius": "Service radius: {{radius}} km from {{city}} center"
-    },
-    "about": {
-      "title": "Why choose us in {{city}}?",
-      "experience": {
-        "title": "Experience",
-        "description": "Over 20 years of experience in artistic blacksmithing in {{region}}"
-      },
-      "quality": {
-        "title": "Quality",
-        "description": "We use only the best materials and proven blacksmithing techniques"
-      },
-      "local": {
-        "title": "Regional knowledge",
-        "description": "We know perfectly the architecture specifics and needs of {{city}} residents"
-      },
-      "warranty": {
-        "title": "Warranty",
-        "description": "5-year warranty on all our work"
+    "topics": {
+      "links": {
+        "gatesOffer": "Custom gates",
+        "gatesGallery": "Wrought iron gates gallery",
+        "railingsOffer": "Custom railings",
+        "railingsGallery": "Wrought iron railings gallery",
+        "fencesOffer": "Custom fences",
+        "fencesGallery": "Wrought iron fences gallery",
+        "gallery": "See the whole gallery"
       }
     },
-    "gallery": {
-      "title": "Projects in {{city}}",
-      "subtitle": "See our best work done for clients from {{city}}",
-      "viewAll": "View all projects"
+    "delivery": {
+      "title": "Delivery and installation in {{cityIn}}",
+      "distanceLabel": "Distance from the workshop",
+      "distance": "about {{distance}} km",
+      "travelTimeLabel": "Travel time",
+      "travelTime": "about {{travelTime}}",
+      "costLabel": "Delivery cost",
+      "free": "FREE",
+      "cost": "PLN {{cost}}",
+      "note": "Delivery within {{radius}} km of the workshop is free. Beyond that we charge PLN 2.5 for each further kilometre.",
+      "quoteLink": "See how our quotes work"
     },
     "contact": {
-      "title": "Contact - {{city}}",
-      "subtitle": "Contact us to discuss your project",
+      "title": "Contact the workshop",
+      "subtitle": "Call us or write what you need. The quote is free.",
       "labels": {
         "address": "Address:",
         "phone": "Phone:",
-        "surroundings": "and surroundings"
+        "email": "Email:"
       },
       "businessHours": {
         "title": "Business hours:",
@@ -109,163 +49,22 @@
         "sunday": "Sunday:",
         "closed": "Closed"
       },
-      "freeTransport": "✅ Free delivery",
-      "emergencyRepairs": "24/7 emergency repairs within 50km radius",
       "formSection": {
         "title": "Contact form",
-        "description": "Contact us to discuss your project in {{city}}",
+        "description": "Describe the project and give approximate dimensions. Send photos of the site or the pattern by email.",
         "buttonText": "Go to contact form"
       },
-      "form": {
-        "cityField": "City",
-        "projectType": "Project type",
-        "message": "Project description (include location in {{city}})"
-      },
       "info": {
-        "workshop": "Our workshop:",
-        "workshopAddress": "Example St. 123, Białystok",
-        "serviceArea": "Service area:",
-        "travelTime": "Travel time to {{city}}: {{travelTime}}",
-        "freeDelivery": "Free transport within {{radius}} km radius"
+        "workshop": "Our workshop:"
       }
     },
     "faq": {
-      "title": "Frequently Asked Questions - {{city}}",
-      "items": [
-        {
-          "question": "Do you travel to {{city}}?",
-          "answer": "Yes, we regularly complete orders in {{city}}. Travel time from our workshop is {{travelTime}}."
-        },
-        {
-          "question": "How much does transport to {{city}} cost?",
-          "answer": "{{#if isFreeDelivery}}Transport to {{city}} is free as part of our standard service.{{else}}Transport cost to {{city}} depends on the order size. We'll discuss details during estimation.{{/if}}"
-        },
-        {
-          "question": "How long does completion take in {{city}}?",
-          "answer": "Completion time depends on project complexity. Standard gates take 2-3 weeks + installation time in {{city}}."
-        },
-        {
-          "question": "Do you make estimates in {{city}}?",
-          "answer": "Yes, we offer free on-site estimates in {{city}}. We'll arrange a convenient time."
-        }
-      ]
-    },
-    "valueProposition": {
-      "titleTemplate": "Why choose us in {{city}}",
-      "subtitle": "Professional blacksmithing services with quality guarantee",
-      "cards": {
-        "delivery": {
-          "title": "Delivery and installation",
-          "costLabel": "Delivery cost",
-          "free": "FREE",
-          "travelTimeLabel": "Travel time",
-          "freeDeliveryNote": "Free delivery within {{radius}} km. Beyond - 2.5 PLN/km."
-        },
-        "quality": {
-          "title": "Quality guarantee",
-          "warranty": "5-year warranty",
-          "steel": "Premium steel",
-          "certificates": "Quality certificates",
-          "craftsmanship": "Professional craftsmanship"
-        },
-        "serviceArea": {
-          "title": "Service area",
-          "description": "We serve an area within {{radius}} km radius from {{city}}.",
-          "coverage": "All districts and surrounding localities."
-        }
-      },
-      "process": {
-        "title": "Implementation process",
-        "steps": [
-          {
-            "title": "Consultation",
-            "description": "Free quote and advice"
-          },
-          {
-            "title": "Design",
-            "description": "Individual design and visualization"
-          },
-          {
-            "title": "Production",
-            "description": "Manufacture in our workshop"
-          },
-          {
-            "title": "Installation",
-            "description": "Professional installation at client's location"
-          }
-        ]
-      },
-      "whyUs": {
-        "title": "Why us?",
-        "benefits": [
-          "Highest quality materials - S235, S355 steel",
-          "30 years of experience in artistic blacksmithing",
-          "Free quote and conceptual design",
-          "Comprehensive technical documentation",
-          "Post-warranty service and maintenance",
-          "Timeliness and professionalism"
-        ]
-      }
-    },
-    "serviceOfferings": {
-      "mainTitle": "Custom Artistic Blacksmithing in {{city}}",
-      "galleryLinkText": "See our projects →",
-      "cta": {
-        "title": "Looking for a Blacksmith in {{city}}?",
-        "text": "Contact us today and get a free quote for custom fences, gates and railings.",
-        "buttonText": "Get Free Quote"
-      },
-      "items": [
-        {
-          "titleTemplate": "Custom Fences {{city}}",
-          "galleryPath": "/gallery/wrought-iron-fences/",
-          "descriptionTemplate": "We design and manufacture custom wrought iron fences for clients in {{city}} and surrounding areas. Each fence is created according to an individual design.",
-          "features": [
-            "Individual fence designs",
-            "Various patterns and styles",
-            "Solid and openwork fences",
-            "Anti-corrosion protection",
-            "5-year warranty"
-          ]
-        },
-        {
-          "titleTemplate": "Custom Wrought Iron Gates {{city}}",
-          "galleryPath": "/gallery/wrought-iron-gates/",
-          "descriptionTemplate": "We specialize in custom wrought iron gates. We offer driveway, sliding and double-leaf gates for homes in {{city}}.",
-          "features": [
-            "Double-leaf and sliding gates",
-            "Gate automation",
-            "Classic and modern designs",
-            "Installation and service",
-            "Delivery throughout the region"
-          ]
-        },
-        {
-          "titleTemplate": "Custom Railings {{city}}",
-          "galleryPath": "/gallery/wrought-iron-railings/",
-          "descriptionTemplate": "We manufacture custom railings - interior and exterior. Ideal for homes and businesses in {{city}}.",
-          "features": [
-            "Staircase railings",
-            "Balcony railings",
-            "Terrace railings",
-            "Stainless and wrought steel",
-            "Installation within 24h"
-          ]
-        }
-      ]
-    },
-    "projects": {
-      "titleTemplate": "Our projects in {{city}}",
-      "subtitle": "See example works completed for clients from your city",
-      "locationLabel": "Location:"
+      "title": "Frequently asked questions"
     },
     "relatedCities": {
       "title": "We also serve",
       "distanceLabel": "Distance",
       "freeDeliveryBadge": "Free delivery"
-    },
-    "keywords": {
-      "titleTemplate": "Blacksmithing services in {{city}}"
     }
   },
   "citiesList": {
@@ -282,10 +81,5 @@
       "travelTime": "travel",
       "radius": "radius"
     }
-  },
-  "navigation": {
-    "cities": "Cities",
-    "backToCities": "← Back to cities list",
-    "nearbyCity": "Nearest city: {{city}}"
   }
 }

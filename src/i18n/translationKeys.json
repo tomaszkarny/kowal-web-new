@@ -48,11 +48,9 @@
     "faq": "faq"
   },
   "cities": {
-    "seo": "seo",
     "page": "page",
     "cityPage": "cityPage",
-    "citiesList": "citiesList",
-    "navigation": "navigation"
+    "citiesList": "citiesList"
   },
   "common": {
     "siteTitle": "siteTitle",

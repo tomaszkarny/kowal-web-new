@@ -1,26 +1,4 @@
 {
-  "seo": {
-    "bialystok": {
-      "title": "Kowal Białystok - Balustrady i Bramy Kute na Zamówienie | Karny",
-      "description": "Balustrady kute Białystok — schodowe, balkonowe i zewnętrzne — oraz bramy na zamówienie. ✓ Darmowa wycena ✓ 30 lat doświadczenia ✓ Montaż i transport"
-    },
-    "lomza": {
-      "title": "Kowal Łomża - Bramy Wjazdowe i Balustrady | Karny",
-      "description": "Bramy wjazdowe kute i balustrady na zamówienie w Łomży. ✓ Darmowa wycena ✓ Montaż i transport ✓ 30 lat doświadczenia. Zadzwoń: 604 253 145"
-    },
-    "warszawa": {
-      "title": "Kowal Warszawa - Bramy i Ogrodzenia Kute | Karny",
-      "description": "Profesjonalne kowalstwo artystyczne w Warszawie. Bramy kute, balustrady, ogrodzenia na zamówienie. Obsługujemy całą aglomerację. Zadzwoń: 604 253 145"
-    },
-    "suwalki": {
-      "title": "Kowal Suwałki - Balustrady i Bramy Kute | Karny",
-      "description": "Balustrady kute i bramy na zamówienie w Suwałkach. ✓ Darmowa wycena ✓ Regularne realizacje w regionie ✓ 30 lat doświadczenia. Zadzwoń: 604 253 145"
-    },
-    "augustow": {
-      "title": "Kowal Augustów - Bramy i Ogrodzenia Kute | Karny",
-      "description": "Bramy kute i ogrodzenia na zamówienie w Augustowie. ✓ Specjalizacja: domy letniskowe i pensjonaty ✓ Darmowa wycena ✓ Montaż. Zadzwoń: 604 253 145"
-    }
-  },
   "page": {
     "title": "Obszar działania - Miasta obsługiwane przez Kowalstwo Karny",
     "description": "Obsługujemy miasta w województwie podlaskim i mazowieckim. Białystok, Warszawa, Suwałki, Augustów, Łomża - sprawdź obszar naszej działalności.",
@@ -28,79 +6,41 @@
     "subheading": "Profesjonalne kowalstwo artystyczne w Twoim mieście"
   },
   "cityPage": {
-    "titleTemplate": "Kowal {{city}} - Bramy Kute, Balustrady | Tadeusz Karny",
-    "descriptionTemplate": "Profesjonalne kowalstwo artystyczne w {{city}}. Wykonujemy bramy kute, balustrady i ogrodzenia. {{travelTime}} z naszego warsztatu w Białymstoku.",
     "hero": {
-      "titleTemplate": "Kowal {{city}} – Balustrady, Bramy i Ogrodzenia na Zamówienie",
-      "subtitleTemplate": "Obsługujemy {{city}} i okolice w promieniu {{radius}} km",
       "ctaButton": "Skontaktuj się z nami",
-      "distanceInfo": "Odległość z naszego warsztatu: {{distance}} km"
+      "distanceInfo": "Od naszego warsztatu: ok. {{distance}} km",
+      "imageAlt": "{{city}} – kowalstwo artystyczne"
     },
-    "services": {
-      "title": "Nasze usługi w {{city}}",
-      "subtitle": "Pełen zakres usług kowalskich dostępnych w Twoim mieście",
-      "delivery": {
-        "title": "Transport i montaż",
-        "free": "✅ Bezpłatny transport w promieniu {{radius}} km",
-        "paid": "🚛 Transport płatny - {{distance}} km od warsztatu",
-        "time": "⏱️ Czas dojazdu: {{travelTime}}"
-      },
-      "items": [
-        {
-          "title": "Bramy kute",
-          "description": "Projektowanie i wykonanie bram dwuskrzydłowych i jednoskrzydłowych dla domów w {{city}}"
-        },
-        {
-          "title": "Balustrady",
-          "description": "Balustrady wewnętrzne i zewnętrzne dopasowane do architektury {{city}}"
-        },
-        {
-          "title": "Ogrodzenia",
-          "description": "Kompleksowe wykonanie ogrodzeń kutych dla posesji w {{city}}"
-        },
-        {
-          "title": "Elementy dekoracyjne",
-          "description": "Ozdobne elementy kowalskie idealnie wpisujące się w krajobraz {{city}}"
-        }
-      ]
-    },
-    "serviceArea": {
-      "title": "Obszar obsługi w {{city}}",
-      "subtitle": "Docieramy do wszystkich dzielnic i okolic",
-      "neighborhoods": "Obsługiwane dzielnice:",
-      "radius": "Promień obsługi: {{radius}} km od centrum {{city}}"
-    },
-    "about": {
-      "title": "Dlaczego warto wybrać nas w {{city}}?",
-      "experience": {
-        "title": "Doświadczenie",
-        "description": "Ponad 20 lat doświadczenia w kowalstwie artystycznym na terenie {{region}}"
-      },
-      "quality": {
-        "title": "Jakość",
-        "description": "Używamy tylko najlepszych materiałów i sprawdzonych technik kowalskich"
-      },
-      "local": {
-        "title": "Znajomość regionu",
-        "description": "Doskonale znamy specyfikę architektury i potrzeby mieszkańców {{city}}"
-      },
-      "warranty": {
-        "title": "Gwarancja",
-        "description": "5 lat gwarancji na wszystkie wykonane przez nas prace"
+    "topics": {
+      "links": {
+        "gatesOffer": "Bramy na zamówienie",
+        "gatesGallery": "Galeria bram kutych",
+        "railingsOffer": "Balustrady na zamówienie",
+        "railingsGallery": "Galeria balustrad kutych",
+        "fencesOffer": "Ogrodzenia na zamówienie",
+        "fencesGallery": "Galeria ogrodzeń kutych",
+        "gallery": "Zobacz całą galerię"
       }
     },
-    "gallery": {
-      "title": "Realizacje w {{city}}",
-      "subtitle": "Zobacz nasze najlepsze prace wykonane dla klientów z {{city}}",
-      "viewAll": "Zobacz wszystkie realizacje"
+    "delivery": {
+      "title": "Transport i montaż w {{cityIn}}",
+      "distanceLabel": "Odległość od warsztatu",
+      "distance": "ok. {{distance}} km",
+      "travelTimeLabel": "Czas dojazdu",
+      "travelTime": "ok. {{travelTime}}",
+      "costLabel": "Koszt transportu",
+      "free": "GRATIS",
+      "cost": "{{cost}} zł",
+      "note": "Do {{radius}} km od warsztatu dowozimy bezpłatnie. Dalej liczymy 2,5 zł za każdy kolejny kilometr.",
+      "quoteLink": "Zobacz, jak wygląda wycena"
     },
     "contact": {
-      "title": "Kontakt - {{city}}",
-      "subtitle": "Skontaktuj się z nami, aby omówić Twój projekt",
+      "title": "Kontakt z pracownią",
+      "subtitle": "Zadzwoń albo napisz, czego potrzebujesz. Wycena jest bezpłatna.",
       "labels": {
         "address": "Adres:",
         "phone": "Telefon:",
-        "surroundings": "i okolice"
+        "email": "E-mail:"
       },
       "businessHours": {
         "title": "Godziny otwarcia:",
@@ -109,163 +49,22 @@
         "sunday": "Niedziela:",
         "closed": "Zamknięte"
       },
-      "freeTransport": "✅ Bezpłatny transport",
-      "emergencyRepairs": "Naprawy awaryjne 24/7 w promieniu 50km",
       "formSection": {
         "title": "Formularz kontaktowy",
-        "description": "Skontaktuj się z nami, aby omówić projekt w {{city}}",
+        "description": "Opisz projekt i podaj przybliżone wymiary. Zdjęcia miejsca lub wzoru wyślij e-mailem.",
         "buttonText": "Przejdź do formularza"
       },
-      "form": {
-        "cityField": "Miasto",
-        "projectType": "Rodzaj projektu",
-        "message": "Opis projektu (uwzględnij lokalizację w {{city}})"
-      },
       "info": {
-        "workshop": "Nasza pracownia:",
-        "workshopAddress": "ul. Przykładowa 123, Białystok",
-        "serviceArea": "Obsługiwany obszar:",
-        "travelTime": "Czas dojazdu do {{city}}: {{travelTime}}",
-        "freeDelivery": "Bezpłatny transport w promieniu {{radius}} km"
+        "workshop": "Nasza pracownia:"
       }
     },
     "faq": {
-      "title": "Najczęściej zadawane pytania - {{city}}",
-      "items": [
-        {
-          "question": "Czy dojeżdżacie do {{city}}?",
-          "answer": "Tak, regularnie realizujemy zlecenia w {{city}}. Czas dojazdu z naszego warsztatu to {{travelTime}}."
-        },
-        {
-          "question": "Ile kosztuje transport do {{city}}?",
-          "answer": "{{#if isFreeDelivery}}Transport do {{city}} jest bezpłatny w ramach naszej standardowej obsługi.{{else}}Koszt transportu do {{city}} zależy od wielkości zlecenia. Szczegóły ustalimy podczas wyceny.{{/if}}"
-        },
-        {
-          "question": "Jak długo trwa realizacja w {{city}}?",
-          "answer": "Czas realizacji zależy od złożoności projektu. Standardowe bramy wykonujemy w 2-3 tygodnie + czas montażu w {{city}}."
-        },
-        {
-          "question": "Czy robicie wyceny w {{city}}?",
-          "answer": "Tak, oferujemy bezpłatne wyceny na miejscu w {{city}}. Umówimy się na dogodny termin."
-        }
-      ]
-    },
-    "valueProposition": {
-      "titleTemplate": "Dlaczego warto wybrać nas w {{city}}",
-      "subtitle": "Profesjonalne usługi kowalskie z gwarancją jakości",
-      "cards": {
-        "delivery": {
-          "title": "Dostawa i montaż",
-          "costLabel": "Koszt dostawy",
-          "free": "GRATIS",
-          "travelTimeLabel": "Czas dojazdu",
-          "freeDeliveryNote": "Darmowa dostawa w promieniu {{radius}} km. Powyżej - 2,5 zł/km."
-        },
-        "quality": {
-          "title": "Gwarancja jakości",
-          "warranty": "5 lat gwarancji",
-          "steel": "Stal premium",
-          "certificates": "Certyfikaty jakości",
-          "craftsmanship": "Profesjonalne wykonanie"
-        },
-        "serviceArea": {
-          "title": "Zasięg obsługi",
-          "description": "Obsługujemy obszar w promieniu {{radius}} km od {{city}}.",
-          "coverage": "Wszystkie dzielnice i okoliczne miejscowości."
-        }
-      },
-      "process": {
-        "title": "Proces realizacji",
-        "steps": [
-          {
-            "title": "Konsultacja",
-            "description": "Bezpłatna wycena i doradztwo"
-          },
-          {
-            "title": "Projekt",
-            "description": "Indywidualny projekt i wizualizacja"
-          },
-          {
-            "title": "Produkcja",
-            "description": "Wykonanie w naszym warsztacie"
-          },
-          {
-            "title": "Montaż",
-            "description": "Profesjonalny montaż u klienta"
-          }
-        ]
-      },
-      "whyUs": {
-        "title": "Dlaczego my?",
-        "benefits": [
-          "Materiały najwyższej jakości - stal S235, S355",
-          "30 lat doświadczenia w kowalstwie artystycznym",
-          "Bezpłatna wycena i projekt koncepcyjny",
-          "Kompleksowa dokumentacja techniczna",
-          "Serwis pogwarancyjny i konserwacja",
-          "Terminowość i profesjonalizm"
-        ]
-      }
-    },
-    "serviceOfferings": {
-      "mainTitle": "Kowalstwo Artystyczne na Zamówienie w {{city}}",
-      "galleryLinkText": "Zobacz realizacje →",
-      "cta": {
-        "title": "Szukasz Kowala w {{city}}?",
-        "text": "Skontaktuj się z nami już dziś i otrzymaj darmową wycenę na ogrodzenia, bramy i balustrady na zamówienie.",
-        "buttonText": "Zamów Darmową Wycenę"
-      },
-      "items": [
-        {
-          "titleTemplate": "Ogrodzenia na Zamówienie {{city}}",
-          "galleryPath": "/gallery/wrought-iron-fences/",
-          "descriptionTemplate": "Projektujemy i wykonujemy ogrodzenia kute na zamówienie dla klientów z {{city}} i okolic. Każde ogrodzenie jest tworzone według indywidualnego projektu.",
-          "features": [
-            "Indywidualne projekty ogrodzeń",
-            "Różnorodne wzory i style",
-            "Ogrodzenia pełne i ażurowe",
-            "Zabezpieczenie antykorozyjne",
-            "5 lat gwarancji"
-          ]
-        },
-        {
-          "titleTemplate": "Bramy Kute na Zamówienie {{city}}",
-          "galleryPath": "/gallery/wrought-iron-gates/",
-          "descriptionTemplate": "Specjalizujemy się w bramach kutych na zamówienie. Oferujemy bramy wjazdowe, przesuwne i dwuskrzydłowe dla domów w {{city}}.",
-          "features": [
-            "Bramy dwuskrzydłowe i przesuwne",
-            "Automatyka bramowa",
-            "Wzory klasyczne i nowoczesne",
-            "Montaż i serwis",
-            "Dostawa w całym regionie"
-          ]
-        },
-        {
-          "titleTemplate": "Balustrady na Zamówienie {{city}}",
-          "galleryPath": "/gallery/wrought-iron-railings/",
-          "descriptionTemplate": "Wykonujemy balustrady na zamówienie - wewnętrzne i zewnętrzne. Idealne dla domów i firm w {{city}}.",
-          "features": [
-            "Balustrady schodowe",
-            "Balustrady balkonowe",
-            "Balustrady tarasowe",
-            "Stal nierdzewna i kuta",
-            "Montaż w 24h"
-          ]
-        }
-      ]
-    },
-    "projects": {
-      "titleTemplate": "Nasze realizacje w {{city}}",
-      "subtitle": "Zobacz przykładowe prace wykonane dla klientów z Twojego miasta",
-      "locationLabel": "Lokalizacja:"
+      "title": "Najczęściej zadawane pytania"
     },
     "relatedCities": {
       "title": "Obsługujemy również",
       "distanceLabel": "Odległość",
       "freeDeliveryBadge": "Darmowa dostawa"
-    },
-    "keywords": {
-      "titleTemplate": "Usługi kowalskie w {{city}}"
     }
   },
   "citiesList": {
@@ -282,10 +81,5 @@
       "travelTime": "dojazd",
       "radius": "zasięg"
     }
-  },
-  "navigation": {
-    "cities": "Miasta",
-    "backToCities": "← Powrót do listy miast",
-    "nearbyCity": "Najbliższe miasto: {{city}}"
   }
 }
