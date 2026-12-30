@@ -3,7 +3,7 @@ import { useTranslation } from 'gatsby-plugin-react-i18next'
 import { graphql, Link } from 'gatsby'
 import styled from '@emotion/styled'
 import { Layout } from 'components/Layout/Layout'
-import { ContentContainer as Container } from 'components/common/Container/Container.styles'
+import { ContentContainer } from 'components/common/Container/Container.styles'
 import { StyledSection } from 'components/common/StyledSection/StyledSection'
 import { SectionTitle } from 'components/common/SectionTitle/SectionTitle'
 import { PageSEO } from 'components/SEO/EnhancedSEO'
@@ -17,6 +17,16 @@ import cennikTranslationsPL from '../../locales/pl/cennik.json'
 import cennikTranslationsEN from '../../locales/en/cennik.json'
 import seoTranslationsPL from '../../locales/pl/seo.json'
 import seoTranslationsEN from '../../locales/en/seo.json'
+
+// StyledSection already has side padding. A second one leaves so little width
+// on phones that long words in the title break in the middle.
+const Container = styled(ContentContainer)`
+  padding: 3rem 0;
+
+  ${mq('tablet')} {
+    padding: 4rem;
+  }
+`
 
 const FactorsSection = styled.div`
   margin: 3rem 0;
