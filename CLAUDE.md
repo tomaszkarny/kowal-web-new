@@ -41,7 +41,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
 - **Emotion** - CSS-in-JS styling with theme support
 - **react-i18next** - Internationalization with 10 namespaces
 - **GraphQL** - Data layer for images and content
-- **PWA** - Progressive Web App with offline support
+- **Web app manifest** - Name, colours and icons for "add to home screen"; no service worker, no offline mode
 - **Netlify** - Hosting and form handling
 
 ### Key Architectural Patterns
@@ -71,7 +71,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
 5. **Performance Optimizations**:
    - Gatsby Image for optimized image loading
    - Code splitting at route level
-   - PWA with offline caching strategy
+   - No service worker. Keep `gatsby-plugin-remove-serviceworker`: it publishes a `/sw.js` that removes the old worker (left by `gatsby-plugin-offline`) from returning visitors' browsers
    - Lazy loading for gallery images
    - Web Vitals monitoring
 

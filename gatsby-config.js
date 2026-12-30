@@ -136,7 +136,7 @@ module.exports = {
       },
     },
     
-    // PWA Manifest - MUST be before gatsby-plugin-offline
+    // Web app manifest
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
@@ -201,64 +201,18 @@ module.exports = {
             description: `Artistic blacksmithing in Białystok - wrought iron gates, railings, fences`,
           },
         ],
-        cache_busting_mode: 'none', // Important for offline plugin
+        cache_busting_mode: 'none',
         crossOrigin: `use-credentials`,
         legacy: true, // Add legacy icons for older devices
         theme_color_in_head: true, // Add theme-color meta tag
       },
     },
     
-    // Offline plugin - MUST be after manifest
-    {
-      resolve: `gatsby-plugin-offline`,
-      options: {
-        precachePages: [
-          `/`,
-          `/en/`,
-          `/about/`,
-          `/en/about/`,
-          `/gallery/`,
-          `/en/gallery/`,
-          `/contact/`,
-          `/en/contact/`,
-          `/faq/`,
-          `/en/faq/`,
-          `/pricing/`,
-          `/en/pricing/`,
-          `/cities/bialystok/`,
-          `/en/cities/bialystok/`,
-          `/cities/warsaw/`,
-          `/en/cities/warsaw/`,
-          `/cities/suwalki/`,
-          `/en/cities/suwalki/`,
-          `/cities/augustow/`,
-          `/en/cities/augustow/`,
-          `/cities/lomza/`,
-          `/en/cities/lomza/`,
-          `/services/custom-gates/`,
-          `/en/services/custom-gates/`,
-          `/services/custom-railings/`,
-          `/en/services/custom-railings/`,
-          `/services/custom-fences/`,
-          `/en/services/custom-fences/`,
-        ],
-        workboxConfig: {
-          globPatterns: ['**/*.{js,css,html,json,woff,woff2}'],
-          maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
-          runtimeCaching: [
-            {
-              urlPattern: /^https?:.*\/static\//,
-              handler: 'CacheFirst',
-            },
-            {
-              urlPattern: /^https?:.*\.(jpg|jpeg|png|webp|avif|svg|gif|tiff|js|css|woff|woff2)$/,
-              handler: 'StaleWhileRevalidate',
-            },
-          ],
-        },
-      },
-    },
-    
+    // The site has no service worker. This plugin publishes a /sw.js that removes
+    // the one gatsby-plugin-offline left in browsers of returning visitors.
+    // Keep it: without that file their browsers go on using the old worker.
+    'gatsby-plugin-remove-serviceworker',
+
     // Enhanced sitemap configuration for multilingual support and better SEO
     {
       resolve: `gatsby-plugin-sitemap`,
@@ -267,8 +221,7 @@ module.exports = {
         excludes: [
           '/**/404', 
           '/**/404.html', 
-          '/**/dev-404-page',
-          '/**/offline-plugin-app-shell-fallback'
+          '/**/dev-404-page'
         ],
         createLinkInHead: true,
         // Define a custom function to resolve the site URL
