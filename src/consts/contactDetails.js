@@ -151,10 +151,7 @@ export const OPENING_HOURS_ML = {
 }
 
 // Images for schema
-export const BUSINESS_IMAGES = [
-  '/images/workshop/workshop-exterior.jpg',
-  '/images/workshop/blacksmith-work.jpg'
-]
+export const BUSINESS_IMAGES = ['/og-default.jpg']
 
 /**
  * Services offered - multilingual

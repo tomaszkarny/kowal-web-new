@@ -1,8 +1,8 @@
 import React from 'react'
 import { getServiceSchemaData } from 'utils/schemaTranslations'
 
-export function ServiceSchema({ language }) {
-  const schema = getServiceSchemaData(language)
+export function ServiceSchema({ language, services, cityName }) {
+  const schema = getServiceSchemaData(language, { services, cityName })
 
   return (
     <script

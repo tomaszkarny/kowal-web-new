@@ -3,7 +3,7 @@ import { graphql } from 'gatsby'
 import { useTranslation } from 'react-i18next'
 import { Layout } from 'components/Layout/Layout'
 import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
-import { ProductSchema } from 'components/SEO/ProductSchema'
+import { ServiceSchema } from 'components/SEO/ServiceSchema'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
 import { FAQSchema } from 'components/SEO/FAQSchema'
 import { HowToSchema } from 'components/SEO/HowToSchema'
@@ -173,7 +173,7 @@ export function Head({ location, pageContext }) {
         noindex={false}
       />
 
-      <ProductSchema language={language} cityName={isEnglish ? 'Poland' : 'Polska'} />
+      <ServiceSchema language={language} services={['railings']} />
 
       <LocalBusinessSchema language={language} />
 

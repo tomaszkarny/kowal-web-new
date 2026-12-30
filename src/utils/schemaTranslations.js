@@ -3,6 +3,13 @@
  * This reads translations directly since useTranslation doesn't work in Head
  */
 
+import {
+  BUSINESS_NAME_ML,
+  BUSINESS_TYPE,
+  PHONE_NUMBER,
+  WEBSITE_URL
+} from 'consts/contactDetails'
+import { buildLanguagePath } from 'consts/languageConfig'
 import plSeo from '../../locales/pl/seo.json'
 import enSeo from '../../locales/en/seo.json'
 
@@ -19,13 +26,12 @@ const seoTranslations = {
 export const getSchemaTranslations = (language) => seoTranslations[language]?.schema || seoTranslations.pl.schema
 
 /**
- * Get translated value with template variable replacement
+ * Get translated value by key
  * @param {object} translations - The schema translations object
- * @param {string} key - Dot-notation key like 'products.fences.name'
- * @param {object} params - Template parameters like { city: 'Białystok' }
- * @returns {string} Translated string with replaced variables
+ * @param {string} key - Dot-notation key like 'services.fences.name'
+ * @returns {string} Translated string, or the key when it is missing
  */
-export const getSchemaValue = (translations, key, params = {}) => {
+export const getSchemaValue = (translations, key) => {
   const keys = key.split('.')
   let value = translations
 
@@ -34,263 +40,50 @@ export const getSchemaValue = (translations, key, params = {}) => {
     if (value === undefined) return key // fallback to key if not found
   }
 
-  if (typeof value === 'string' && params) {
-    return value.replace(/\{\{(\w+)\}\}/g, (_, paramKey) => params[paramKey] || '')
-  }
-
   return value
 }
 
-/**
- * Get complete product schema data for a city
- * @param {string} language - 'pl' or 'en'
- * @param {string} cityName - City name for templates
- * @param {string} businessName - Business name in the given language
- * @param {string} phoneNumber - Business phone number
- * @returns {array} Array of Product schema objects
- */
-export const getProductSchemaData = (language, cityName, businessName, phoneNumber) => {
-  const schema = getSchemaTranslations(language)
-  const t = (key, params = {}) => getSchemaValue(schema, key, params)
-
-  return [
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": t('products.fences.name', { city: cityName }),
-      "description": t('products.fences.description', { city: cityName }),
-      "brand": {
-        "@type": "Brand",
-        "name": businessName
-      },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "PLN",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "description": t('products.common.priceDescription')
-        },
-        "warranty": "P5Y",
-        "deliveryLeadTime": "P14D",
-        "areaServed": {
-          "@type": "AdministrativeArea",
-          "name": t('products.common.areaServed')
-        },
-        "acceptedPaymentMethod": [
-          "https://schema.org/Cash",
-          "https://schema.org/BankTransferInAdvance"
-        ],
-        "seller": {
-          "@type": "LocalBusiness",
-          "name": businessName,
-          "telephone": phoneNumber
-        }
-      },
-      "category": "Home & Garden > Outdoor Living > Fencing",
-      "material": t('products.common.material'),
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.material.name'),
-          "value": t('products.properties.material.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.warranty.name'),
-          "value": t('products.properties.warranty.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.quote.name'),
-          "value": t('products.properties.quote.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.installation.name'),
-          "value": t('products.properties.installation.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.experience.name'),
-          "value": t('products.properties.experience.value')
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": t('products.gates.name', { city: cityName }),
-      "description": t('products.gates.description', { city: cityName }),
-      "brand": {
-        "@type": "Brand",
-        "name": businessName
-      },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "PLN",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "description": t('products.gates.priceDescription')
-        },
-        "warranty": "P5Y",
-        "deliveryLeadTime": "P21D",
-        "areaServed": {
-          "@type": "AdministrativeArea",
-          "name": t('products.common.areaServed')
-        },
-        "acceptedPaymentMethod": [
-          "https://schema.org/Cash",
-          "https://schema.org/BankTransferInAdvance"
-        ],
-        "seller": {
-          "@type": "LocalBusiness",
-          "name": businessName,
-          "telephone": phoneNumber
-        }
-      },
-      "category": "Home & Garden > Outdoor Living > Gates",
-      "material": t('products.common.material'),
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.type.name'),
-          "value": t('products.properties.type.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.gatesWarranty.name'),
-          "value": t('products.properties.gatesWarranty.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.automation.name'),
-          "value": t('products.properties.automation.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.design.name'),
-          "value": t('products.properties.design.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.service.name'),
-          "value": t('products.properties.service.value')
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": t('products.railings.name', { city: cityName }),
-      "description": t('products.railings.description', { city: cityName }),
-      "brand": {
-        "@type": "Brand",
-        "name": businessName
-      },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "PLN",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "description": t('products.railings.priceDescription')
-        },
-        "warranty": "P5Y",
-        "deliveryLeadTime": "P10D",
-        "areaServed": {
-          "@type": "AdministrativeArea",
-          "name": t('products.common.areaServed')
-        },
-        "acceptedPaymentMethod": [
-          "https://schema.org/Cash",
-          "https://schema.org/BankTransferInAdvance"
-        ],
-        "seller": {
-          "@type": "LocalBusiness",
-          "name": businessName,
-          "telephone": phoneNumber
-        }
-      },
-      "category": "Home & Garden > Indoor Living > Railings",
-      "material": t('products.railings.material'),
-      "additionalProperty": [
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.application.name'),
-          "value": t('products.properties.application.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.types.name'),
-          "value": t('products.properties.types.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.railingsWarranty.name'),
-          "value": t('products.properties.railingsWarranty.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.expressInstallation.name'),
-          "value": t('products.properties.expressInstallation.value')
-        },
-        {
-          "@type": "PropertyValue",
-          "name": t('products.properties.finish.name'),
-          "value": t('products.properties.finish.value')
-        }
-      ]
-    }
-  ]
+const SERVICE_PATHS = {
+  gates: '/services/custom-gates/',
+  railings: '/services/custom-railings/',
+  fences: '/services/custom-fences/'
 }
 
 /**
  * Get service schema data
  * @param {string} language - 'pl' or 'en'
+ * @param {object} options
+ * @param {string[]} options.services - Services to describe, all by default
+ * @param {string} options.cityName - City served; the whole country when omitted
  * @returns {object} Service schema object
  */
-export const getServiceSchemaData = (language) => {
+export const getServiceSchemaData = (
+  language,
+  { services = Object.keys(SERVICE_PATHS), cityName } = {}
+) => {
   const schema = getSchemaTranslations(language)
   const t = (key) => getSchemaValue(schema, key)
-
-  const services = [
-    {
-      "@type": "Service",
-      "name": t('services.gates.name'),
-      "description": t('services.gates.description'),
-      "provider": {
-        "@type": "LocalBusiness",
-        "name": "Pracownia Kowalstwa Artystycznego - Tadeusz Karny"
-      }
-    },
-    {
-      "@type": "Service",
-      "name": t('services.railings.name'),
-      "description": t('services.railings.description'),
-      "provider": {
-        "@type": "LocalBusiness",
-        "name": "Pracownia Kowalstwa Artystycznego - Tadeusz Karny"
-      }
-    },
-    {
-      "@type": "Service",
-      "name": t('services.fences.name'),
-      "description": t('services.fences.description'),
-      "provider": {
-        "@type": "LocalBusiness",
-        "name": "Pracownia Kowalstwa Artystycznego - Tadeusz Karny"
-      }
-    }
-  ]
+  const country = language === 'en' ? 'Poland' : 'Polska'
 
   return {
     "@context": "https://schema.org",
-    "@graph": services
+    "@graph": services.map(service => ({
+      "@type": "Service",
+      "name": t(`services.${service}.name`),
+      "description": t(`services.${service}.description`),
+      "url": `${WEBSITE_URL}${buildLanguagePath(SERVICE_PATHS[service], language)}`,
+      // Same @id as in LocalBusinessSchema, so both describe one company
+      "provider": {
+        "@type": BUSINESS_TYPE,
+        "@id": `${WEBSITE_URL}#localbusiness`,
+        "name": BUSINESS_NAME_ML[language],
+        "telephone": PHONE_NUMBER,
+        "url": WEBSITE_URL
+      },
+      "areaServed": cityName
+        ? { "@type": "City", "name": cityName }
+        : { "@type": "Country", "name": country }
+    }))
   }
 }
 
