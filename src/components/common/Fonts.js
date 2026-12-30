@@ -12,7 +12,7 @@ export function Fonts() {
       @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=PT+Sans:wght@400;700&display=swap');
 
       /* Font display optimization - NOTE: This component is not imported anywhere.
-         Fonts are actually loaded via EnhancedSEO.js <link> tag in Head API. */
+         Fonts are actually loaded in src/html.js. */
       @font-face {
         font-family: 'Merriweather';
         font-display: swap;

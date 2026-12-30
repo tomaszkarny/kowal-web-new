@@ -8,7 +8,8 @@ import {
   FORGE_GRADIENTS,
   hammeredTexture,
 } from '../../Cities/styles'
-import { expandWidth } from '../../common/animations/animations'
+import { expandWidth, fadeIn } from '../../common/animations/animations'
+import { LinkWrapper } from '../../common/Link/Link.styles'
 
 // Subtle animations for brand-inspired hover effects (now ember-colored)
 // Named forgeEmberGlow to avoid collision with forgeGlow in animations.js
@@ -28,6 +29,13 @@ const forgeSpark = keyframes`
 const subtleGlow = keyframes`
   0%, 100% { text-shadow: 0 2px 4px rgba(0,0,0,0.4), 0 0 30px rgba(232,92,65,0.08); }
   50% { text-shadow: 0 2px 4px rgba(0,0,0,0.4), 0 0 40px rgba(232,92,65,0.15); }
+`
+
+// Entrance of the hero text. It moves without fading, because the browser skips
+// text at opacity 0 when it measures the largest contentful paint (LCP).
+const riseIn = keyframes`
+  from { transform: translateY(20px); }
+  to { transform: none; }
 `
 
 // Ember accent line pulse on panel edge
@@ -200,34 +208,24 @@ export const TitleWrapper = styled.div`
   h1 {
     color: ${FORGE_COLORS.textOnDark};
     text-shadow: 0 2px 4px rgba(0,0,0,0.4), 0 0 30px rgba(232,92,65,0.08);
-    animation: ${subtleGlow} 6s ease-in-out infinite;
-
-    @media (prefers-reduced-motion: reduce) {
-      animation: none;
-    }
+    animation: ${riseIn} 0.8s ease-out both, ${subtleGlow} 6s ease-in-out infinite;
   }
 
   p {
     color: rgba(232, 230, 227, 0.8);
+    animation: ${riseIn} 0.8s ease-out both;
   }
 
-  /* Hero entrance animation - staggered children */
-  & > *:nth-child(1) {
-    opacity: ${({ isMounted }) => (isMounted ? 1 : 0)};
-    transform: ${({ isMounted }) => (isMounted ? 'none' : 'translateY(20px)')};
-    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  ${LinkWrapper} {
+    animation: ${fadeIn} 0.5s ease-out 0.3s both;
   }
 
-  & > *:nth-child(2) {
-    opacity: ${({ isMounted }) => (isMounted ? 1 : 0)};
-    transform: ${({ isMounted }) => (isMounted ? 'none' : 'translateY(15px)')};
-    transition: opacity 0.6s ease-out 0.3s, transform 0.6s ease-out 0.3s;
-  }
-
-  & > *:nth-child(3) {
-    opacity: ${({ isMounted }) => (isMounted ? 1 : 0)};
-    transform: ${({ isMounted }) => (isMounted ? 'none' : 'translateY(15px)')};
-    transition: opacity 0.5s ease-out 0.6s, transform 0.5s ease-out 0.6s;
+  @media (prefers-reduced-motion: reduce) {
+    h1,
+    p,
+    ${LinkWrapper} {
+      animation: none;
+    }
   }
 
   ${mq('medium')} {

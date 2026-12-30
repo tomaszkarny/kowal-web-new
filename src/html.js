@@ -1,6 +1,13 @@
 import React from "react"
 import PropTypes from "prop-types"
 
+const FONTS_URL =
+  "https://fonts.googleapis.com/css2?family=Merriweather&family=PT+Sans&display=swap"
+
+// A stylesheet added by a script does not block rendering, a <link> in the
+// HTML would hold back the first paint until Google Fonts responds
+const LOAD_FONTS = `(function(){var l=document.createElement("link");l.rel="stylesheet";l.href="${FONTS_URL}";document.head.appendChild(l)})()`
+
 // HTML component that allows Gatsby's Head API to manage titles properly
 // lang="pl" is the default; htmlAttributes from the Head API override it per page
 export default function HTML({
@@ -17,6 +24,12 @@ export default function HTML({
         <meta charSet="utf-8" />
         <meta httpEquiv="x-ua-compatible" content="ie=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <script dangerouslySetInnerHTML={{ __html: LOAD_FONTS }} />
+        <noscript>
+          <link rel="stylesheet" href={FONTS_URL} />
+        </noscript>
         {headComponents}
       </head>
       <body {...bodyAttributes}>

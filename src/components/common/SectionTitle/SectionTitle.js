@@ -13,7 +13,7 @@ export const SectionTitle = styled('h1', {
   letter-spacing: -0.75px;
   line-height: 1.2;
   font-size: ${({ main }) => (main ? '26px' : '36px')};
-  font-family: 'Merriweather';
+  font-family: 'Merriweather', Georgia, serif;
   border-bottom: ${({ isUnderLined, theme }) =>
     isUnderLined ? `1px solid ${theme?.color?.primary || '#000000'}` : ''};
   border-width: thick;

@@ -24,7 +24,6 @@ import { SECTION_IDS } from 'consts/sectionID'
 
 export function Hero() {
   const { t } = useTranslation('common')
-  const [isMounted, setIsMounted] = useState(false)
   const [parallaxOffset, setParallaxOffset] = useState(0)
   const heroRef = useRef(null)
 
@@ -38,6 +37,7 @@ export function Hero() {
             placeholder: BLURRED
             formats: [AUTO, WEBP, AVIF]
             quality: 85
+            avifOptions: { quality: 60 }
             transformOptions: {
               cropFocus: CENTER
               fit: COVER
@@ -48,12 +48,6 @@ export function Hero() {
       }
     }
   `)
-
-  useEffect(() => {
-    // Trigger entrance animations after mount
-    const timer = setTimeout(() => setIsMounted(true), 100)
-    return () => clearTimeout(timer)
-  }, [])
 
   // Parallax scroll handler - disabled on mobile
   const handleScroll = useCallback(() => {
@@ -95,7 +89,7 @@ export function Hero() {
   return (
     <HeroWrapper ref={heroRef}>
         <ImageOverlay />
-        <TitleWrapper isMounted={isMounted}>
+        <TitleWrapper>
           <SectionTitle>
             {t('heroTitle')}
           </SectionTitle>
