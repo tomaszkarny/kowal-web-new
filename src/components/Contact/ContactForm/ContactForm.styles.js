@@ -1,118 +1,86 @@
 import styled from '@emotion/styled'
+import { css } from '@emotion/react'
 
-import { mq } from 'utils/mediaQueries'
+import { FORGE_COLORS } from 'components/Cities/styles'
+import {
+  coolStroke,
+  drawPath,
+} from 'components/common/animations/hotMetal'
 
-export const FormWrapper = styled.div`
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 2rem;
-  width: 100%;
-  background-color: ${({ theme }) => theme.color.main};
-  ${mq('tablet')} {
-    padding: 5rem;
-  }
-`
-
-export const StyledForm = styled.form`
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-`
-
-export const Label = styled.label`
-  font-size: 16px;
-  margin: 15px 0;
-  font-weight: 700;
-
-  ${mq('tablet')} {
-    font-size: 20px;
-  }
-`
-
-export const Input = styled.input`
-  width: 100%;
-  height: ${({ isTextarea }) => (isTextarea ? '150px' : '40px')};
-  padding: 15px;
-  border: 2px solid ${({ theme }) => theme.color.silver};
-  border-radius: 10px;
-  color: ${({ theme }) => theme.color.gray};
-  background-color: ${({ theme }) => theme.color.white}};
-  transition: all 0.3s ease-in-out;
-  font-size: 14px;
-  outline: none;
-  border-color: ${({ theme }) => theme.color.silver};
-  &:hover,
-  &:focus {
-    border-color: ${({ theme }) => theme.color.primary};
-  }
-
-  ${mq('large')} {
-    font-size: 16px;
-    height: ${({ isTextarea }) => (isTextarea ? '200px' : '50px')};
-    padding: 20px;
-    width: 100%;
-  }
-`
-
-export const Button = styled.button`
-  margin-top: 3rem;
-  -webkit-font-smoothing: antialiased;
-  font: inherit;
-  overflow: visible;
-  -webkit-appearance: button;
-  box-sizing: border-box;
-  transition: all 0.2s ease-in-out;
-  border: 0;
-  box-shadow: 0 7px 16px 0 rgba(0, 0, 0, 0.2);
-  color: ${({ theme }) => theme.color.white};
-  cursor: pointer;
-  font-weight: 700;
-  letter-spacing: 2px;
-  line-height: 1;
-  text-align: center;
-  text-decoration: none;
-  text-transform: uppercase;
-  white-space: normal;
-  background-color: ${({ theme }) => theme.color.primary};
-  border-radius: 10px;
-  display: inline-block;
-  font-size: 12px;
-  width: auto;
-  padding: 22px 36px 20px;
-  margin-left: 0px;
-  margin-right: 0px;
-  &:hover {
-    color: ${({ theme }) => theme.color.white};
-    outline-offset: '3px';
-    box-shadow: none;
-  }
-  ${mq('tablet')} {
-    align-self: center;
-    width: 200px;
-    font-size: 14px;
-  }
-`
-
-export const FormErrorWrapper = styled.div`
-  padding: 10px;
-  background-color: #fff3f3;
-  border-radius: 4px;
-  margin-bottom: 20px;
-  border-left: 4px solid #f44336;
-`
-
-export const FormErrorText = styled.p`
-  color: #f44336;
+export const Form = styled.form`
+  max-width: 40rem;
   margin: 0;
 `
 
-export const FormErrorMessage = styled.small`
+export const Field = styled.div`
+  margin-bottom: 1.25rem;
+
+  label {
+    display: block;
+    margin-bottom: 0.375rem;
+    font-size: 1.0625rem;
+    font-weight: 700;
+  }
+`
+
+// The frame heats up at once when chosen and cools down slowly afterwards
+const inputStyles = css`
   display: block;
-  color: #666;
-  margin-top: 5px;
+  width: 100%;
+  padding: 0.75rem 0.875rem;
+  border: 1px solid ${FORGE_COLORS.textSecondary};
+  border-radius: 0;
+  background: ${FORGE_COLORS.white};
+  color: ${FORGE_COLORS.iron};
+  font: inherit;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  appearance: none;
+  transition: border-color 0.9s ease-out, box-shadow 0.9s ease-out;
+
+  &:focus {
+    outline: none;
+    border-color: ${FORGE_COLORS.ember};
+    box-shadow: inset 0 0 0 1px ${FORGE_COLORS.ember};
+    transition-duration: 0.1s;
+  }
+`
+
+export const Input = styled.input(inputStyles)
+
+export const TextArea = styled.textarea`
+  ${inputStyles}
+  min-height: 10rem;
+  resize: vertical;
+`
+
+export const FormError = styled.p`
+  margin: 0 0 1.25rem;
+  color: ${FORGE_COLORS.emberDark};
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.5;
+`
+
+export const Check = styled.svg`
+  display: block;
+  width: 4rem;
+  height: 4rem;
+  margin-bottom: 1rem;
+
+  path {
+    fill: none;
+    stroke: ${FORGE_COLORS.iron};
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 1 2;
+    animation: ${drawPath} 0.5s ease-out both, ${coolStroke} 3s linear both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    path {
+      animation: none;
+    }
+  }
 `

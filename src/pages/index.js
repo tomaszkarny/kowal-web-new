@@ -3,7 +3,9 @@ import { graphql } from 'gatsby'
 
 import { Layout } from 'components/Layout/Layout'
 import { Hero } from 'components/Home/Hero/Hero'
-import { SectionMain } from 'components/Home/Hero/SectionMain/SectionMain'
+import { Offer } from 'components/Home/Offer/Offer'
+import { Workshop } from 'components/Home/Workshop/Workshop'
+import { ContactBlock } from 'components/Contact/ContactBlock'
 import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
 import { FAQSchema } from 'components/SEO/FAQSchema'
@@ -11,15 +13,16 @@ import { ServiceSchema } from 'components/SEO/ServiceSchema'
 import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
 import { detectLanguageForSEO, getSEOTranslations } from 'utils/seoLanguageDetection'
 
-import { SECTION_IDS } from 'consts/sectionID'
-import { WEBSITE_URL, EMAIL_ADDRESS, FACEBOOK_URL, INSTAGRAM_URL } from 'consts/contactDetails'
+import { WEBSITE_URL, EMAIL_ADDRESS, FACEBOOK_URL } from 'consts/contactDetails'
 import { getFAQData } from 'utils/faqData'
 
 function IndexPage() {
   return (
   <Layout>
     <Hero />
-    <SectionMain id={SECTION_IDS.MAIN} />
+    <Offer />
+    <Workshop />
+    <ContactBlock />
   </Layout>
   )
 }
@@ -88,10 +91,7 @@ export function Head({ location, pageContext }) {
             postalCode: '15-378',
             addressCountry: 'PL',
           },
-          sameAs: [
-            FACEBOOK_URL,
-            INSTAGRAM_URL,
-          ],
+          sameAs: [FACEBOOK_URL],
         })}
       </script>
       {/* WebSite Schema */}

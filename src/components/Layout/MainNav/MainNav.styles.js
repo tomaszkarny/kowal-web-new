@@ -1,74 +1,129 @@
 import styled from '@emotion/styled'
+import { Link } from 'gatsby-plugin-react-i18next'
+
+import {
+  FORGE_COLORS,
+  FORGE_TYPOGRAPHY,
+  PAGE_GUTTER,
+  PAGE_WIDTH,
+  TextAnchor,
+} from 'components/Cities/styles'
+import { heatOnHover } from 'components/common/animations/hotMetal'
 import { mq } from 'utils/mediaQueries'
 
-export const MainNavWrapper = styled.nav`
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: ${({ theme }) => theme.color.light};
+export const HEADER_HEIGHT = '4.5rem'
 
-  color: black;
+export const Header = styled.header`
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 9;
+  background: ${FORGE_COLORS.white};
+  border-bottom: 1px solid ${FORGE_COLORS.cardBorder};
+`
+
+export const HeaderInner = styled.div`
   display: flex;
   align-items: center;
-  justify-content: center;
-  z-index: 9;
-  flex-direction: column;
-  transform: translateX(${({ isOpen }) => (isOpen ? '0' : '-100%')});
-  transition: transform 0.25s ease-in-out;
+  justify-content: space-between;
+  gap: clamp(0.75rem, 4vw, 1.5rem);
+  max-width: ${PAGE_WIDTH};
+  height: calc(${HEADER_HEIGHT} - 1px);
+  margin: 0 auto;
+  padding: 0 ${PAGE_GUTTER};
+`
+
+export const Wordmark = styled(Link)`
+  color: ${FORGE_COLORS.iron};
+  font-family: ${FORGE_TYPOGRAPHY.heading};
+  font-size: clamp(1.25rem, 6.2vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.1;
+  text-decoration: none;
+  white-space: nowrap;
+
+  span {
+    display: block;
+    color: ${FORGE_COLORS.textSecondary};
+    font-family: ${FORGE_TYPOGRAPHY.body};
+    font-size: 0.9375rem;
+    font-weight: 400;
+    line-height: 1.3;
+  }
+`
+
+/** On phones, always at hand next to the menu button */
+export const CallLink = styled(TextAnchor)`
+  margin-left: auto;
+  padding: 0.75rem 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
 
   ${mq('medium')} {
-    height: 70px;
-    align-items: center;
-    align-items: flex-end;
+    display: none;
+  }
+`
 
-    transform: none;
-    transition: background-color 0.3s ease, box-shadow 0.3s ease,
-      backdrop-filter 0.3s ease;
+export const Navigation = styled.nav`
+  position: fixed;
+  inset: ${HEADER_HEIGHT} 0 0;
+  overflow-y: auto;
+  padding: 1rem ${PAGE_GUTTER} 2rem;
+  background: ${FORGE_COLORS.white};
+  /* Hidden, not only moved away, so the closed menu cannot take the focus */
+  visibility: ${({ isOpen }) => (isOpen ? 'visible' : 'hidden')};
 
-    background-color: ${({ isScrolled }) =>
-      isScrolled
-        ? 'rgba(248, 248, 248, 0.95)'
-        : 'rgba(248, 248, 248, 0.6)'};
-    backdrop-filter: ${({ isScrolled }) =>
-      isScrolled ? 'blur(10px)' : 'none'};
-    box-shadow: ${({ isScrolled }) =>
-      isScrolled
-        ? '0 2px 20px rgba(0, 0, 0, 0.08)'
-        : 'none'};
+  ${mq('medium')} {
+    position: static;
+    overflow: visible;
+    padding: 0;
+    visibility: visible;
   }
 `
 
 export const NavItems = styled.ul`
+  list-style: none;
   margin: 0;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+
+  li {
+    margin: 0;
+    border-bottom: 1px solid ${FORGE_COLORS.cardBorder};
+  }
 
   ${mq('medium')} {
     display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    overflow: hidden;
+    gap: clamp(1rem, 1.9vw, 1.625rem);
+
+    li {
+      border: 0;
+    }
+
+    /* On wide screens the company name leads to the home page */
+    li:first-of-type {
+      display: none;
+    }
   }
 `
 
-export const NavItem = styled.li`
-  margin: 20px 0;
-  list-style: none;
+/** On screens wide enough for it to fit next to the menu */
+export const HeaderPhone = styled.a`
+  display: none;
+  padding: 0.5rem 0.875rem;
+  border: 2px solid ${FORGE_COLORS.iron};
+  border-radius: 3px;
+  color: ${FORGE_COLORS.iron};
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+  ${heatOnHover}
 
-  /* font-family: */
-  opacity: ${({ isOpen }) => (isOpen ? '1' : '0')};
-  transition: opacity 0.25s 0.2s ease-in-out;
-  ${mq('medium')} {
-    opacity: 1;
-    margin: 0;
-    padding-left: 0;
-    &:last-of-type {
-      margin-right: 20px;
-    }
+  ${mq('large')} {
+    display: block;
+  }
+
+  &:hover {
+    border-color: ${FORGE_COLORS.ember};
   }
 `

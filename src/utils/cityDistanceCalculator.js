@@ -33,52 +33,19 @@ const calculateDistance = (lat1, lng1, lat2, lng2) => {
 }
 
 /**
- * Calculate travel time based on distance
+ * Estimate travel time, the same notation works in Polish and English
  * @param {number} distance - Distance in kilometers
- * @returns {object} Travel time in Polish and English
+ * @returns {string} Travel time such as "1 h 5 min"
  */
 const calculateTravelTime = (distance) => {
-  const hours = distance / AVERAGE_SPEED
   // Straight-line estimate, so round to 5 minutes instead of implying precision
-  const totalMinutes = Math.round((hours * 60) / 5) * 5
-  
-  if (totalMinutes === 0) {
-    return {
-      pl: '0 minut',
-      en: '0 minutes'
-    }
-  }
-  
-  if (totalMinutes < 60) {
-    return {
-      pl: `${totalMinutes} minut`,
-      en: `${totalMinutes} minutes`
-    }
-  }
-  
-  const h = Math.floor(totalMinutes / 60)
-  const m = totalMinutes % 60
-  
-  if (m === 0) {
-    return {
-      pl: h === 1 ? '1 godzina' : `${h} godziny`,
-      en: h === 1 ? '1 hour' : `${h} hours`
-    }
-  }
-  
-  const plForm = (n, one, few, many) => {
-    if (n === 1) return one
-    return n < 5 ? few : many
-  }
-  const plHour = plForm(h, 'godzina', 'godziny', 'godzin')
-  const enHour = h === 1 ? 'hour' : 'hours'
-  const plMin = plForm(m, 'minuta', 'minuty', 'minut')
-  const enMin = m === 1 ? 'minute' : 'minutes'
-  
-  return {
-    pl: `${h} ${plHour} ${m} ${plMin}`,
-    en: `${h} ${enHour} ${m} ${enMin}`
-  }
+  const totalMinutes = Math.round((distance / AVERAGE_SPEED) * 60 / 5) * 5
+  const hours = Math.floor(totalMinutes / 60)
+  const minutes = totalMinutes % 60
+
+  return [hours && `${hours} h`, minutes && `${minutes} min`]
+    .filter(Boolean)
+    .join(' ')
 }
 
 /**
@@ -98,7 +65,7 @@ const processCityData = (city) => {
   const freeDelivery = distance <= FREE_DELIVERY_RADIUS
   const deliveryCost = freeDelivery
     ? 0
-    : Math.round((distance - FREE_DELIVERY_RADIUS) * DELIVERY_RATE)
+    : (distance - FREE_DELIVERY_RADIUS) * DELIVERY_RATE
   
   return {
     ...city,

@@ -39,7 +39,9 @@ module.exports = {
           quality: 80,
           formats: [`auto`, `webp`, `avif`],
           placeholder: `blurred`,
-          breakpoints: [576, 768, 992, 1200, 1400, 1920]
+          // Phones and desktops, at one and two device pixels per CSS pixel
+          breakpoints: [420, 680, 828, 1080, 1366],
+          avifOptions: { quality: 50 },
         }
       },
     },
@@ -146,7 +148,7 @@ module.exports = {
         lang: `pl`,
         start_url: `/`,
         background_color: `#ffffff`,
-        theme_color: `#e85c41`,
+        theme_color: `#ffffff`,
         display: `standalone`,
         icon: `src/assets/images/anvil_2.webp`, // Using anvil as icon - square image
         icons: [

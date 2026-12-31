@@ -1,150 +1,31 @@
 import React from 'react'
 import { graphql } from 'gatsby'
-import { useTranslation } from 'react-i18next'
-import { Layout } from 'components/Layout/Layout'
-import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
-import { ServiceSchema } from 'components/SEO/ServiceSchema'
+
+import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema/LocalBusinessSchema'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
+import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
 import { FAQSchema } from 'components/SEO/FAQSchema'
 import { HowToSchema } from 'components/SEO/HowToSchema'
-import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema/LocalBusinessSchema'
+import { ServiceSchema } from 'components/SEO/ServiceSchema'
+import { FenceTypes } from 'components/Services/FenceSpans'
+import { ServicePage } from 'components/Services/ServicePage'
 import { WEBSITE_URL } from 'consts/contactDetails'
-import {
-  ServiceHero,
-  ServiceTypes,
-  ServiceFeatures,
-  ProcessSteps,
-  ServiceGallery,
-  ServiceContact,
-  RelatedServices,
-  QualityIcon,
-  DesignIcon,
-  WarrantyIcon,
-} from 'components/Services'
 
-function OgrodzeniaNaZamowieniePage({ pageContext }) {
-  const { t } = useTranslation(['services', 'common'])
-  const language = pageContext?.i18n?.language || 'pl'
-
-  // Why choose us features
-  const whyFeatures = [
-    {
-      icon: <QualityIcon />,
-      title: t('services:fences.why.quality.title'),
-      text: t('services:fences.why.quality.text'),
-    },
-    {
-      icon: <DesignIcon />,
-      title: t('services:fences.why.design.title'),
-      text: t('services:fences.why.design.text'),
-    },
-    {
-      icon: <WarrantyIcon />,
-      title: t('services:fences.why.warranty.title'),
-      text: t('services:fences.why.warranty.text'),
-    },
-  ]
-
-  // Fence types data
-  const fenceTypes = [
-    {
-      title: t('services:fences.types.classic.title'),
-      description: t('services:fences.types.classic.text'),
-    },
-    {
-      title: t('services:fences.types.modern.title'),
-      description: t('services:fences.types.modern.text'),
-    },
-    {
-      title: t('services:fences.types.decorative.title'),
-      description: t('services:fences.types.decorative.text'),
-    },
-  ]
-
-  // Process steps data
-  const processSteps = [
-    {
-      number: 1,
-      title: t('services:fences.process.step1.title'),
-      description: t('services:fences.process.step1.text'),
-    },
-    {
-      number: 2,
-      title: t('services:fences.process.step2.title'),
-      description: t('services:fences.process.step2.text'),
-    },
-    {
-      number: 3,
-      title: t('services:fences.process.step3.title'),
-      description: t('services:fences.process.step3.text'),
-    },
-    {
-      number: 4,
-      title: t('services:fences.process.step4.title'),
-      description: t('services:fences.process.step4.text'),
-    },
-    {
-      number: 5,
-      title: t('services:fences.process.step5.title'),
-      description: t('services:fences.process.step5.text'),
-    },
-  ]
-
+function CustomFencesPage({ data }) {
   return (
-    <Layout>
-      <ServiceHero
-        title={t('services:fences.hero.title')}
-        subtitle={t('services:fences.hero.subtitle')}
-        ctaText={t('services:fences.hero.cta')}
-        variant="fences"
-      />
-
-      <ServiceFeatures
-        title={t('services:fences.why.title')}
-        features={whyFeatures}
-        columns={3}
-      />
-
-      <ServiceTypes
-        title={t('services:fences.types.title')}
-        types={fenceTypes}
-        columns={3}
-        background="light"
-      />
-
-      <ProcessSteps
-        title={t('services:fences.process.title')}
-        steps={processSteps}
-      />
-
-      <ServiceGallery
-        title={t('services:fences.gallery.title')}
-        variant="fences"
-        limit={8}
-        viewMoreText={t('services:fences.gallery.viewMore')}
-        viewMoreHref="/gallery/wrought-iron-fences/"
-      />
-
-      <RelatedServices
-        sectionTitle={t('services:fences.relatedServices.title')}
-        serviceTitle={t('services:fences.relatedServices.gates.title')}
-        serviceDescription={t('services:fences.relatedServices.gates.description')}
-        servicePath="/services/custom-gates/"
-        language={language}
-      />
-
-      <ServiceContact
-        title={t('services:fences.contact.title')}
-        text1={t('services:fences.contact.text1')}
-        text2={t('services:fences.contact.text2')}
-        hours={t('services:fences.contact.hours')}
-        ctaText={t('services:fences.contact.cta')}
-      />
-    </Layout>
+    <ServicePage
+      service="fences"
+      hero={data.hero}
+      heroFocus="25%"
+      photos={data.photos.nodes}
+      photoRows={[2, 2]}
+    >
+      <FenceTypes photos={data} />
+    </ServicePage>
   )
 }
 
-export default OgrodzeniaNaZamowieniePage
+export default CustomFencesPage
 
 export function Head({ location, pageContext }) {
   const language = pageContext?.i18n?.language || 'pl'
@@ -261,6 +142,43 @@ export function Head({ location, pageContext }) {
 
 export const query = graphql`
   query ($language: String!) {
+    hero: file(relativePath: { eq: "cities/hero-fences.png" }) {
+      childImageSharp {
+        ...PageHeroPhoto
+      }
+    }
+    classic: file(relativePath: { eq: "gallery/fences/fences_9.JPG" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    modern: file(relativePath: { eq: "gallery/fences/fences_6.JPG" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    decorative: file(relativePath: { eq: "gallery/fences/fences_8.JPG" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    photos: allFile(
+      filter: {
+        relativePath: {
+          in: [
+            "gallery/fences/fences_2.JPG"
+            "gallery/fences/fences_4.JPG"
+            "gallery/fences/fences_5.JPG"
+            "gallery/fences/fences_7.JPG"
+          ]
+        }
+      }
+      sort: { name: ASC }
+    ) {
+      nodes {
+        ...GalleryPhoto
+      }
+    }
     locales: allLocale(filter: { language: { eq: $language } }) {
       edges {
         node {

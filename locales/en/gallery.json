@@ -1,100 +1,57 @@
 {
-  "hero": {
-    "title": "Artistic Blacksmithing Gallery",
-    "subtitle": "Over 30 years of hand-forging expertise — gates, railings, fences and decorative elements",
-    "stats": {
-      "gates": "200+",
-      "gatesLabel": "Gates",
-      "railings": "300+",
-      "railingsLabel": "Railings",
-      "fences": "150+",
-      "fencesLabel": "Fences"
-    }
-  },
+  "lead": "Driveway gates, stair and balcony railings, fences and decorative pieces from our workshop. We can fit any pattern to your dimensions.",
   "filterBar": {
-    "showing": "Showing {{count}} images",
+    "showing": "Number of photos: {{count}}",
     "ariaLabel": "Filter gallery by category"
   },
-  "title": "Our Sample Works",
-  "intro": {
-    "title": "Artistic Blacksmithing Portfolio",
-    "description": "Over 100 artistic blacksmithing projects with 30 years of experience — driveway gates, staircase and balcony railings, property fences and decorative elements. Every project is custom-made from high-quality steel, combining traditional forging techniques with modern designs. Contact us for a free quote and consultation."
-  },
-  "backToGallery": "Back to Gallery",
-  "filter": "Filter By Category",
-  "emptyState": "No images found in this category",
   "categories": {
-    "all": "All Works",
-    "balustrades": "Balustrades",
+    "all": "All",
     "gates": "Gates",
+    "balustrades": "Railings",
     "fences": "Fences",
-    "decorative_elements": "Decorative Elements"
+    "decorative_elements": "Decorative pieces"
   },
-  "imageClickToEnlarge": "{{name}} — click to enlarge",
-  "faqHeading": "Frequently Asked Questions",
   "subcategories": {
     "balustrades": {
-      "exterior": "Exterior Balustrades",
-      "interior": "Interior Balustrades",
-      "ariaLabel": "Filter balustrades"
+      "all": "All railings",
+      "interior": "Interior",
+      "exterior": "Exterior",
+      "ariaLabel": "Type of railing"
     }
   },
-  "descriptions": {
-    "balustrades": "Elegant railings for staircases, balconies and terraces",
-    "balustrades_exterior": "Durable outdoor railings designed to withstand the elements",
-    "balustrades_interior": "Sophisticated indoor railings with intricate detailing",
-    "gates": "Custom entrance gates for residential and commercial properties",
-    "fences": "Perimeter fencing solutions combining security and aesthetics",
-    "decorative_elements": "Ornamental metalwork features for interior and exterior use"
+  "lightbox": {
+    "close": "Close",
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "enterFullscreen": "Full screen",
+    "exitFullscreen": "Exit full screen"
   },
-  "filterLabels": {
-    "showAll": "Show All",
-    "resetFilters": "Reset Filters",
-    "sortBy": "Sort By",
-    "newest": "Newest",
-    "oldest": "Oldest",
-    "aToZ": "A to Z"
-  },
+  "faqHeading": "Frequently asked questions",
   "categoryPages": {
     "gates": {
-      "h1": "Wrought Iron Gates Gallery – Designs & Projects",
-      "intro": "Browse our gallery of wrought iron gates crafted in our artistic blacksmithing workshop. Each gate is custom-made to order – from double-leaf driveway gates to modern sliding gates with automation. Find inspiration and designs to choose the perfect project for your property.",
-      "ctaService": "See our gates offer",
-      "ctaGallery": "See all projects",
-      "imageCount": "200+ projects"
+      "h1": "Wrought iron gates gallery: designs and projects",
+      "intro": "Double-leaf gates, sliding gates and wickets we have made to order. Choose a pattern and we will fit it to your entrance.",
+      "ctaService": "Custom gates"
     },
     "balustrades": {
-      "h1": "Wrought Iron Railings Gallery – Stair, Balcony, Terrace",
-      "intro": "Discover our gallery of wrought iron railings – from elegant interior stair railings to durable balcony and terrace railings. Each railing is hand-forged from the highest quality steel with anti-corrosion protection. Find inspiration for your project.",
-      "ctaService": "See our railings offer",
-      "ctaGallery": "See all projects",
-      "imageCount": "300+ projects"
+      "h1": "Wrought iron railings gallery: stair, balcony, terrace",
+      "intro": "Interior and exterior railings, forged by hand and protected against corrosion. We can fit any pattern to your stairs, balcony or terrace.",
+      "ctaService": "Custom railings"
     },
     "fences": {
-      "h1": "Wrought Iron Fences Gallery – Designs & Inspiration",
-      "intro": "Browse our gallery of wrought iron fences – property fences, wrought iron panels in classic and modern styles. All fences are made from galvanized steel with a 5-year warranty. Choose a design or order a custom fence.",
-      "ctaService": "See our fences offer",
-      "ctaGallery": "See all projects",
-      "imageCount": "150+ projects"
-    }
+      "h1": "Wrought iron fences gallery: designs and inspiration",
+      "intro": "Classic and modern property fences made of galvanised steel, with a 5-year warranty. Choose a pattern or order a fence to your own design.",
+      "ctaService": "Custom fences"
+    },
+    "ctaGallery": "All photos"
   },
   "categorySection": {
-    "title": "Browse by Category",
-    "gates": {
-      "name": "Wrought Iron Gates",
-      "description": "Driveway, double-leaf, sliding gates — 200+ projects",
-      "count": "200+ projects"
-    },
-    "balustrades": {
-      "name": "Wrought Iron Railings",
-      "description": "Stair, balcony, terrace railings — 300+ projects",
-      "count": "300+ projects"
-    },
-    "fences": {
-      "name": "Wrought Iron Fences",
-      "description": "Classic and modern property fences — 150+ projects",
-      "count": "150+ projects"
-    }
+    "title": "Separate galleries",
+    "gates": "Wrought iron gates",
+    "balustrades": "Wrought iron railings",
+    "fences": "Wrought iron fences"
   },
   "images": {
     "Balustrades_1": "Classic Wrought Iron Balustrade",
@@ -174,18 +131,18 @@
     "bramy8": "Driveway gate with central ornament and forged spearheads",
     "bramy9": "Gate detail with naturalistic branch and leaf motif",
     "bramy10": "Double-leaf gate combining wood with wrought branch motif",
-    "bramy11": "Gate panel in naturalistic style — forged branches",
+    "bramy11": "Gate panel in naturalistic style: forged branches",
     "bramy12": "Wrought gate with grapevine motif and spearheads",
     "bramy13": "Detail of forged bars styled as branches",
     "bramy14": "Prestigious double-leaf gate with arch and scroll ornament",
-    "bramy15": "Detail of a gate's ornamental band — forged leaves and spirals",
+    "bramy15": "Detail of a gate's ornamental band: forged leaves and spirals",
     "bramy16": "Wrought wicket with circular ornament and spearheads",
     "bramy17": "Classic driveway gate with straight bars and spearheads",
     "bramy18": "Sliding gate with central medallion and forged spearheads",
     "balu1": "Wrought staircase railing with ornament on wooden stairs",
     "balu2": "Mezzanine railing with branch motif and wooden handrail",
     "balu3": "Wrought balcony railing with delicate scroll ornament",
-    "balu4": "Railing detail — forged leaves and tendrils",
+    "balu4": "Railing detail: forged leaves and tendrils",
     "balu5": "French balcony railing with organic grass motif",
     "balu6": "Staircase railing with baroque scrolls and wooden handrail",
     "balu7": "Exterior entrance stair railing with leaf motif",
@@ -195,7 +152,7 @@
     "balu11": "Detail of a branch railing with forged leaves",
     "balu12": "Bowed balcony railing with wrought ornament",
     "balu13": "Terrace railing with grass and bulrush motif",
-    "balu14": "Interior mezzanine railing — forged branches",
+    "balu14": "Interior mezzanine railing: forged branches",
     "balu15": "Wooden house balcony with bowed wrought railing",
     "balu16": "Balcony railing with rich scroll and leaf ornament",
     "balu17": "Balcony railing with vertical bars and ornamental frieze",
@@ -213,18 +170,18 @@
     "elo2": "Forged branch decoration with leaves and cones",
     "elo3": "Ornamental wrought grille with grapevine motif",
     "elo4": "Gilded detail of a forged branch with rose",
-    "elo5": "Gate post finial — forged spearheads and ornament",
+    "elo5": "Gate post finial: forged spearheads and ornament",
     "elo6": "Forged door hardware with ornamental lock plate",
     "elo7": "Hand-forged door handle with backplate on wooden door",
     "elo8": "Forged handle with leaf-shaped backplate",
     "elo9": "Ornamental wrought cross with rosettes on a facade",
-    "elo10": "Gilded forged rose — blacksmith sculpture",
+    "elo10": "Gilded forged rose, blacksmith sculpture",
     "elo11": "Wrought garden gazebo with hipped roof",
-    "elo12": "Forged seven-branched candelabrum — menorah",
+    "elo12": "Forged seven-branched candelabrum (menorah)",
     "elo13": "Fence finial detail with forged leaves",
     "ogrodz1": "Wrought fence with large scrolls on a brick base",
     "ogrodz2": "Fence panel with rich ornament at brick posts",
-    "ogrodz3": "Fence detail — large forged spirals",
+    "ogrodz3": "Fence detail: large forged spirals",
     "ogrodz4": "Wrought wicket with scrolls between brick pillars",
     "ogrodz5": "Modern wrought fence with simple geometry",
     "ogrodz6": "Fence panel with circle motif and arched top",
@@ -232,8 +189,8 @@
     "ogrodz8": "Fence with wavy top rail and forged leaves",
     "ogrodz9": "Wrought fence on a clinker brick base",
     "ogrodz10": "Classic fence panel with spearheads and central ornament",
-    "ogrodz11": "Fence ornament detail — forged leaves with patina",
-    "ogrodz12": "Wrought fence with arches and spearheads — corner detail",
+    "ogrodz11": "Fence ornament detail: forged leaves with patina",
+    "ogrodz12": "Wrought fence with arches and spearheads, corner detail",
     "ogrodz13": "Entrance wicket with forged scrolls",
     "ogrodz14": "Rustic wrought wicket with medallion between brick posts"
   }

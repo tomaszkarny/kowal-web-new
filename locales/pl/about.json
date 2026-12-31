@@ -1,43 +1,31 @@
 {
-  "title": "Pracownia Kowalstwa Artystycznego Tadeusza Karny",
-  "description": "Pracownia Kowalstwa Artystycznego Tadeusza Karny powstała w 1993 roku. Właściciel pracowni zdobył bogate doświadczenie podczas zatrudnienia w Pracowni Konserwacji Zabytków w Białymstoku, dzięki temu posiada uprawnienia konserwatorskie, oraz wszechstronne kwalifikacje, które obecnie wykorzystuje prowadząc własną działalność.",
-  "ourWorks": "Nasze wyroby znajdują się między innymi w:",
-  "mainImageAlt": "Właściciel pracowni",
-  "secondImageAlt": "Kowadło",
-  "contactUs": "Skontaktuj się z nami",
-  "viewGallery": "Zobacz galerię",
-  "locations_hasbach": "Pałacyku Hasbacha w Białymstoku",
-  "locations_lubomirski": "Pałacyku Lubomirskich",
-  "locations_voivodeshipOffice": "Urzędzie Wojewódzkim w Białymstoku",
-  "locations_mpec": "Siedzibie MPEC (ul. Warszawska w Białymstoku)",
-  "locations_birkBud": "Siedzibie Birk-Budu",
-  "locations_university": "Uniwersytecie w Białymstoku",
-
-  "galleryTitle": "Nasza Pracownia",
-  "galleryDescription": "Poznaj miejsce, w którym powstają nasze wyjątkowe wyroby kowalstwa artystycznego.",
-  "ownerCaption": "Właściciel: Tadeusz Karny",
-  "workshopCaption": "Pracownia i Narzędzia",
-
-  "craftTitle": "Nasze Rzemiosło",
-  "craftDescription": "Kowalstwo artystyczne to połączenie tradycji, siły i kreatywności. Każdy element jest ręcznie kuty, formowany w ogniu i wykańczany z dbałością o detale. Używamy sprawdzonych technik, aby tworzyć unikalne bramy, balustrady i elementy dekoracyjne, które przetrwają próbę czasu.",
-  "craftImageAlt": "Proces kowalstwa artystycznego",
-  "craft_handForged": "Ręczne wykuwanie każdego elementu",
-  "craft_traditional": "Tradycyjne techniki kowalskie",
-  "craft_detail": "Dbałość o każdy detal",
-  "craft_experience": "Wieloletnie doświadczenie",
-
-  "testimonialsTitle": "Opinie Klientów",
-  "testimonialsDescription": "Poznaj opinie naszych klientów na temat współpracy z nami i jakości naszych usług.",
-  "testimonials_adamKolodziej": "Pracownia Kowalstwa Artystycznego Tadeusza Karny wykonała dla nas piękną bramę wjazdową. Jakość wykonania przewyższyła nasze oczekiwania.",
-  "testimonials_adamKolodziej_author": "Adam Kołodziej",
-  "testimonials_adamKolodziej_company": "Właściciel posesji w Białymstoku",
-  "testimonials_majaKowalczyk": "Współpraca z Panem Tadeuszem to czysta przyjemność. Profesjonalne podejście i dbałość o każdy detal. Polecam!",
-  "testimonials_majaKowalczyk_author": "Maja Kowalczyk",
-  "testimonials_majaKowalczyk_company": "Architekt wnętrz",
-  "testimonials_tomaszBorkowski": "Zamówiliśmy balustrady do naszego biura. Efekt jest zachwycający, a realizacja przebiegła sprawnie i terminowo.",
-  "testimonials_tomaszBorkowski_author": "Tomasz Borkowski",
-  "testimonials_tomaszBorkowski_company": "Kierownik Działu Technicznego, Przedsiębiorstwo Budowlane Podlasie",
-
-  "locationsTitle": "Nasze Realizacje",
-  "locationsDescription": "Nasze prace można podziwiać w wielu prestiżowych miejscach w całej Polsce."
+  "title": "Pracownia Kowalstwa Artystycznego Tadeusz Karny",
+  "lead": "Działamy od 1993 roku. Kujemy na wymiar bramy, balustrady, ogrodzenia i elementy ozdobne.",
+  "heroAlt": "Kuty liść i narzędzia kowalskie na drewnianym stole",
+  "owner": {
+    "title": "Kowal z uprawnieniami konserwatorskimi",
+    "text": "Tadeusz Karny zdobył doświadczenie w Pracowni Konserwacji Zabytków w Białymstoku i ma uprawnienia konserwatorskie. Dziś korzysta z nich we własnej pracowni.",
+    "alt": "Tadeusz Karny przed zdjęciami swoich bram i ogrodzeń"
+  },
+  "craft": {
+    "title": "Od ognia do gotowego wzoru",
+    "text": "Stal grzejemy, aż zacznie świecić, i formujemy młotem na kowadle. Gdy ostygnie, wraca do ognia. Tak powstaje każdy liść, zwój i grot, dlatego nie ma dwóch takich samych.",
+    "video": "Rozgrzany do żółtości pręt stalowy w ogniu",
+    "pause": "Zatrzymaj film",
+    "play": "Odtwórz film"
+  },
+  "places": {
+    "title": "Gdzie zobaczysz nasze prace",
+    "items": [
+      "Pałac Branickich w Białymstoku",
+      "Pałacyk Hasbacha w Białymstoku",
+      "Pałacyk Lubomirskich",
+      "Urząd Wojewódzki w Białymstoku",
+      "Uniwersytet w Białymstoku",
+      "Siedziba MPEC przy ul. Warszawskiej w Białymstoku",
+      "Siedziba Birk-Budu"
+    ],
+    "gallery": "Zobacz zdjęcia w galerii",
+    "reviews": "Przeczytaj opinie w Google"
+  }
 }

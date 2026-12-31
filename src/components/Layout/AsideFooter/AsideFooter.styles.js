@@ -1,16 +1,11 @@
 import styled from '@emotion/styled'
 
-export const StyledSection = styled.section`
-  font-weight: 400;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  box-sizing: inherit;
-  border-top: 1px solid #333333;
+import { PAGE_GUTTER, PAGE_WIDTH } from 'components/Cities/styles'
 
-  font-size: 12px;
-  line-height: 1;
-  padding: 1rem;
-  background: #171727;
-  text-align: center;
-  color: #fff;
+export const Copyright = styled.p`
+  max-width: ${PAGE_WIDTH};
+  margin: 0 auto;
+  padding: 4.5rem ${PAGE_GUTTER} 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
 `

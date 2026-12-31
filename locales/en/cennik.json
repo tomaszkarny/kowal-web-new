@@ -1,6 +1,12 @@
 {
-  "h1": "Wrought Iron Quotes – Tailored to Every Project",
-  "intro": "Every gate, railing and fence is designed and forged to order, so we quote each project individually. Tell us about your idea and we will prepare a free quote tailored to the design, dimensions and installation site.",
+  "h1": "Quotes for wrought iron work",
+  "intro": "We forge gates, railings and fences to order, so we quote every project individually. Tell us about your idea and we will prepare a free quote.",
+  "figure": {
+    "alt": "Forged panel with scrolls and leaves between two brick posts",
+    "width": "width",
+    "height": "height",
+    "caption": "A photo of the site and these two dimensions are enough to start. Approximate ones are fine."
+  },
   "why": {
     "title": "Why we quote individually instead of using a price list",
     "text": "We do not publish a price list because no two artistic blacksmithing projects are the same. A figure given without knowing the project could be misleading. We prefer to understand your needs first and then present a specific offer."
@@ -10,55 +16,50 @@
     "items": [
       {
         "title": "Contact",
-        "description": "Call or write to us. A short description, approximate dimensions and photos of the installation site or a design you like are enough to start."
+        "text": "Call or write to us. A short description, approximate dimensions and photos of the installation site or a design you like are enough to start."
       },
       {
         "title": "Measurements",
-        "description": "We arrange a free on-site visit and take precise measurements."
+        "text": "We arrange a free on-site visit and take precise measurements."
       },
       {
         "title": "Design",
-        "description": "We prepare an individual design and choose the pattern, material and finish together with you."
+        "text": "We prepare an individual design and choose the pattern, material and finish together with you."
       },
       {
         "title": "Offer",
-        "description": "We present a detailed quote. Production starts only after you approve the design."
+        "text": "We present a detailed quote. Production starts only after you approve the design."
       }
     ]
   },
   "factors": {
     "title": "What affects the price?",
-    "intro": "The final price of a blacksmith product depends on many factors:",
     "items": [
       {
         "title": "Pattern complexity",
-        "description": "The more elaborate and ornate the pattern, the more time and materials are needed. Designs with plant motifs or Art Nouveau elements are more expensive than simple geometric projects."
+        "text": "The more elaborate and ornate the pattern, the more time and materials are needed. Designs with plant motifs or Art Nouveau elements are more expensive than simple geometric projects."
       },
       {
         "title": "Dimensions",
-        "description": "Larger gates, longer railings or fences require more material and labour, which is why precise measurements are the basis of every quote."
+        "text": "Larger gates, longer railings or fences require more material and labour, which is why precise measurements are the basis of every quote."
       },
       {
         "title": "Material",
-        "description": "We use highest-quality S235 and S355 wrought steel. On request, we can use stainless steel or non-ferrous metals, which affects the final price."
+        "text": "We use highest-quality S235 and S355 wrought steel. On request, we can use stainless steel or non-ferrous metals, which affects the final price."
       },
       {
         "title": "Finish",
-        "description": "We apply powder coating as standard. Options include hot-dip galvanizing, patination, and gilding. Each additional anti-corrosion treatment increases durability and cost."
+        "text": "We apply powder coating as standard. Options include hot-dip galvanizing, patination, and gilding. Each additional anti-corrosion treatment increases durability and cost."
       },
       {
         "title": "Automation",
-        "description": "Gates with electric drives (automation) cost more due to the actuator, remote control and installation. We offer reputable gate automation systems."
+        "text": "Gates with electric drives (automation) cost more due to the actuator, remote control and installation. We offer reputable gate automation systems."
       }
     ]
   },
   "cta": {
-    "title": "Request a free quote",
-    "description": "Every project is unique. Contact us and we will prepare a free quote tailored to your needs.",
-    "phone": "604 253 145",
-    "phoneLabel": "Call now",
-    "contactLink": "Go to contact",
-    "contactPath": "/en/contact/"
+    "button": "Ask for a quote",
+    "text": "Describe the project by phone or in a message. The quote is free."
   },
   "faq": {
     "title": "Frequently asked questions about quotes",

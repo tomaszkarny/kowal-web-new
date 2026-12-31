@@ -10,11 +10,25 @@ const path = require('path')
 const { CITIES } = require('./src/data/cities')
 const { getCityContent } = require('./src/data/cityContent')
 const { processCityData } = require('./src/utils/cityDistanceCalculator')
+const { keepNameAndPhone, keepTogether } = require('./src/utils/polishTypography')
 
 // Simple example to demonstrate the file exists and is properly configured
 exports.onPreInit = () => {
   console.log('Gatsby Node APIs are working!');
 };
+
+// Polish texts get their non-breaking spaces here, so that nobody has to type
+// them into the locale files. SEO tags read those files directly.
+exports.createResolvers = ({ createResolvers }) => {
+  createResolvers({
+    Locale: {
+      data: {
+        resolve: ({ language, data }) =>
+          language === 'pl' ? keepTogether(data) : keepNameAndPhone(data),
+      },
+    },
+  })
+}
 
 // Validation function for city data
 const validateCityData = (city, reporter) => {
@@ -58,7 +72,14 @@ const getCityPageContent = (city, language, reporter) => {
     }
   })
 
-  return { content, heroImage, topicImages }
+  // Same treatment as in createResolvers above, titles and descriptions for
+  // Google stay as they are
+  const texts =
+    language === 'pl'
+      ? { ...JSON.parse(keepTogether(JSON.stringify(content))), seo: content.seo }
+      : content
+
+  return { content: texts, heroImage, topicImages }
 }
 
 // Create city pages programmatically
@@ -249,8 +270,7 @@ exports.createPages = async ({ actions, reporter }) => {
       context: {
         category: category.id,
         categorySlug: category.slug,
-        imagePrefix: category.imagePrefix,
-        imageDir: category.imageDir,
+        photoPattern: `/^gallery/(${category.imageDir}/|${category.imagePrefix})/`,
         language: 'pl',
         i18n: {
           language: 'pl',
@@ -271,8 +291,7 @@ exports.createPages = async ({ actions, reporter }) => {
       context: {
         category: category.id,
         categorySlug: category.slug,
-        imagePrefix: category.imagePrefix,
-        imageDir: category.imageDir,
+        photoPattern: `/^gallery/(${category.imageDir}/|${category.imagePrefix})/`,
         language: 'en',
         i18n: {
           language: 'en',

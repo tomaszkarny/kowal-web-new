@@ -24,6 +24,7 @@ export const BUSINESS_NAME = BUSINESS_NAME_ML.pl // For backward compatibility
 export const EMAIL_ADDRESS = 'tadeusz_karny@wp.pl'
 export const PHONE_NUMBER = '+48 604 253 145' // Keep the original format with spaces
 export const PHONE_NUMBER_FORMATTED = '+48 604 253 145' // Formatted for display
+export const PHONE_LINK = `tel:${PHONE_NUMBER.replace(/\s/g, '')}` // For href
 
 /**
  * Formatted phone number for each language
@@ -68,9 +69,8 @@ export const ADDRESS_REGION = ADDRESS_ML.pl.region
 export const ADDRESS_COUNTRY = ADDRESS_ML.pl.country
 export const ADDRESS_COUNTRY_CODE = ADDRESS_ML.pl.countryCode
 
-// Social media profiles
+// The only social media profile of the company, there is no Instagram
 export const FACEBOOK_URL = 'https://www.facebook.com/kowalstwo.karny'
-export const INSTAGRAM_URL = 'https://www.instagram.com/kowalstwokarny'
 
 // Website information
 export const WEBSITE_URL = SITE_DOMAIN
@@ -79,6 +79,9 @@ export const LOGO_PATH = '/logo.png'
 // Google Maps information
 export const GOOGLE_MAP_DIRECTIONS = { lat: 53.0805839, lng: 23.1371503 } // Updated coordinates
 export const GOOGLE_MAPS_URL = 'https://www.google.com/maps/place/Pracownia+Kowalstwa+Artystycznego+-+Tadeusz+Karny/@53.0812043,23.1342586,17z/data=!4m15!1m8!3m7!1s0x471ff978a337baf5:0x86342f5404acd36b!2sHryniewicze+31,+15-378+Hryniewicze!3b1!8m2!3d53.0812043!4d23.1368335!16s%2Fg%2F11fq0k72hs!3m5!1s0x471ff978bd2b0fa3:0xe1a3131fbae4b7cd!8m2!3d53.0805839!4d23.1371503!16s%2Fg%2F1td1_01m?entry=ttu'
+
+// Company profile on Google, with opinions of clients
+export const GOOGLE_REVIEWS_URL = 'https://g.page/r/Cc235LofE6PhEBM'
 
 // Business details for LocalBusiness schema
 export const BUSINESS_TYPE = 'HomeAndConstructionBusiness'
@@ -94,7 +97,7 @@ export const BUSINESS_DESCRIPTION_ML = {
 // Default business description - backward compatibility
 export const BUSINESS_DESCRIPTION = BUSINESS_DESCRIPTION_ML.pl
 export const PRICE_RANGE = '$$'
-export const YEAR_ESTABLISHED = '1995'
+export const YEAR_ESTABLISHED = '1993'
 export const CURRENCIES_ACCEPTED = 'PLN'
 export const PAYMENT_ACCEPTED = ['Cash', 'CreditCard', 'BankTransfer']
 export const AREA_SERVED = ['Białystok', 'Podlaskie', 'Poland']
@@ -122,12 +125,12 @@ export const OPENING_HOURS = [
 export const OPENING_HOURS_ML = {
   pl: [
     {
-      days: 'Poniedziałek - Piątek',
-      hours: '7:30 - 16:00'
+      days: 'Poniedziałek–piątek',
+      hours: '7:30–16:00'
     },
     {
       days: 'Sobota',
-      hours: '9:00 - 15:00'
+      hours: '9:00–15:00'
     },
     {
       days: 'Niedziela',
@@ -136,12 +139,12 @@ export const OPENING_HOURS_ML = {
   ],
   en: [
     {
-      days: 'Monday - Friday',
-      hours: '7:30 AM - 4:00 PM'
+      days: 'Monday–Friday',
+      hours: '7:30 AM–4:00 PM'
     },
     {
       days: 'Saturday',
-      hours: '9:00 AM - 3:00 PM'
+      hours: '9:00 AM–3:00 PM'
     },
     {
       days: 'Sunday',
@@ -192,8 +195,7 @@ export const getNapInfo = (language = 'pl') => {
     openingHours: OPENING_HOURS_ML[lang],
     services: SERVICES_OFFERED[lang],
     social: {
-      facebook: FACEBOOK_URL,
-      instagram: INSTAGRAM_URL
+      facebook: FACEBOOK_URL
     },
     mapsUrl: GOOGLE_MAPS_URL,
     geoCoordinates: GOOGLE_MAP_DIRECTIONS,

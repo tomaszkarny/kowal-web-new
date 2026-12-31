@@ -77,10 +77,7 @@ export function LocalBusinessSchema({
       name: area
     })),
     foundingDate: YEAR_ESTABLISHED,
-    sameAs: [
-      napInfo.social.facebook || null,
-      napInfo.social.instagram || null
-    ].filter(Boolean)
+    sameAs: [napInfo.social.facebook]
   }
   
   return <StructuredDataScript schema={schema} id="local-business-schema" />

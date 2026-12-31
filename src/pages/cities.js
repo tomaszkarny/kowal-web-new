@@ -14,10 +14,14 @@ import { getCityPath } from 'utils/cityUtils'
 
 const cities = cityCalculatorUtils.processAllCities(citiesData.CITIES)
 
-function CitiesPage() {
+function CitiesPage({ data, pageContext }) {
   return (
     <Layout>
-      <CitiesIndex />
+      <CitiesIndex
+        cities={cities}
+        language={pageContext.language}
+        photo={data.photo}
+      />
     </Layout>
   )
 }
@@ -115,6 +119,11 @@ export default CitiesPage
 
 export const query = graphql`
   query($language: String!) {
+    photo: file(relativePath: { eq: "cities/cities-hero-balcony.png" }) {
+      childImageSharp {
+        ...PageHeroPhoto
+      }
+    }
     locales: allLocale(filter: {language: {eq: $language}}) {
       edges {
         node {

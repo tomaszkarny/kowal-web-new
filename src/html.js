@@ -2,7 +2,7 @@ import React from "react"
 import PropTypes from "prop-types"
 
 const FONTS_URL =
-  "https://fonts.googleapis.com/css2?family=Merriweather&family=PT+Sans&display=swap"
+  "https://fonts.googleapis.com/css2?family=Brygada+1918:wght@600&family=PT+Sans:wght@400;700&display=swap"
 
 // A stylesheet added by a script does not block rendering, a <link> in the
 // HTML would hold back the first paint until Google Fonts responds

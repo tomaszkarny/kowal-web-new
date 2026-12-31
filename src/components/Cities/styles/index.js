@@ -1,59 +1,23 @@
 /**
- * City Styles - Barrel Export
- * Import from 'components/Cities/styles' for convenience
- *
- * This module exports the Forged Iron design system used across the site.
- * For replacing blue (#525fc4) with ember, use SITE_COLORS and Ember* components.
+ * Design tokens and shared building blocks, one import path for all of them
  */
 
-// Theme constants
 export {
   FORGE_COLORS,
-  FORGE_GRADIENTS,
-  FORGE_SHADOWS,
-  FORGE_TRANSITIONS,
-  FORGE_HOVER,
   FORGE_BREAKPOINTS,
   FORGE_MEDIA,
-  FORGE_RADIUS,
   FORGE_TYPOGRAPHY,
   FORGE_SPACING,
-  hammeredTexture,
-  // Site-wide color aliases (replaces #525fc4)
-  SITE_COLORS,
+  PAGE_WIDTH,
+  PAGE_GUTTER,
 } from './forgedIronTheme'
 
-// Shared styled components
 export {
-  // Layout
   CitySection,
   CityContainer,
-  // Typography
+  SplitContainer,
   CityTitle,
-  CitySubtitle,
-  // Cards
-  CityCard,
-  CityCardCorner,
-  CityCardTitle,
-  // Grid
-  CityGrid,
-  // Tags
-  CityTag,
-  CityTagStatic,
-  // Lists
-  CityFeatureItem,
-  featureItemStyles,
-  // Info boxes
-  CityInfoBox,
-  CityInfoTitle,
-  // Site-wide reusable components (replaces blue components)
-  EmberButton,
-  EmberButtonOutline,
-  EmberLink,
-  EmberAccentLine,
-  EmberIcon,
-  EmberCheckIcon,
-  emberPulseKeyframes,
-  EmberInput,
-  EmberTextarea,
+  CityText,
+  TextLink,
+  TextAnchor,
 } from './sharedStyles'

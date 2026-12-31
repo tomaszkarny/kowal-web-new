@@ -12,8 +12,8 @@ import { CityIntro } from 'components/Cities/CityIntro'
 import { CityTopics } from 'components/Cities/CityTopics'
 import { CityDelivery } from 'components/Cities/CityDelivery'
 import { CityFAQ } from 'components/Cities/CityFAQ'
-import { CityContact } from 'components/Cities/CityContact'
 import { RelatedCities } from 'components/Cities/RelatedCities'
+import { ContactBlock } from 'components/Contact/ContactBlock'
 import { WEBSITE_URL } from 'consts/contactDetails'
 import citiesData from 'data/cities'
 
@@ -23,7 +23,7 @@ const cities = citiesData.CITIES || citiesData.default || citiesData
  * Template dla stron miast
  * Tworzone dynamicznie w gatsby-node.js, teksty w src/data/cityContent
  */
-function CityPageTemplate({ data, pageContext, location }) {
+function CityPageTemplate({ data, pageContext }) {
   const { city, content, language } = pageContext
 
   return (
@@ -42,12 +42,12 @@ function CityPageTemplate({ data, pageContext, location }) {
       <CityTopics topics={content.topics} photos={data.topicPhotos.nodes} />
       <CityDelivery city={city} language={language} text={content.delivery} />
       <CityFAQ items={content.faq} />
-      <CityContact pathname={location.pathname} />
       <RelatedCities
         currentCity={city}
         allCities={cities}
-        pathname={location.pathname}
+        language={language}
       />
+      <ContactBlock />
     </Layout>
   )
 }
@@ -105,7 +105,6 @@ export function Head({ pageContext, location }) {
       <meta name="ICBM" content={`${city.coordinates.lat}, ${city.coordinates.lng}`} />
       
       {/* Mobile optimization */}
-      <meta name="theme-color" content="#B8860B" />
       <meta name="apple-mobile-web-app-capable" content="yes" />
       <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
       
@@ -142,15 +141,7 @@ export const query = graphql`
       relativePath: { eq: $heroImage }
     ) {
       childImageSharp {
-        gatsbyImageData(
-          width: 1920
-          height: 800
-          placeholder: BLURRED
-          formats: [AUTO, WEBP, AVIF]
-          quality: 85
-          avifOptions: { quality: 60 }
-          transformOptions: { cropFocus: CENTER, fit: COVER }
-        )
+        ...PageHeroPhoto
       }
     }
     topicPhotos: allFile(
@@ -162,14 +153,7 @@ export const query = graphql`
       nodes {
         relativePath
         childImageSharp {
-          gatsbyImageData(
-            width: 640
-            aspectRatio: 1.333
-            sizes: "(min-width: 769px) min(50vw, 568px), calc(100vw - 48px)"
-            placeholder: BLURRED
-            formats: [AUTO, WEBP, AVIF]
-            avifOptions: { quality: 60 }
-          )
+          ...TopicPhoto
         }
       }
     }

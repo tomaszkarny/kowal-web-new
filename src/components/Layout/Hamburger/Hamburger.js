@@ -5,8 +5,16 @@ import {
   InnerHamburger,
 } from 'components/Layout/Hamburger/Hamburger.styles'
 
-export function Hamburger({ isOpen, onClick }) {
-  return <StyledHamburger isOpen={isOpen} onClick={onClick}>
-    <InnerHamburger isOpen={isOpen} />
-  </StyledHamburger>
+export function Hamburger({ isOpen, label, onClick }) {
+  return (
+    <StyledHamburger
+      type="button"
+      aria-label={label}
+      aria-controls="main-navigation"
+      aria-expanded={isOpen}
+      onClick={onClick}
+    >
+      <InnerHamburger isOpen={isOpen} />
+    </StyledHamburger>
+  )
 }

@@ -1,71 +1,30 @@
 import React from 'react'
 import { useTranslation } from 'gatsby-plugin-react-i18next'
-import { useActualLanguage } from 'hooks/useActualLanguage'
+
+import { LinkRow } from 'components/common/LinkRow'
 import cityCalculatorUtils from 'utils/cityDistanceCalculator'
-import {
-  FORGE_COLORS,
-  CityContainer,
-  CityTitle,
-} from '../styles'
-import {
-  RelatedSection,
-  CitiesGrid,
-  CityCard,
-  CityName,
-  CityInfo,
-  Distance,
-  Badge,
-} from './RelatedCities.styles'
+import { getCityPath } from 'utils/cityUtils'
 
 const { calculateDistance } = cityCalculatorUtils
 
-export function RelatedCities({ currentCity, allCities, pathname }) {
+export function RelatedCities({ currentCity, allCities, language }) {
   const { t } = useTranslation('cities')
-  const actualLanguage = useActualLanguage(pathname)
+  const { lat, lng } = currentCity.coordinates
 
-  // Calculate distances and sort by proximity
-  const nearbyCities = allCities
-    .filter(city => city.id !== currentCity.id)
-    .map(city => ({
-      ...city,
-      distanceFromCurrent: calculateDistance(
-        currentCity.coordinates.lat,
-        currentCity.coordinates.lng,
-        city.coordinates.lat,
-        city.coordinates.lng
-      )
-    }))
-    .sort((a, b) => a.distanceFromCurrent - b.distanceFromCurrent)
-    .slice(0, 3)
+  const distanceTo = ({ coordinates }) =>
+    calculateDistance(lat, lng, coordinates.lat, coordinates.lng)
 
-  const title = t('cityPage.relatedCities.title')
+  const otherCities = allCities
+    .filter(({ id }) => id !== currentCity.id)
+    .sort((a, b) => distanceTo(a) - distanceTo(b))
 
   return (
-    <RelatedSection $bg={FORGE_COLORS.sectionBg}>
-      <CityContainer>
-        <CityTitle $size="md" $mb="2rem">{title}</CityTitle>
-        <CitiesGrid>
-          {nearbyCities.map(city => (
-            <CityCard
-              key={city.id}
-              to={`/cities/${city.slug.en}/`}
-            >
-              <CityName>{city.name[actualLanguage]}</CityName>
-              <CityInfo>
-                {city.region[actualLanguage]}
-                <Distance>
-                  {t('cityPage.relatedCities.distanceLabel')}: {Math.round(city.distanceFromCurrent)} km
-                </Distance>
-              </CityInfo>
-              {city.freeDelivery && (
-                <Badge>
-                  {t('cityPage.relatedCities.freeDeliveryBadge')}
-                </Badge>
-              )}
-            </CityCard>
-          ))}
-        </CitiesGrid>
-      </CityContainer>
-    </RelatedSection>
+    <LinkRow
+      title={t('cityPage.relatedCities.title')}
+      links={otherCities.map(city => ({
+        to: getCityPath(city),
+        label: city.name[language],
+      }))}
+    />
   )
 }

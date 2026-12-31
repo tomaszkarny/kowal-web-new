@@ -10,7 +10,7 @@
   },
   "about": {
     "title": "About Us - Artistic Blacksmithing Workshop",
-    "description": "Artistic blacksmithing workshop Białystok since 1995. Traditional forging: wrought iron gates, railings, fences. Best blacksmith in Podlaskie ✓ Custom designs"
+    "description": "Artistic blacksmithing workshop Białystok since 1993. Traditional forging: wrought iron gates, railings, fences. Best blacksmith in Podlaskie ✓ Custom designs"
   },
   "gallery": {
     "title": "Wrought Iron Gallery - 500+ Projects | Karny Blacksmith",
@@ -54,11 +54,11 @@
       },
       {
         "question": "How long does it take to complete a wrought iron railing order?",
-        "answer": "Standard completion time for wrought iron railings is 4-6 weeks from design approval and deposit payment. For more complex projects or during peak demand periods, the time may extend to 8-10 weeks."
+        "answer": "Standard completion time for wrought iron railings is 4–6 weeks from design approval and deposit payment. For more complex projects or during peak demand periods, the time may extend to 8–10 weeks."
       },
       {
         "question": "Do wrought iron gates require special maintenance?",
-        "answer": "Our wrought iron gates are protected against corrosion through hot-dip galvanizing and powder coating. We recommend annual technical inspection and refreshing the paint coating every 5-7 years, depending on operating conditions."
+        "answer": "Our wrought iron gates are protected against corrosion through hot-dip galvanizing and powder coating. We recommend annual technical inspection and refreshing the paint coating every 5–7 years, depending on operating conditions."
       },
       {
         "question": "What wrought iron fence patterns are most popular?",
@@ -142,7 +142,7 @@
           },
           "step5": {
             "name": "Blacksmith production",
-            "text": "We begin the forging process in our workshop. Production time is 2-4 weeks depending on project complexity. We keep you informed of progress."
+            "text": "We begin the forging process in our workshop. Production time is 2–4 weeks depending on project complexity. We keep you informed of progress."
           },
           "step6": {
             "name": "Surface treatment and protection",
@@ -172,7 +172,7 @@
           },
           "step5": {
             "name": "Professional inspection",
-            "text": "Every 5-7 years it's worth ordering a professional inspection and potential renewal of the paint coating to maintain optimal corrosion protection."
+            "text": "Every 5–7 years it's worth ordering a professional inspection and potential renewal of the paint coating to maintain optimal corrosion protection."
           }
         }
       }

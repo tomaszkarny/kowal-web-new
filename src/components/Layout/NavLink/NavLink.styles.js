@@ -1,45 +1,30 @@
 import styled from '@emotion/styled'
+
+import { FORGE_COLORS } from 'components/Cities/styles'
+import { heatOnHover } from 'components/common/animations/hotMetal'
 import { mq } from 'utils/mediaQueries'
 
 /**
- * Styled component using the 'as' prop for flexibility.
- * In NavLink.js we pass 'as={Link}', where Link comes from gatsby-plugin-react-i18next.
- * This ensures that the language context is preserved during navigation.
+ * NavLink.js renders it as the Link that keeps the language of the page
  */
 export const StyledNavLink = styled.a`
-  color: ${({ theme }) => theme.color.dark};
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  line-height: 1;
-  margin: 0 0.5rem 0 0;
-  padding: 20px 15px;
+  display: block;
+  padding: 0.875rem 0;
+  color: ${FORGE_COLORS.iron};
+  font-size: 1.1875rem;
+  line-height: 1.3;
   text-decoration: none;
-  text-rendering: optimizeLegibility;
+  white-space: nowrap;
+  ${heatOnHover}
 
   ${mq('medium')} {
-    font-size: 12px;
-    letter-spacing: 1px;
-    padding: 15px 8px;
-    white-space: nowrap;
-    margin: 0;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+    font-size: 1rem;
   }
 
-  ${mq('large')} {
-    font-size: 13px;
-    letter-spacing: 2.5px;
-    padding: 20px 18px;
-    margin: 0 0.5rem 0 0;
-  }
-
-  &.current-page,
-  &.active {
-    color: ${({ theme }) => theme.color.primary};
-  }
-
-  &:hover {
-    color: ${({ theme }) => theme.color.primary};
-    transition: all 0.3s ease-in-out;
+  &.current-page {
+    border-color: ${FORGE_COLORS.ember};
+    font-weight: 700;
   }
 `

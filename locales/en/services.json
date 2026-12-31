@@ -1,80 +1,87 @@
 {
+  "quoteButton": "Ask for a quote",
+  "related": {
+    "title": "See also",
+    "gates": "Custom wrought iron gates",
+    "fences": "Custom wrought iron fences",
+    "railings": "Custom wrought iron railings"
+  },
   "fences": {
     "hero": {
-      "title": "Custom Wrought Iron Fences",
-      "subtitle": "We design and create exclusive wrought iron fences",
-      "cta": "Get Free Quote"
-    },
-    "why": {
-      "title": "Why Choose Our Fences?",
-      "quality": {
-        "title": "Highest Quality",
-        "text": "We use only the best steel and proven blacksmithing techniques. Each fence is carefully crafted and protected against corrosion."
-      },
-      "design": {
-        "title": "Individual Designs",
-        "text": "We create fences according to your needs and taste. From classic patterns to modern, minimalist forms."
-      },
-      "warranty": {
-        "title": "5 Year Warranty",
-        "text": "We are confident in the quality of our fences, which is why we provide a 5-year warranty on all completed work."
-      }
+      "title": "Custom wrought iron fences",
+      "lead": "We design, forge and install fences that match the house, the gate and the wicket.",
+      "alt": "Forged fence with a gate in front of a house"
     },
     "types": {
-      "title": "Types of Fences",
+      "title": "Types of fences",
       "classic": {
-        "title": "Classic Fences",
-        "text": "Elegant patterns inspired by traditional blacksmithing. Perfect for historic buildings and classic residences."
+        "title": "Classic",
+        "text": "Spearheads, arches and scrolls in a traditional layout. They suit historic buildings and classic houses.",
+        "alt": "Classic fence panel with an arch, spearheads and scrolls on a brick wall"
       },
       "modern": {
-        "title": "Modern Fences",
-        "text": "Minimalist, geometric forms for contemporary architecture. Clean lines and functionality."
+        "title": "Modern",
+        "text": "Straight bars and a geometric rhythm, no ornament. For contemporary architecture.",
+        "alt": "Fence of straight bars between brick posts"
       },
       "decorative": {
-        "title": "Decorative Fences",
-        "text": "Richly decorated fences with plant, animal or abstract motifs."
+        "title": "Decorative",
+        "text": "Plant, animal or abstract motifs, forged by hand.",
+        "alt": "Decorative fence panel with scrolls and forged leaves between brick posts"
       }
     },
     "process": {
-      "title": "How to Order a Fence?",
-      "step1": {
-        "title": "Contact & Consultation",
-        "text": "Contact us by phone or form. We'll discuss your needs and propose solutions."
-      },
-      "step2": {
-        "title": "Measurements & Quote",
-        "text": "We'll visit the site, take precise measurements and prepare a detailed quote."
-      },
-      "step3": {
-        "title": "Design & Approval",
-        "text": "We'll prepare the fence design. After your approval we begin production."
-      },
-      "step4": {
-        "title": "Production",
-        "text": "In our workshop we create the fence according to the approved design."
-      },
-      "step5": {
-        "title": "Installation",
-        "text": "Our installation team will install the fence on your property."
-      }
+      "title": "How to order a fence",
+      "items": [
+        {
+          "title": "Conversation",
+          "text": "Call or write to us. We will discuss what you need and suggest solutions."
+        },
+        {
+          "title": "Measurements and quote",
+          "text": "We visit the site, measure it and prepare a detailed quote."
+        },
+        {
+          "title": "Design",
+          "text": "We draw the fence. Production starts only after you approve it."
+        },
+        {
+          "title": "Forging",
+          "text": "We make the fence in our workshop, exactly to the approved design."
+        },
+        {
+          "title": "Installation",
+          "text": "Our team installs the fence on your property."
+        }
+      ]
+    },
+    "why": {
+      "title": "What the order includes",
+      "items": [
+        {
+          "title": "Design",
+          "text": "We draw the pattern to suit your house and taste, from classic forms to simple modern ones."
+        },
+        {
+          "title": "Protection",
+          "text": "Every fence is hot-dip galvanised and powder coated."
+        },
+        {
+          "title": "Installation",
+          "text": "Our team installs fences throughout Poland."
+        },
+        {
+          "title": "Warranty",
+          "text": "5 years on all completed work."
+        }
+      ]
     },
     "contact": {
-      "title": "Contact Us",
-      "text1": "We invite you to contact us to discuss your project details.",
-      "text2": "We'll prepare an individual quote tailored to your needs.",
-      "hours": "Working hours: Mon-Fri 7:30-16:00, Sat 9:00-15:00",
-      "cta": "Contact Form"
+      "text": "Tell us about your project. We will prepare a quote for the length, height and pattern of your fence."
     },
     "gallery": {
-      "title": "Our Projects - Wrought Iron Fences",
-      "viewMore": "See more wrought iron fences in the gallery"
-    },
-    "relatedServices": {
-      "title": "See also",
-      "gates": {
-        "title": "Custom wrought iron gates",
-        "description": "We design and manufacture exclusive wrought iron gates to match your fence."
-      }
+      "title": "Fences from our workshop",
+      "link": "See all fences in the gallery"
     },
     "faq": {
       "q1": {
@@ -83,7 +90,7 @@
       },
       "q2": {
         "question": "How long does it take to make a custom fence?",
-        "answer": "Standard completion time is 2-4 weeks from design approval. For larger orders (over 50m) the time may extend to 6 weeks."
+        "answer": "Standard completion time is 2–4 weeks from design approval. For larger orders (over 50m) the time may extend to 6 weeks."
       },
       "q3": {
         "question": "Do you offer fence installation?",
@@ -101,97 +108,103 @@
   },
   "gates": {
     "hero": {
-      "title": "Wrought Iron Gate Installation",
-      "subtitle": "Exclusive driveway gates - design, manufacturing, professional installation throughout Poland",
-      "cta": "Request a Quote"
-    },
-    "installation": {
-      "title": "Professional Gate Installation",
-      "text": "We offer comprehensive wrought iron gate installation throughout Poland. Our qualified installation team provides professional installation including posts, automation and all necessary components.",
-      "features": {
-        "nationwide": "Installation throughout Poland",
-        "team": "Experienced installation team",
-        "time": "Installation in 1-2 days",
-        "automation": "Automation installation included"
-      }
+      "title": "Wrought iron gate installation",
+      "lead": "We design, forge and install driveway gates and wickets throughout Poland.",
+      "alt": "Forged driveway gate in front of a house"
     },
     "types": {
-      "title": "Types of Wrought Iron Gates",
+      "title": "Double-leaf or sliding gate?",
+      "lead": "The space on your driveway usually decides. In the drawings, the grey area is the room an open gate takes up.",
+      "street": "street",
+      "yard": "property",
       "doubleLeaf": {
-        "title": "Double-Leaf Wrought Iron Gates",
-        "text": "Double-leaf wrought iron gates are a classic solution for elegant properties and residences. We offer widths from 3 to 6 meters with optional wicket gate. Each gate is made from steel profiles and hand-forged decorative elements. Available in classic, modern and Art Nouveau styles. Hot-dip galvanizing + powder coating ensure durability for years.",
-        "features": {
-          "width": "Width 3-6 meters",
-          "automation": "Nice, FAAC or BFT automation",
-          "designs": "Styles: classic, modern, Art Nouveau",
-          "wicket": "Optional matching wicket gate",
-          "protection": "Hot-dip galvanizing + powder coating",
-          "warranty": "5 year warranty"
-        }
+        "title": "Double-leaf gates",
+        "text": "The leaves open inwards, so the driveway behind the gate has to be clear. The classic choice for wide entrances.",
+        "drawing": "Drawing from above: two gate leaves swing open into the property",
+        "facts": [
+          {
+            "title": "Width",
+            "text": "3 to 6 m"
+          },
+          {
+            "title": "Height",
+            "text": "1.5 to 2.5 m"
+          },
+          {
+            "title": "Wicket",
+            "text": "separate or built into a leaf"
+          },
+          {
+            "title": "Motor",
+            "text": "Nice, FAAC or BFT"
+          }
+        ]
       },
       "sliding": {
-        "title": "Sliding Gates",
-        "text": "Ideal solution for narrow driveways. Space saving and ease of use.",
-        "features": {
-          "width": "Width up to 8 meters",
-          "quiet": "Quiet automation operation",
-          "construction": "Self-supporting construction",
-          "safety": "Safety photocells"
-        }
+        "title": "Sliding gates",
+        "text": "The leaf moves sideways along the fence and leaves the driveway free. It works well on short and narrow driveways.",
+        "drawing": "Drawing from above: the gate leaf slides sideways along the fence",
+        "facts": [
+          {
+            "title": "Width",
+            "text": "up to 8 m"
+          },
+          {
+            "title": "Construction",
+            "text": "self-supporting"
+          },
+          {
+            "title": "Motor",
+            "text": "quiet, with photocells"
+          }
+        ]
       }
     },
     "styles": {
-      "title": "Wrought Iron Gate Styles and Designs",
+      "title": "Wrought iron gate designs",
       "classic": {
-        "title": "Classic Style",
-        "text": "Timeless elegance with traditional blacksmithing elements. Perfect for historic and classic buildings."
+        "title": "Classic",
+        "text": "A symmetrical layout with scrolls and spearheads, as in traditional blacksmithing. Suits historic and classic buildings.",
+        "alt": "Black double-leaf gate with scrolls and a solid lower part between white posts"
       },
       "modern": {
-        "title": "Modern Style",
-        "text": "Minimalist forms, geometric patterns. Excellent for contemporary architecture."
+        "title": "Modern",
+        "text": "Straight bars and geometric divisions. They look good next to contemporary architecture.",
+        "alt": "Gate of straight bars in wide riveted frames"
       },
       "artNouveau": {
-        "title": "Art Nouveau Style",
-        "text": "Rich decorations, plant motifs and organic shapes. For lovers of art and unique design."
+        "title": "Art Nouveau",
+        "text": "Plant motifs and flowing, organic lines. We forge every leaf and every reed by hand.",
+        "alt": "Gate of forged reeds and bulrushes in front of a house"
       }
     },
-    "advantages": {
-      "title": "Why Choose Our Gate Installation?",
-      "design": {
-        "title": "Individual Design",
-        "text": "Each gate is designed specifically for you"
-      },
-      "installation": {
-        "title": "Professional Installation",
-        "text": "Experienced installation team throughout Poland"
-      },
-      "warranty": {
-        "title": "5 Year Warranty",
-        "text": "Quality assurance confirmed by long warranty"
-      },
-      "experience": {
-        "title": "30 Years of Experience",
-        "text": "Hundreds of satisfied customers throughout Poland"
-      }
+    "why": {
+      "title": "What the order includes",
+      "items": [
+        {
+          "title": "Design",
+          "text": "We draw every gate individually, to the width of the entrance and the style of the house."
+        },
+        {
+          "title": "Protection",
+          "text": "The steel is hot-dip galvanised and powder coated."
+        },
+        {
+          "title": "Installation",
+          "text": "Our team installs the gate together with posts and automation. A standard gate takes 1–2 days."
+        },
+        {
+          "title": "Warranty",
+          "text": "5 years on all completed work."
+        }
+      ]
     },
     "contact": {
-      "title": "Contact Us",
-      "text1": "We invite you to contact us to discuss your project details.",
-      "text2": "Each gate is individually priced depending on size, design and equipment.",
-      "hours": "Working hours: Mon-Fri 7:30-16:00, Sat 9:00-15:00",
-      "text3": "We serve all of Poland!",
-      "cta": "Fill Out Form"
+      "text": "We quote each gate individually, depending on its size, pattern and equipment. The quote is free."
     },
     "gallery": {
-      "title": "Our Projects - Wrought Iron Gates",
-      "viewMore": "See more wrought iron gates in the gallery"
-    },
-    "relatedServices": {
-      "title": "See also",
-      "fences": {
-        "title": "Custom wrought iron fences",
-        "description": "We design and manufacture exclusive wrought iron fences to match your gate."
-      }
+      "title": "Gates from our workshop",
+      "link": "See all gates in the gallery"
     },
     "faq": {
       "q1": {
@@ -200,7 +213,7 @@
       },
       "q2": {
         "question": "How long does it take to make a wrought iron gate?",
-        "answer": "Standard completion time for a wrought iron gate is 3-4 weeks from design approval. During summer season the time may extend to 5-6 weeks due to higher order volume."
+        "answer": "Standard completion time for a wrought iron gate is 3–4 weeks from design approval. During summer season the time may extend to 5–6 weeks due to higher order volume."
       },
       "q3": {
         "question": "Do you install gate automation?",
@@ -212,90 +225,98 @@
       },
       "q5": {
         "question": "Do wrought iron gates require maintenance?",
-        "answer": "Our gates are hot-dip galvanized and powder coated, which minimizes the need for maintenance. We recommend technical inspection once a year and refreshing the paint coating every 5-7 years."
+        "answer": "Our gates are hot-dip galvanized and powder coated, which minimizes the need for maintenance. We recommend technical inspection once a year and refreshing the paint coating every 5–7 years."
       }
     }
   },
   "railings": {
     "hero": {
-      "title": "Custom Wrought Iron Railings",
-      "subtitle": "Elegant interior and exterior railings - design, manufacturing, professional installation",
-      "cta": "Request a Quote"
-    },
-    "why": {
-      "title": "Why Choose Our Railings?",
-      "quality": {
-        "title": "Highest Quality",
-        "text": "Each railing is made from the best steel and protected against corrosion. We guarantee durability and safety for years."
-      },
-      "design": {
-        "title": "Individual Designs",
-        "text": "We create railings tailored to your home's architecture. From classic patterns to modern, minimalist forms."
-      },
-      "warranty": {
-        "title": "5 Year Warranty",
-        "text": "We are confident in the quality of our railings, which is why we provide a 5-year warranty on all completed work."
-      }
+      "title": "Custom wrought iron railings",
+      "lead": "For stairs, balconies and terraces. We design, forge and install them throughout Poland.",
+      "alt": "Corner balcony of a house with a forged scrollwork railing"
     },
     "types": {
-      "title": "Types of Railings",
-      "interior": {
-        "title": "Interior Railings",
-        "text": "Elegant railings for interior stairs, mezzanines and galleries. They will emphasize the character of your interior."
-      },
-      "exterior": {
-        "title": "Exterior Railings",
-        "text": "Durable railings for balconies, terraces and exterior stairs. Resistant to weather conditions."
+      "title": "Types of railings",
+      "staircase": {
+        "title": "Staircase",
+        "text": "Railings with handrails for whole staircases, comfortable and safe.",
+        "alt": "Forged railing of a winding staircase in a living room"
       },
       "balcony": {
-        "title": "Balcony Railings",
-        "text": "Safe and aesthetic balcony railings. Various designs matched to the building facade."
+        "title": "Balcony",
+        "text": "We match the pattern to the facade of the building.",
+        "alt": "Curved balcony railing with scrolls"
       },
-      "staircase": {
-        "title": "Staircase Railings",
-        "text": "Comprehensive solutions for staircases. Railings with handrails providing comfort and safety."
+      "interior": {
+        "title": "Interior",
+        "text": "For stairs, mezzanines and galleries.",
+        "alt": "Gallery railing inside a house, with scrolls and a wooden handrail"
+      },
+      "exterior": {
+        "title": "Exterior",
+        "text": "For terraces and stairs in front of the house. Weather-resistant.",
+        "alt": "Terrace railing with vertical bars and decorative scrolls"
       }
+    },
+    "safety": {
+      "title": "Safe height and spacing",
+      "text": "The railing is at least 110 cm high and the gaps between balusters are 12 cm at most. If there are small children at home, we can add further protection.",
+      "height": "min. 110 cm",
+      "gap": "max. 12 cm",
+      "drawing": "Drawing of a stair railing: at least 110 cm high, gaps between balusters 12 cm at most"
     },
     "process": {
-      "title": "How to Order Railings?",
-      "step1": {
-        "title": "Contact & Consultation",
-        "text": "Contact us by phone or form. We'll discuss your needs and propose solutions."
-      },
-      "step2": {
-        "title": "Measurements & Quote",
-        "text": "We'll visit the site, take precise measurements and prepare a detailed quote."
-      },
-      "step3": {
-        "title": "Design & Approval",
-        "text": "We'll prepare the railing design. After your approval we begin production."
-      },
-      "step4": {
-        "title": "Production",
-        "text": "In our workshop we create the railing according to the approved design."
-      },
-      "step5": {
-        "title": "Installation",
-        "text": "Our installation team will professionally install the railing in your home."
-      }
+      "title": "How to order railings",
+      "items": [
+        {
+          "title": "Conversation",
+          "text": "Call or write to us. We will discuss what you need and suggest solutions."
+        },
+        {
+          "title": "Measurements and quote",
+          "text": "We visit the site, measure the stairs or balcony and prepare a detailed quote."
+        },
+        {
+          "title": "Design",
+          "text": "We draw the railing. Production starts only after you approve it."
+        },
+        {
+          "title": "Forging",
+          "text": "We make the railing in our workshop, exactly to the approved design."
+        },
+        {
+          "title": "Installation",
+          "text": "Our team installs the railing in your home."
+        }
+      ]
+    },
+    "why": {
+      "title": "What the order includes",
+      "items": [
+        {
+          "title": "Design",
+          "text": "We draw the railing to suit the architecture of the house, from classic patterns to simple modern ones."
+        },
+        {
+          "title": "Protection",
+          "text": "We protect the steel against corrosion."
+        },
+        {
+          "title": "Installation",
+          "text": "Our team installs railings throughout Poland."
+        },
+        {
+          "title": "Warranty",
+          "text": "5 years on all completed work."
+        }
+      ]
     },
     "contact": {
-      "title": "Contact Us",
-      "text1": "We invite you to contact us to discuss your project details.",
-      "text2": "Each railing is individually priced depending on length, design and installation location.",
-      "hours": "Working hours: Mon-Fri 7:30-16:00, Sat 9:00-15:00",
-      "cta": "Fill Out Form"
+      "text": "We quote each railing individually, depending on its length, pattern and where it will be installed. The quote is free."
     },
     "gallery": {
-      "title": "Our Projects - Wrought Iron Railings",
-      "viewMore": "See more wrought iron railings in the gallery"
-    },
-    "relatedServices": {
-      "title": "See also",
-      "gates": {
-        "title": "Custom wrought iron gates",
-        "description": "We design and manufacture exclusive wrought iron gates to match your railings."
-      }
+      "title": "Railings from our workshop",
+      "link": "See all railings in the gallery"
     },
     "faq": {
       "q1": {
@@ -304,7 +325,7 @@
       },
       "q2": {
         "question": "How long does it take to make custom railings?",
-        "answer": "Standard completion time is 2-3 weeks from design approval. For larger projects (whole staircases or balconies) the time may extend to 4-5 weeks."
+        "answer": "Standard completion time is 2–3 weeks from design approval. For larger projects (whole staircases or balconies) the time may extend to 4–5 weeks."
       },
       "q3": {
         "question": "Do you install railings throughout Poland?",

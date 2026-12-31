@@ -1,16 +1,29 @@
 import React from 'react'
 import { useTranslation } from 'gatsby-plugin-react-i18next'
-import { graphql, Link } from 'gatsby'
-import styled from '@emotion/styled'
+import { graphql } from 'gatsby'
+
+import { CityCtaButton } from 'components/Cities/CtaButton'
+import {
+  CitySection,
+  CityText,
+  CityTitle,
+  FORGE_COLORS,
+  SplitContainer,
+  TextAnchor,
+} from 'components/Cities/styles'
+import { ContactBlock, CONTACT_ANCHOR } from 'components/Contact/ContactBlock'
+import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema'
 import { Layout } from 'components/Layout/Layout'
-import { ContentContainer } from 'components/common/Container/Container.styles'
-import { StyledSection } from 'components/common/StyledSection/StyledSection'
-import { SectionTitle } from 'components/common/SectionTitle/SectionTitle'
+import { MeasuredPhoto } from 'components/Quote/MeasuredPhoto'
+import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
 import { PageSEO } from 'components/SEO/EnhancedSEO'
 import { FAQSchema } from 'components/SEO/FAQSchema'
-import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
-import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema'
-import { mq } from 'utils/mediaQueries'
+import { FactList } from 'components/common/FactList'
+import { HeroActions } from 'components/common/PageHero'
+import { HeroLead, HeroTitle } from 'components/common/PageHero/PageHero.styles'
+import { QuestionList } from 'components/common/QuestionList'
+import { Steps } from 'components/common/Steps'
+import { PHONE_LINK, PHONE_NUMBER } from 'consts/contactDetails'
 
 // Import translations directly for Head component (hooks not available in Head)
 import cennikTranslationsPL from '../../locales/pl/cennik.json'
@@ -18,255 +31,70 @@ import cennikTranslationsEN from '../../locales/en/cennik.json'
 import seoTranslationsPL from '../../locales/pl/seo.json'
 import seoTranslationsEN from '../../locales/en/seo.json'
 
-// StyledSection already has side padding. A second one leaves so little width
-// on phones that long words in the title break in the middle.
-const Container = styled(ContentContainer)`
-  padding: 3rem 0;
-
-  ${mq('tablet')} {
-    padding: 4rem;
-  }
-`
-
-const FactorsSection = styled.div`
-  margin: 3rem 0;
-`
-
-const FactorsList = styled.ul`
-  list-style: none;
-  padding: 0;
-  margin: 1.5rem 0 0;
-  display: grid;
-  gap: 1.5rem;
-
-  ${mq('tablet')} {
-    grid-template-columns: 1fr 1fr;
-  }
-`
-
-const FactorItem = styled.li`
-  background: ${({ theme }) => theme?.color?.lightBackground || '#f9f9f9'};
-  border-left: 4px solid ${({ theme }) => theme?.color?.primary || '#e85c41'};
-  padding: 1.25rem 1.5rem;
-  border-radius: 0 4px 4px 0;
-`
-
-const FactorTitle = styled.h3`
-  font-size: 1.1rem;
-  font-weight: 700;
-  margin: 0 0 0.5rem;
-  color: ${({ theme }) => theme?.color?.primary || '#e85c41'};
-`
-
-const FactorText = styled.p`
-  font-size: 1rem;
-  line-height: 1.6;
-  margin: 0;
-  color: ${({ theme }) => theme?.color?.gray || '#555'};
-`
-
-const CTABox = styled.div`
-  background-color: ${({ theme }) => theme?.color?.primary || '#e85c41'};
-  color: #fff;
-  border-radius: 8px;
-  padding: 2rem 2rem;
-  margin: 3rem 0;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 1rem;
-
-  ${mq('tablet')} {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-  }
-`
-
-const CTAText = styled.div`
-  flex: 1;
-
-  h2 {
-    font-size: 1.5rem;
-    margin: 0 0 0.5rem;
-    color: #fff;
-  }
-
-  p {
-    margin: 0;
-    font-size: 1rem;
-    opacity: 0.9;
-  }
-`
-
-const CTAActions = styled.div`
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-
-  ${mq('small')} {
-    flex-direction: row;
-  }
-`
-
-const CTAPhoneLink = styled.a`
-  display: inline-block;
-  background: #fff;
-  color: ${({ theme }) => theme?.color?.primary || '#e85c41'};
-  font-weight: 700;
-  font-size: 1.1rem;
-  padding: 0.65rem 1.5rem;
-  border-radius: 4px;
-  text-decoration: none;
-  white-space: nowrap;
-
-  &:hover {
-    background: #f0f0f0;
-  }
-`
-
-const CTAContactLink = styled(Link)`
-  display: inline-block;
-  background: transparent;
-  color: #fff;
-  font-weight: 600;
-  font-size: 1rem;
-  padding: 0.65rem 1.5rem;
-  border-radius: 4px;
-  border: 2px solid #fff;
-  text-decoration: none;
-  white-space: nowrap;
-
-  &:hover {
-    background: rgba(255, 255, 255, 0.15);
-  }
-`
-
-const FAQSection = styled.div`
-  margin: 3rem 0;
-`
-
-const FAQItem = styled.div`
-  margin-bottom: 1.75rem;
-  border-bottom: 1px solid
-    ${({ theme }) => theme?.color?.lightGray || '#e5e5e5'};
-  padding-bottom: 1.75rem;
-
-  &:last-child {
-    border-bottom: none;
-  }
-`
-
-const FAQQuestion = styled.h3`
-  font-size: 1.2rem;
-  font-weight: 600;
-  margin-bottom: 0.75rem;
-  color: ${({ theme }) => theme?.color?.primary || '#e85c41'};
-  line-height: 1.4;
-`
-
-const FAQAnswer = styled.p`
-  font-size: 1rem;
-  line-height: 1.7;
-  color: ${({ theme }) => theme?.color?.gray || '#555'};
-  margin: 0;
-`
-
-const Intro = styled.p`
-  font-size: 1.1rem;
-  line-height: 1.7;
-  color: ${({ theme }) => theme?.color?.gray || '#555'};
-  max-width: 800px;
-  margin: 0 0 2rem;
-`
-
-function CennikPage({ pageContext }) {
+function QuotePage({ data }) {
   const { t } = useTranslation('cennik')
-  const language = pageContext?.i18n?.language || pageContext?.language || 'pl'
-
-  const processItems = t('process.items', {
-    returnObjects: true,
-    defaultValue: [],
-  })
-  const factorItems = t('factors.items', {
-    returnObjects: true,
-    defaultValue: [],
-  })
-  const faqItems = t('faq.items', { returnObjects: true, defaultValue: [] })
+  const list = key => t(key, { returnObjects: true })
 
   return (
     <Layout>
-      <StyledSection>
-        <Container>
-          <SectionTitle as="h1">{t('h1')}</SectionTitle>
-          <Intro>{t('intro')}</Intro>
+      <CitySection>
+        <SplitContainer>
+          <div>
+            <HeroTitle>{t('h1')}</HeroTitle>
+            <HeroLead>{t('intro')}</HeroLead>
+            <HeroActions>
+              <CityCtaButton as="a" href={`#${CONTACT_ANCHOR}`}>
+                {t('cta.button')}
+              </CityCtaButton>
+              <TextAnchor href={PHONE_LINK}>
+                {PHONE_NUMBER}
+              </TextAnchor>
+            </HeroActions>
+          </div>
+          <MeasuredPhoto
+            photo={data.photo}
+            alt={t('figure.alt')}
+            width={t('figure.width')}
+            height={t('figure.height')}
+            caption={t('figure.caption')}
+          />
+        </SplitContainer>
+      </CitySection>
 
-          <h2>{t('why.title')}</h2>
-          <Intro>{t('why.text')}</Intro>
+      <CitySection $bg={FORGE_COLORS.sectionBg}>
+        <SplitContainer>
+          <CityTitle $mb="0">{t('process.title')}</CityTitle>
+          <Steps items={list('process.items')} />
+        </SplitContainer>
+      </CitySection>
 
-          <FactorsSection>
-            <h2>{t('process.title')}</h2>
-            <FactorsList as="ol">
-              {Array.isArray(processItems) &&
-                processItems.map((item, index) => (
-                  <FactorItem key={item.title}>
-                    <FactorTitle>
-                      {index + 1}. {item.title}
-                    </FactorTitle>
-                    <FactorText>{item.description}</FactorText>
-                  </FactorItem>
-                ))}
-            </FactorsList>
-          </FactorsSection>
+      <CitySection>
+        <SplitContainer>
+          <CityTitle $mb="0">{t('why.title')}</CityTitle>
+          <CityText>{t('why.text')}</CityText>
+        </SplitContainer>
+      </CitySection>
 
-          <FactorsSection>
-            <h2>{t('factors.title')}</h2>
-            <p>{t('factors.intro')}</p>
-            <FactorsList>
-              {Array.isArray(factorItems) &&
-                factorItems.map(item => (
-                  <FactorItem key={item.title}>
-                    <FactorTitle>{item.title}</FactorTitle>
-                    <FactorText>{item.description}</FactorText>
-                  </FactorItem>
-                ))}
-            </FactorsList>
-          </FactorsSection>
+      <CitySection $bg={FORGE_COLORS.sectionBg}>
+        <SplitContainer>
+          <CityTitle $mb="0">{t('factors.title')}</CityTitle>
+          <FactList items={list('factors.items')} />
+        </SplitContainer>
+      </CitySection>
 
-          <CTABox>
-            <CTAText>
-              <h2>{t('cta.title')}</h2>
-              <p>{t('cta.description')}</p>
-            </CTAText>
-            <CTAActions>
-              <CTAPhoneLink href={`tel:${t('cta.phone')}`}>
-                {t('cta.phoneLabel')}: {t('cta.phone')}
-              </CTAPhoneLink>
-              <CTAContactLink
-                to={language === 'en' ? '/en/contact/' : '/contact/'}
-              >
-                {t('cta.contactLink')}
-              </CTAContactLink>
-            </CTAActions>
-          </CTABox>
+      <CitySection>
+        <SplitContainer>
+          <CityTitle $mb="0">{t('faq.title')}</CityTitle>
+          <QuestionList items={list('faq.items')} />
+        </SplitContainer>
+      </CitySection>
 
-          <FAQSection>
-            <h2>{t('faq.title')}</h2>
-            {Array.isArray(faqItems) &&
-              faqItems.map(item => (
-                <FAQItem key={item.question}>
-                  <FAQQuestion>{item.question}</FAQQuestion>
-                  <FAQAnswer>{item.answer}</FAQAnswer>
-                </FAQItem>
-              ))}
-          </FAQSection>
-        </Container>
-      </StyledSection>
+      <ContactBlock text={t('cta.text')} />
     </Layout>
   )
 }
 
-export default CennikPage
+export default QuotePage
 
 export function Head({ location, pageContext }) {
   const language = pageContext?.i18n?.language || pageContext?.language || 'pl'
@@ -299,6 +127,16 @@ export function Head({ location, pageContext }) {
 
 export const query = graphql`
   query ($language: String!) {
+    photo: file(relativePath: { eq: "gallery/fences/fences_8.JPG" }) {
+      childImageSharp {
+        gatsbyImageData(
+          width: 680
+          sizes: "(min-width: 769px) min(52vw, 610px), calc(100vw - 88px)"
+          placeholder: BLURRED
+          formats: [AUTO, WEBP, AVIF]
+        )
+      }
+    }
     locales: allLocale(filter: { language: { eq: $language } }) {
       edges {
         node {

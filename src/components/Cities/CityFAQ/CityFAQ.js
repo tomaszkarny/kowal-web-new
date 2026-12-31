@@ -1,31 +1,18 @@
 import React from 'react'
 import { useTranslation } from 'gatsby-plugin-react-i18next'
 
-import {
-  CitySection,
-  CityContainer,
-  CityTitle,
-} from '../styles'
-import {
-  FAQItem,
-  Question,
-  Answer,
-} from './CityFAQ.styles'
+import { QuestionList } from 'components/common/QuestionList'
+import { CitySection, SplitContainer, CityTitle, FORGE_COLORS } from '../styles'
 
 export function CityFAQ({ items }) {
   const { t } = useTranslation('cities')
 
   return (
-    <CitySection>
-      <CityContainer $maxWidth="800px">
-        <CityTitle $mb="2rem">{t('cityPage.faq.title')}</CityTitle>
-        {items.map(({ question, answer }) => (
-          <FAQItem key={question}>
-            <Question>{question}</Question>
-            <Answer>{answer}</Answer>
-          </FAQItem>
-        ))}
-      </CityContainer>
+    <CitySection $bg={FORGE_COLORS.sectionBg}>
+      <SplitContainer>
+        <CityTitle $mb="0">{t('cityPage.faq.title')}</CityTitle>
+        <QuestionList items={items} />
+      </SplitContainer>
     </CitySection>
   )
 }

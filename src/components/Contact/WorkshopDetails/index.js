@@ -1,0 +1,1 @@
+export { WorkshopDetails } from './WorkshopDetails'

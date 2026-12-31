@@ -1,49 +1,47 @@
 import styled from '@emotion/styled'
 
+import { FORGE_COLORS } from 'components/Cities/styles'
 import { mq } from 'utils/mediaQueries'
 
 export const StyledHamburger = styled.button`
-  padding: 15px;
-  border: none;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin-right: -0.75rem;
+  padding: 0;
+  border: 0;
   background: transparent;
-  position: fixed;
-  right: 15px;
-  top: 15px;
-  z-index: 9999;
+  cursor: pointer;
 
   ${mq('medium')} {
     display: none;
   }
 `
 
-export const InnerHamburger = styled.div`
+export const InnerHamburger = styled.span`
   position: relative;
-  width: 20px;
+  width: 1.5rem;
   height: 2px;
-  background-color: ${({ theme, isOpen }) =>
-    isOpen ? 'transparent' : theme.color.dark};
-  transition: background-color 0.25s ease-in;
+  background-color: ${({ isOpen }) =>
+    isOpen ? 'transparent' : FORGE_COLORS.iron};
 
-  ::after,
-  ::before {
+  &::before,
+  &::after {
     content: '';
     position: absolute;
     left: 0;
-    width: 20px;
+    width: 100%;
     height: 2px;
-    background-color: ${({ theme }) => theme.color.dark};
-    transition: transform 0.25s ease-in-out;
+    background-color: ${FORGE_COLORS.iron};
+    transition: transform 0.2s;
   }
 
-  ::before {
-    top: -6px;
-    transform: translateY(${({ isOpen }) => (isOpen ? '6px' : '0')})
-      rotate(${({ isOpen }) => (isOpen ? '45deg' : '0')});
+  &::before {
+    transform: ${({ isOpen }) => (isOpen ? 'rotate(45deg)' : 'translateY(-7px)')};
   }
 
-  ::after {
-    top: 6px;
-    transform: translateY(${({ isOpen }) => (isOpen ? '-6px' : '0')})
-      rotate(${({ isOpen }) => (isOpen ? '-45deg' : '0')});
+  &::after {
+    transform: ${({ isOpen }) => (isOpen ? 'rotate(-45deg)' : 'translateY(7px)')};
   }
 `

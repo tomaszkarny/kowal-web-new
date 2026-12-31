@@ -1,7 +1,12 @@
 import { css } from '@emotion/react'
-// import shared animations (if needed)
+
+import { FORGE_COLORS, FORGE_TYPOGRAPHY } from 'components/Cities/styles'
+
+import { fallbackFonts } from './fallbackFonts'
 
 export const GlobalStyles = css`
+  ${fallbackFonts}
+
   * {
     box-sizing: border-box;
     margin: 0;
@@ -13,14 +18,15 @@ export const GlobalStyles = css`
   body {
     -ms-text-size-adjust: 100%;
     -webkit-text-size-adjust: 100%;
-    color: hsla(0, 0%, 0%, 0.8);
-    font-family: 'PT Sans', sans-serif;
+    color: ${FORGE_COLORS.iron};
+    font-family: ${FORGE_TYPOGRAPHY.body};
     font-kerning: normal;
     font-weight: normal;
     font-size: 16px;
     height: 100%;
     margin: 0;
     word-wrap: break-word;
+    text-wrap: pretty; /* no lone word in the last line */
     -moz-font-feature-settings: 'kern', 'liga', 'clig', 'calt';
     -ms-font-feature-settings: 'kern', 'liga', 'clig', 'calt';
     -webkit-font-feature-settings: 'kern', 'liga', 'clig', 'calt';
@@ -307,6 +313,13 @@ export const GlobalStyles = css`
     font-size: 0.78405rem;
     line-height: 1.1;
   }
+  h1,
+  h2,
+  h3 {
+    font-family: ${FORGE_TYPOGRAPHY.heading};
+    font-weight: 600;
+    line-height: 1.15;
+  }
   hgroup {
     margin-left: 0;
     margin-right: 0;
@@ -370,7 +383,6 @@ export const GlobalStyles = css`
     padding-right: 0;
     padding-top: 0;
     margin-bottom: 1.45rem;
-    font-size: 18 px;
   }
   figure {
     margin-left: 0;
@@ -607,11 +619,14 @@ export const GlobalStyles = css`
   }
   #___gatsby {
     height: 100%;
-    & > div {
-      height: 100%;
-      position: relative;
-      z-index: 1;
-    }
+  }
+  /* Keeps the footer at the bottom of short pages */
+  #gatsby-focus-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    position: relative;
+    z-index: 1;
   }
   .slider-control-centerright,
   .slider-control-centerleft {
@@ -648,69 +663,41 @@ export const GlobalStyles = css`
     opacity: 1 !important;
   }
 
-  /* ===== Forge-themed lightbox overrides ===== */
-
-  /* Dark iron backdrop */
+  /* Lightbox colours */
   .yarl__root {
-    --yarl__color_backdrop: rgba(30, 30, 50, 0.95) !important;
+    --yarl__color_backdrop: rgba(24, 26, 27, 0.96) !important;
   }
 
-  /* Ember-coloured navigation buttons */
-  .yarl__navigation_prev,
-  .yarl__navigation_next {
-    color: #ff6b4a !important;
+  .yarl__button,
+  .yarl__counter_container,
+  .yarl__slide_title,
+  .yarl__slide_description {
+    color: ${FORGE_COLORS.textOnDark} !important;
+    font-family: ${FORGE_TYPOGRAPHY.body} !important;
   }
-  .yarl__navigation_prev:not([disabled]):hover,
-  .yarl__navigation_next:not([disabled]):hover {
-    color: #e85c41 !important;
-  }
-
-  /* Counter styling */
-  .yarl__counter_container {
-    color: #e8e6e3 !important;
-    font-family: 'Open Sans', sans-serif !important;
+  .yarl__button:hover {
+    color: ${FORGE_COLORS.white} !important;
   }
 
-  /* Thumbnail strip */
-  .yarl__thumbnails_container {
-    background: rgba(30, 30, 50, 0.8) !important;
+  .yarl__slide_captions_container {
+    background: rgba(24, 26, 27, 0.8) !important;
+  }
+
+  .yarl__slide_title {
+    font-size: 1.125rem !important;
+    font-weight: 400 !important;
   }
 
   .yarl__thumbnails_thumbnail {
     border: 2px solid transparent !important;
-    border-radius: 4px !important;
+    border-radius: 0 !important;
     opacity: 0.6;
-    transition: all 0.3s ease !important;
   }
 
   .yarl__thumbnails_thumbnail_active,
   .yarl__thumbnails_thumbnail:hover {
-    border-color: #e85c41 !important;
+    border-color: ${FORGE_COLORS.white} !important;
     opacity: 1;
-  }
-
-  /* Caption overlay */
-  .yarl__slide_captions_container {
-    background: linear-gradient(to top, rgba(30, 30, 50, 0.9), transparent) !important;
-  }
-
-  .yarl__slide_title {
-    color: #e8e6e3 !important;
-    font-family: 'Merriweather', Georgia, serif !important;
-    font-size: 1.1rem !important;
-  }
-
-  .yarl__slide_description {
-    color: rgba(232, 230, 227, 0.7) !important;
-    font-family: 'Open Sans', sans-serif !important;
-  }
-
-  /* Fullscreen and zoom control buttons */
-  .yarl__button {
-    color: #e8e6e3 !important;
-  }
-  .yarl__button:hover {
-    color: #ff6b4a !important;
   }
 
   /* Hide thumbnails on mobile for performance */
@@ -726,6 +713,11 @@ export const GlobalStyles = css`
     .yarl__thumbnails_thumbnail {
       transition: none !important;
     }
+  }
+
+  :focus-visible {
+    outline: 3px solid ${FORGE_COLORS.iron};
+    outline-offset: 3px;
   }
 
   /* Fix for overlapping components */

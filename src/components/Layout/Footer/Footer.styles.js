@@ -1,111 +1,71 @@
 import styled from '@emotion/styled'
 
-import { Link } from 'gatsby-plugin-react-i18next'
-
-import { mq } from 'utils/mediaQueries'
+import {
+  FORGE_COLORS,
+  FORGE_MEDIA,
+  FORGE_TYPOGRAPHY,
+  PAGE_GUTTER,
+  PAGE_WIDTH,
+} from 'components/Cities/styles'
+import { HOT } from 'components/common/animations/hotMetal'
 
 export const StyledFooter = styled.footer`
+  background: ${FORGE_COLORS.ironDark};
+  color: ${FORGE_COLORS.textOnDark};
+  padding: clamp(3rem, 6vw, 5rem) 0 2rem;
+
+  a:focus-visible {
+    outline-color: ${FORGE_COLORS.white};
+  }
+`
+
+export const FooterGrid = styled.div`
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  width: auto;
-  background: ${({ theme }) => theme.color.dark};
-  color: ${({ theme }) => theme.color.white};
-  grid-gap: 50px;
-  padding: 4rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+  gap: 2.5rem clamp(1.5rem, 4vw, 3.5rem);
+  max-width: ${PAGE_WIDTH};
+  margin: 0 auto;
+  padding: 0 ${PAGE_GUTTER};
 
-  ${mq('tablet')} {
-    grid-gap: 10%;
-  }
-`
-export const FooterSection = styled.section`
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-`
+  /* On phones the two short lists share a row */
+  ${FORGE_MEDIA.tablet} {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 
-/**
- * Styled component for language switcher links
- * Using shouldForwardProp to prevent 'active' prop from reaching the DOM
- */
-export const LanguageLink = styled(Link, {
-  shouldForwardProp: (prop) => prop !== 'active'
-})`
-  text-decoration: none;
-  margin-bottom: 10px;
-  display: block;
-  color: ${props => props.active ? '#ffcc00' : '#ffffff'};
-
-  &:hover {
-    opacity: 1;
-    text-decoration: underline;
-    transition: all 0.3s ease-in-out;
-  }
-`
-
-export const FooterParagraph = styled.p`
-  opacity: 0.5;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  font-size: 18px;
-`
-export const FooterTitle = styled.h3`
-  opacity: 1;
-  text-transform: none;
-  letter-spacing: 0;
-  font-weight: bold;
-  font-size: 18px;
-  line-height: 1.5;
-
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  padding-bottom: 5px;
-`
-
-export const FooterLink = styled(Link)`
-  color: ${({ theme, isBolded }) =>
-    theme.color[isBolded ? 'darkBlue' : 'white']};
-  opacity: 0.5;
-  text-decoration: none;
-  font-size: ${({ small }) => (small ? '12px' : '18px')};
-  line-height: 27px;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-
-  &:hover {
-    opacity: 1;
-    text-decoration: underline;
-    transition: all 0.3s ease-in-out;
-  }
-`
-
-/**
- * Styled container for NAP display component in footer
- */
-export const NapContainer = styled.div`
-  /* Footer-specific NAP styling */
-  font-size: 16px;
-  opacity: 0.8;
-  
-  h3 {
-    font-size: 18px;
-    margin-bottom: 8px;
-  }
-  
-  a {
-    color: ${({ theme }) => theme.color.white};
-    text-decoration: none;
-    display: block;
-    margin: 4px 0;
-    font-size: 16px;
-    opacity: 0.7;
-    transition: opacity 0.2s ease;
-    
-    &:hover {
-      opacity: 1;
-      text-decoration: underline;
+    > :nth-of-type(-n + 2) {
+      grid-column: 1 / -1;
     }
   }
-  
+`
 
+export const FooterTitle = styled.h2`
+  color: ${FORGE_COLORS.white};
+  font-family: ${FORGE_TYPOGRAPHY.heading};
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+`
+
+export const FooterList = styled.ul`
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+
+  li {
+    margin: 0 0 0.625rem;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+    /* Heats up at once, cools down slowly */
+    transition: color 0.9s ease-out;
+
+    &:hover {
+      color: ${HOT};
+      transition-duration: 0.1s;
+    }
+  }
 `

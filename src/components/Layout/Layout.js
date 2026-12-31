@@ -10,7 +10,6 @@ import { GlobalStyles } from 'components/common/GlobalStyles'
 
 import { MainNav } from 'components/Layout/MainNav/MainNav'
 import { Footer } from 'components/Layout/Footer/Footer'
-import { AsideFooter } from 'components/Layout/AsideFooter/AsideFooter'
 
 import { LayoutContent } from 'components/Layout/Layout.styles'
 
@@ -50,7 +49,6 @@ export function Layout({ children }) {
 
       <LayoutContent>{children}</LayoutContent>
       <Footer />
-      <AsideFooter />
     </ThemeProvider>
   )
 }

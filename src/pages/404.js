@@ -1,57 +1,45 @@
 import React from 'react'
 import { graphql } from 'gatsby'
 import { useTranslation } from 'gatsby-plugin-react-i18next'
-import styled from '@emotion/styled'
+
+import { TextLink } from 'components/Cities/styles'
+import { Layout } from 'components/Layout/Layout'
 import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
-
-// Import common components
-import { StyledSection } from 'components/common/StyledSection/StyledSection'
-import { SectionTitle } from 'components/common/SectionTitle/SectionTitle'
-import { SectionDescription } from 'components/common/SectionDescription/SectionDescription'
-import { Link } from 'components/common/Link/Link'
-
-// Styled components for the 404 page
-const NotFoundWrapper = styled.div`
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 2rem;
-  min-height: 60vh;
-`
+import { HeroActions } from 'components/common/PageHero'
+import { PageHeader } from 'components/common/PageHeader'
 
 /**
  * NotFoundPage component - Custom 404 page
  * Automatically used by Gatsby for 404 errors
  */
-function NotFoundPage({ pageContext }) {
-  const { t } = useTranslation()
-  // Get language from pageContext instead of useI18next
-  const language = pageContext?.language || 'pl'
-  
-  // Create language-dependent fallbacks
-  const titleFallback = language === 'en' ? 'Page Not Found' : 'Strona nie znaleziona'
-  const messageFallback = language === 'en'
-    ? "Sorry, the page you're looking for doesn't exist."
-    : 'Przepraszamy, strona której szukasz nie istnieje.'
-  const homeLinkFallback = language === 'en' ? 'Return to Homepage' : 'Wróć do strony głównej'
+function NotFoundPage() {
+  const { t } = useTranslation(['common', 'services'])
+
+  const links = [
+    { to: '/', label: t('goHome') },
+    { to: '/gallery/', label: t('gallery') },
+    { to: '/services/custom-gates/', label: t('services:related.gates') },
+    { to: '/services/custom-railings/', label: t('services:related.railings') },
+    { to: '/services/custom-fences/', label: t('services:related.fences') },
+    { to: '/contact/', label: t('contact') },
+  ]
 
   return (
-    <StyledSection>
-      <NotFoundWrapper>
-        <SectionTitle main>
-          {t('notFoundTitle', titleFallback)}
-        </SectionTitle>
-        <SectionDescription>
-          {t('notFoundMessage', messageFallback)}
-        </SectionDescription>
-        <Link to="/" primary text={t('goHome', homeLinkFallback)} />
-      </NotFoundWrapper>
-    </StyledSection>
+    <Layout>
+      <PageHeader title={t('notFoundTitle')} lead={t('notFoundMessage')}>
+        <HeroActions>
+          {links.map(({ to, label }) => (
+            <TextLink key={to} to={to}>
+              {label}
+            </TextLink>
+          ))}
+        </HeroActions>
+      </PageHeader>
+    </Layout>
   )
 }
 
-export default NotFoundPage;
+export default NotFoundPage
 
 // SEO Metadata for the 404 page - z SEO-przyjaznym tytułem
 export function Head({ location, pageContext }) {

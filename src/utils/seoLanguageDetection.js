@@ -47,7 +47,7 @@ export const getSEOTranslations = (language, pageType) => {
       },
       about: {
         title: 'About Us - Artistic Blacksmithing Workshop',
-        description: 'Artistic blacksmithing workshop Białystok since 1995. Traditional forging: wrought iron gates, railings, fences. Best blacksmith in Podlaskie ✓ Custom designs'
+        description: 'Artistic blacksmithing workshop Białystok since 1993. Traditional forging: wrought iron gates, railings, fences. Best blacksmith in Podlaskie ✓ Custom designs'
       },
       gallery: {
         title: 'Wrought Iron Gallery - 500+ Projects | Karny Blacksmith',
@@ -71,7 +71,7 @@ export const getSEOTranslations = (language, pageType) => {
       },
       about: {
         title: 'O nas - Kowalstwo Artystyczne Tadeusz Karny',
-        description: 'Pracownia kowalstwa artystycznego Białystok od 1995. Tradycyjne kucie: bramy, balustrady, ogrodzenia kute. Najlepszy kowal podlaskie ✓ Projekty własne'
+        description: 'Pracownia kowalstwa artystycznego Białystok od 1993. Tradycyjne kucie: bramy, balustrady, ogrodzenia kute. Najlepszy kowal podlaskie ✓ Projekty własne'
       },
       gallery: {
         title: 'Galeria Bram Kutych i Balustrad - 500+ Realizacji | Karny',

@@ -1,14 +1,16 @@
 {
-  "page": {
-    "title": "Service Area - Cities served by Karny Blacksmithing",
-    "description": "We serve cities in Podlaskie and Masovian voivodeships. Białystok, Warsaw, Suwałki, Augustów, Łomża - check our service area.",
+  "index": {
     "heading": "Cities and regions we serve",
-    "subheading": "Professional artistic blacksmithing in your city"
+    "lead": "Our workshop is in Hryniewicze near Białystok. From here we deliver and install gates, railings and fences.",
+    "alt": "Forged balcony railing",
+    "distances": "How far we are from you",
+    "note": "We install throughout Poland, also in places without a page of their own. Call us and ask about your town.",
+    "free": "Free delivery up to {{radius}} km"
   },
   "cityPage": {
+    "workshopPlace": "Hryniewicze",
     "hero": {
       "ctaButton": "Contact us",
-      "distanceInfo": "From our workshop: about {{distance}} km",
       "imageAlt": "{{city}} – artistic blacksmithing"
     },
     "topics": {
@@ -24,62 +26,19 @@
     },
     "delivery": {
       "title": "Delivery and installation in {{cityIn}}",
-      "distanceLabel": "Distance from the workshop",
       "distance": "about {{distance}} km",
-      "travelTimeLabel": "Travel time",
-      "travelTime": "about {{travelTime}}",
-      "costLabel": "Delivery cost",
-      "free": "FREE",
-      "cost": "PLN {{cost}}",
-      "note": "Delivery within {{radius}} km of the workshop is free. Beyond that we charge PLN 2.5 for each further kilometre.",
+      "distanceAndTime": "{{distance}}, {{travelTime}} drive",
+      "free": "free",
+      "freeTransport": "free transport",
+      "cost": "× PLN 2.50 = PLN {{cost}}",
+      "note": "Delivery within {{radius}} km of the workshop is free. Beyond that we charge PLN 2.50 for each further kilometre.",
       "quoteLink": "See how our quotes work"
-    },
-    "contact": {
-      "title": "Contact the workshop",
-      "subtitle": "Call us or write what you need. The quote is free.",
-      "labels": {
-        "address": "Address:",
-        "phone": "Phone:",
-        "email": "Email:"
-      },
-      "businessHours": {
-        "title": "Business hours:",
-        "monFri": "Mon-Fri:",
-        "saturday": "Saturday:",
-        "sunday": "Sunday:",
-        "closed": "Closed"
-      },
-      "formSection": {
-        "title": "Contact form",
-        "description": "Describe the project and give approximate dimensions. Send photos of the site or the pattern by email.",
-        "buttonText": "Go to contact form"
-      },
-      "info": {
-        "workshop": "Our workshop:"
-      }
     },
     "faq": {
       "title": "Frequently asked questions"
     },
     "relatedCities": {
-      "title": "We also serve",
-      "distanceLabel": "Distance",
-      "freeDeliveryBadge": "Free delivery"
-    }
-  },
-  "citiesList": {
-    "featured": "Main cities",
-    "all": "All served cities",
-    "distance": "{{distance}} km",
-    "population": "{{population}} residents",
-    "travelTime": "Travel: {{travelTime}}",
-    "serviceRadius": "Service within {{radius}} km radius",
-    "viewCity": "View city page",
-    "statLabels": {
-      "population": "pop.",
-      "distance": "distance",
-      "travelTime": "travel",
-      "radius": "radius"
+      "title": "We also serve"
     }
   }
 }

@@ -1,17 +1,18 @@
 import React from 'react'
 
-import { FORGE_COLORS, CitySection, CityContainer, CityTitle } from '../styles'
-import { IntroText } from './CityIntro.styles'
+import { CitySection, SplitContainer, CityTitle, CityText } from '../styles'
 
 export function CityIntro({ heading, paragraphs }) {
   return (
-    <CitySection $bg={FORGE_COLORS.white}>
-      <CityContainer $maxWidth="800px">
-        <CityTitle $mb="2rem">{heading}</CityTitle>
-        {paragraphs.map(paragraph => (
-          <IntroText key={paragraph}>{paragraph}</IntroText>
-        ))}
-      </CityContainer>
+    <CitySection>
+      <SplitContainer>
+        <CityTitle $mb="0">{heading}</CityTitle>
+        <div>
+          {paragraphs.map(paragraph => (
+            <CityText key={paragraph}>{paragraph}</CityText>
+          ))}
+        </div>
+      </SplitContainer>
     </CitySection>
   )
 }

@@ -1,0 +1,1 @@
+export { WorkshopMap } from './WorkshopMap'

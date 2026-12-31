@@ -4,19 +4,12 @@
  */
 
 export enum GalleryKeys {
-  hero = "hero",
+  lead = "lead",
   filterBar = "filterBar",
-  title = "title",
-  intro = "intro",
-  backToGallery = "backToGallery",
-  filter = "filter",
-  emptyState = "emptyState",
   categories = "categories",
-  imageClickToEnlarge = "imageClickToEnlarge",
-  faqHeading = "faqHeading",
   subcategories = "subcategories",
-  descriptions = "descriptions",
-  filterLabels = "filterLabels",
+  lightbox = "lightbox",
+  faqHeading = "faqHeading",
   categoryPages = "categoryPages",
   categorySection = "categorySection",
   images = "images",

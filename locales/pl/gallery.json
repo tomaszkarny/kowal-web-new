@@ -1,100 +1,57 @@
 {
-  "hero": {
-    "title": "Galeria Kowalstwa Artystycznego",
-    "subtitle": "Ponad 30 lat doświadczenia w ręcznym kuciu — bramy, balustrady, ogrodzenia i elementy dekoracyjne",
-    "stats": {
-      "gates": "200+",
-      "gatesLabel": "Bram",
-      "railings": "300+",
-      "railingsLabel": "Balustrad",
-      "fences": "150+",
-      "fencesLabel": "Ogrodzeń"
-    }
-  },
+  "lead": "Bramy wjazdowe, balustrady schodowe i balkonowe, ogrodzenia i elementy ozdobne z naszego warsztatu. Każdy wzór dopasujemy do Twoich wymiarów.",
   "filterBar": {
-    "showing": "Wyświetlanie {{count}} zdjęć",
+    "showing": "Liczba zdjęć: {{count}}",
     "ariaLabel": "Filtruj galerię według kategorii"
   },
-  "title": "Nasze przykładowe prace",
-  "intro": {
-    "title": "Realizacje kowalstwa artystycznego",
-    "description": "Ponad 100 realizacji kowalstwa artystycznego z 30-letnim doświadczeniem — bramy wjazdowe, balustrady schodowe i balkonowe, ogrodzenia posesyjne oraz elementy dekoracyjne. Każdy projekt wykonujemy na indywidualne zamówienie z wysokiej jakości stali, łącząc tradycyjne techniki kowalskie z nowoczesnymi wzorami. Skontaktuj się z nami po darmową wycenę i doradztwo."
-  },
-  "backToGallery": "Powrót do galerii",
-  "filter": "Filtruj według kategorii",
-  "emptyState": "Brak zdjęć w tej kategorii",
   "categories": {
-    "all": "Wszystkie prace",
-    "balustrades": "Balustrady",
+    "all": "Wszystkie",
     "gates": "Bramy",
+    "balustrades": "Balustrady",
     "fences": "Ogrodzenia",
     "decorative_elements": "Elementy ozdobne"
   },
-  "imageClickToEnlarge": "{{name}} — kliknij aby powiększyć",
-  "faqHeading": "Często zadawane pytania",
   "subcategories": {
     "balustrades": {
-      "exterior": "Balustrady zewnętrzne",
-      "interior": "Balustrady wewnętrzne",
-      "ariaLabel": "Filtruj balustrady"
+      "all": "Wszystkie balustrady",
+      "interior": "Wewnętrzne",
+      "exterior": "Zewnętrzne",
+      "ariaLabel": "Rodzaj balustrad"
     }
   },
-  "descriptions": {
-    "balustrades": "Eleganckie poręcze do schodów, balkonów i tarasów",
-    "balustrades_exterior": "Trwałe poręcze zewnętrzne odporne na warunki atmosferyczne",
-    "balustrades_interior": "Wyrafinowane poręcze wewnętrzne z detalami zdobniczymi",
-    "gates": "Niestandardowe bramy wjazdowe dla posesji mieszkalnych i komercyjnych",
-    "fences": "Rozwiązania ogrodzeniowe łączące bezpieczeństwo i estetykę",
-    "decorative_elements": "Ozdobne elementy metalowe do zastosowań wewnętrznych i zewnętrznych"
+  "lightbox": {
+    "close": "Zamknij",
+    "previous": "Poprzednie zdjęcie",
+    "next": "Następne zdjęcie",
+    "zoomIn": "Powiększ",
+    "zoomOut": "Pomniejsz",
+    "enterFullscreen": "Pełny ekran",
+    "exitFullscreen": "Wyłącz pełny ekran"
   },
-  "filterLabels": {
-    "showAll": "Pokaż wszystkie",
-    "resetFilters": "Resetuj filtry",
-    "sortBy": "Sortuj według",
-    "newest": "Najnowsze",
-    "oldest": "Najstarsze",
-    "aToZ": "A do Z"
-  },
+  "faqHeading": "Najczęściej zadawane pytania",
   "categoryPages": {
     "gates": {
-      "h1": "Galeria Bram Kutych – Wzory i Realizacje",
-      "intro": "Prezentujemy galerię bram kutych wykonanych w naszej pracowni kowalstwa artystycznego. Każda brama jest tworzona na indywidualne zamówienie – od bram wjazdowych dwuskrzydłowych po nowoczesne bramy przesuwne z automatyką. Poniżej znajdziesz inspiracje i wzory bram kutych, które pomogą Ci wybrać idealny projekt dla Twojej posesji.",
-      "ctaService": "Zobacz ofertę bram kutych",
-      "ctaGallery": "Zobacz wszystkie realizacje",
-      "imageCount": "200+ realizacji"
+      "h1": "Galeria bram kutych: wzory i realizacje",
+      "intro": "Bramy dwuskrzydłowe, przesuwne i furtki, które wykonaliśmy na zamówienie. Wybierz wzór, a dopasujemy go do Twojego wjazdu.",
+      "ctaService": "Bramy na zamówienie"
     },
     "balustrades": {
-      "h1": "Galeria Balustrad Kutych – Schodowe, Balkonowe, Tarasowe",
-      "intro": "Odkryj naszą galerię balustrad kutych – od eleganckich balustrad schodowych wewnętrznych po wytrzymałe balustrady balkonowe i tarasowe. Każda balustrada jest ręcznie kuta z najwyższej jakości stali i zabezpieczona antykorozyjnie. Znajdź inspirację dla swojego projektu.",
-      "ctaService": "Zobacz ofertę balustrad",
-      "ctaGallery": "Zobacz wszystkie realizacje",
-      "imageCount": "300+ realizacji"
+      "h1": "Galeria balustrad kutych: schodowe, balkonowe, tarasowe",
+      "intro": "Balustrady do wnętrz i na zewnątrz, kute ręcznie i zabezpieczone przed korozją. Każdy wzór dopasujemy do Twoich schodów, balkonu lub tarasu.",
+      "ctaService": "Balustrady na zamówienie"
     },
     "fences": {
-      "h1": "Galeria Ogrodzeń Kutych – Projekty i Inspiracje",
-      "intro": "Przejrzyj naszą galerię ogrodzeń kutych – ogrodzenia posesji, płoty kute, panele ogrodzeniowe w stylu klasycznym i nowoczesnym. Wszystkie ogrodzenia wykonane są z ocynkowanej stali z 5-letnią gwarancją. Wybierz wzór lub zamów ogrodzenie według własnego projektu.",
-      "ctaService": "Zobacz ofertę ogrodzeń",
-      "ctaGallery": "Zobacz wszystkie realizacje",
-      "imageCount": "150+ realizacji"
-    }
+      "h1": "Galeria ogrodzeń kutych: projekty i inspiracje",
+      "intro": "Klasyczne i nowoczesne ogrodzenia posesji z ocynkowanej stali, z 5-letnią gwarancją. Wybierz wzór albo zamów ogrodzenie według własnego projektu.",
+      "ctaService": "Ogrodzenia na zamówienie"
+    },
+    "ctaGallery": "Wszystkie zdjęcia"
   },
   "categorySection": {
-    "title": "Przeglądaj według kategorii",
-    "gates": {
-      "name": "Bramy Kute",
-      "description": "Bramy wjazdowe, dwuskrzydłowe, przesuwne — 200+ realizacji",
-      "count": "200+ realizacji"
-    },
-    "balustrades": {
-      "name": "Balustrady Kute",
-      "description": "Schodowe, balkonowe, tarasowe — 300+ realizacji",
-      "count": "300+ realizacji"
-    },
-    "fences": {
-      "name": "Ogrodzenia Kute",
-      "description": "Klasyczne i nowoczesne ogrodzenia posesji — 150+ realizacji",
-      "count": "150+ realizacji"
-    }
+    "title": "Osobne galerie",
+    "gates": "Bramy kute",
+    "balustrades": "Balustrady kute",
+    "fences": "Ogrodzenia kute"
   },
   "images": {
     "Balustrades_1": "Klasyczna balustrada kuta",
@@ -174,18 +131,18 @@
     "bramy8": "Brama wjazdowa z centralnym ornamentem i kutymi grotami",
     "bramy9": "Detal bramy z naturalistycznym motywem gałęzi i liści",
     "bramy10": "Brama dwuskrzydłowa łącząca drewno z kutym motywem gałązek",
-    "bramy11": "Przęsło bramy w stylu naturalistycznym — kute gałązki",
+    "bramy11": "Przęsło bramy w stylu naturalistycznym: kute gałązki",
     "bramy12": "Brama kuta z motywem winorośli i grotami",
     "bramy13": "Detal kutych prętów stylizowanych na gałęzie",
     "bramy14": "Reprezentacyjna brama dwuskrzydłowa z łukiem i ornamentem zwojów",
-    "bramy15": "Detal pasa ozdobnego bramy — kute liście i spirale",
+    "bramy15": "Detal pasa ozdobnego bramy: kute liście i spirale",
     "bramy16": "Furtka kuta z kolistym ornamentem i grotami",
     "bramy17": "Klasyczna brama wjazdowa z prostymi prętami i grotami",
     "bramy18": "Brama przesuwna z centralnym medalionem i kutymi grotami",
     "balu1": "Balustrada schodowa kuta z ornamentem przy schodach drewnianych",
     "balu2": "Balustrada antresoli z motywem gałązek i drewnianym pochwytem",
     "balu3": "Balustrada balkonowa kuta z delikatnym ornamentem zwojów",
-    "balu4": "Detal balustrady — kute liście i wici",
+    "balu4": "Detal balustrady: kute liście i wici",
     "balu5": "Balustrada balkonu francuskiego z organicznym motywem traw",
     "balu6": "Balustrada schodowa z barokowymi zwojami i drewnianym pochwytem",
     "balu7": "Balustrada zewnętrzna schodów wejściowych z motywem liści",
@@ -195,7 +152,7 @@
     "balu11": "Detal balustrady gałązkowej z kutymi liśćmi",
     "balu12": "Wybrzuszona balustrada balkonowa z ornamentem kutym",
     "balu13": "Balustrada tarasowa z motywem traw i pałek wodnych",
-    "balu14": "Balustrada wewnętrzna antresoli — kute gałązki",
+    "balu14": "Balustrada wewnętrzna antresoli: kute gałązki",
     "balu15": "Balkon domu drewnianego z kutą balustradą wybrzuszoną",
     "balu16": "Balustrada balkonowa z bogatym ornamentem zwojów i liści",
     "balu17": "Balustrada balkonowa z pionowymi prętami i fryzem ozdobnym",
@@ -213,18 +170,18 @@
     "elo2": "Dekoracja kuta z gałązek z liśćmi i szyszkami",
     "elo3": "Kuta krata ozdobna z motywem winorośli i gron",
     "elo4": "Złocony detal kutej gałązki z różą",
-    "elo5": "Zwieńczenie słupka bramy — kute groty i ornament",
+    "elo5": "Zwieńczenie słupka bramy: kute groty i ornament",
     "elo6": "Kute okucia drzwi z ozdobnym szyldem zamka",
     "elo7": "Ręcznie kuta klamka z szyldem na drzwiach drewnianych",
     "elo8": "Kuta klamka z szyldem w kształcie liścia",
     "elo9": "Kuty krzyż ozdobny z rozetami na elewacji",
-    "elo10": "Kuta róża pozłacana — rzeźba kowalska",
+    "elo10": "Kuta róża pozłacana, rzeźba kowalska",
     "elo11": "Kuta altana ogrodowa z czterospadowym dachem",
-    "elo12": "Kuty świecznik siedmioramienny — menora",
+    "elo12": "Kuty świecznik siedmioramienny (menora)",
     "elo13": "Detal zwieńczenia ogrodzenia z kutymi liśćmi",
     "ogrodz1": "Ogrodzenie kute z dużymi zwojami na ceglanej podmurówce",
     "ogrodz2": "Przęsło ogrodzenia z bogatym ornamentem przy słupkach ceglanych",
-    "ogrodz3": "Detal ogrodzenia — wielkie kute spirale",
+    "ogrodz3": "Detal ogrodzenia: wielkie kute spirale",
     "ogrodz4": "Furtka kuta ze zwojami między słupami z cegły",
     "ogrodz5": "Nowoczesne ogrodzenie kute o prostej geometrii",
     "ogrodz6": "Przęsło z motywem kół i łukowatym zwieńczeniem",
@@ -232,8 +189,8 @@
     "ogrodz8": "Ogrodzenie z falistym zwieńczeniem i kutymi liśćmi",
     "ogrodz9": "Ogrodzenie kute na podmurówce klinkierowej",
     "ogrodz10": "Klasyczne przęsło ogrodzenia z grotami i ornamentem centralnym",
-    "ogrodz11": "Detal ornamentu ogrodzenia — kute liście z patyną",
-    "ogrodz12": "Ogrodzenie kute z łukami i grotami — narożnik ozdobny",
+    "ogrodz11": "Detal ornamentu ogrodzenia: kute liście z patyną",
+    "ogrodz12": "Ogrodzenie kute z łukami i grotami, narożnik ozdobny",
     "ogrodz13": "Furtka wejściowa ze zwojami kutymi",
     "ogrodz14": "Rustykalna furtka kuta z medalionem między słupkami ceglanymi"
   }

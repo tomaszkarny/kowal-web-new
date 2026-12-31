@@ -1,154 +1,71 @@
 import React from 'react'
 import { graphql } from 'gatsby'
-import { useTranslation } from 'react-i18next'
-import { Layout } from 'components/Layout/Layout'
-import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
-import { ServiceSchema } from 'components/SEO/ServiceSchema'
+import { useTranslation } from 'gatsby-plugin-react-i18next'
+
+import {
+  CityContainer,
+  CitySection,
+  CityText,
+  CityTitle,
+  FORGE_COLORS,
+  SplitContainer,
+} from 'components/Cities/styles'
+import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema/LocalBusinessSchema'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
+import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
 import { FAQSchema } from 'components/SEO/FAQSchema'
 import { HowToSchema } from 'components/SEO/HowToSchema'
-import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema/LocalBusinessSchema'
+import { ServiceSchema } from 'components/SEO/ServiceSchema'
+import { RailingDrawing } from 'components/Services/RailingDrawing'
+import { ServicePage } from 'components/Services/ServicePage'
+import { PhotoTopics } from 'components/common/PhotoTopics'
 import { WEBSITE_URL } from 'consts/contactDetails'
-import {
-  ServiceHero,
-  ServiceTypes,
-  ServiceFeatures,
-  ProcessSteps,
-  ServiceGallery,
-  ServiceContact,
-  RelatedServices,
-  QualityIcon,
-  DesignIcon,
-  WarrantyIcon,
-} from 'components/Services'
 
-function BalustradyNaZamowieniePage({ pageContext }) {
-  const { t } = useTranslation(['services', 'common'])
-  const language = pageContext?.i18n?.language || 'pl'
-
-  // Why choose us features
-  const whyFeatures = [
-    {
-      icon: <QualityIcon />,
-      title: t('services:railings.why.quality.title'),
-      text: t('services:railings.why.quality.text'),
-    },
-    {
-      icon: <DesignIcon />,
-      title: t('services:railings.why.design.title'),
-      text: t('services:railings.why.design.text'),
-    },
-    {
-      icon: <WarrantyIcon />,
-      title: t('services:railings.why.warranty.title'),
-      text: t('services:railings.why.warranty.text'),
-    },
-  ]
-
-  // Railing types data
-  const railingTypes = [
-    {
-      title: t('services:railings.types.interior.title'),
-      description: t('services:railings.types.interior.text'),
-    },
-    {
-      title: t('services:railings.types.exterior.title'),
-      description: t('services:railings.types.exterior.text'),
-    },
-    {
-      title: t('services:railings.types.balcony.title'),
-      description: t('services:railings.types.balcony.text'),
-    },
-    {
-      title: t('services:railings.types.staircase.title'),
-      description: t('services:railings.types.staircase.text'),
-    },
-  ]
-
-  // Process steps data
-  const processSteps = [
-    {
-      number: 1,
-      title: t('services:railings.process.step1.title'),
-      description: t('services:railings.process.step1.text'),
-    },
-    {
-      number: 2,
-      title: t('services:railings.process.step2.title'),
-      description: t('services:railings.process.step2.text'),
-    },
-    {
-      number: 3,
-      title: t('services:railings.process.step3.title'),
-      description: t('services:railings.process.step3.text'),
-    },
-    {
-      number: 4,
-      title: t('services:railings.process.step4.title'),
-      description: t('services:railings.process.step4.text'),
-    },
-    {
-      number: 5,
-      title: t('services:railings.process.step5.title'),
-      description: t('services:railings.process.step5.text'),
-    },
-  ]
+function CustomRailingsPage({ data }) {
+  const { t } = useTranslation('services')
 
   return (
-    <Layout>
-      <ServiceHero
-        title={t('services:railings.hero.title')}
-        subtitle={t('services:railings.hero.subtitle')}
-        ctaText={t('services:railings.hero.cta')}
-        variant="railings"
-      />
-
-      <ServiceFeatures
-        title={t('services:railings.why.title')}
-        features={whyFeatures}
-        columns={3}
-      />
-
-      <ServiceTypes
-        title={t('services:railings.types.title')}
-        types={railingTypes}
-        columns={4}
-        background="light"
-      />
-
-      <ProcessSteps
-        title={t('services:railings.process.title')}
-        steps={processSteps}
-      />
-
-      <ServiceGallery
-        title={t('services:railings.gallery.title')}
-        variant="railings"
-        limit={8}
-        viewMoreText={t('services:railings.gallery.viewMore')}
-        viewMoreHref="/gallery/wrought-iron-railings/"
-      />
-
-      <RelatedServices
-        sectionTitle={t('services:railings.relatedServices.title')}
-        serviceTitle={t('services:railings.relatedServices.gates.title')}
-        serviceDescription={t('services:railings.relatedServices.gates.description')}
-        servicePath="/services/custom-gates/"
-        language={language}
-      />
-
-      <ServiceContact
-        title={t('services:railings.contact.title')}
-        text1={t('services:railings.contact.text1')}
-        text2={t('services:railings.contact.text2')}
-        hours={t('services:railings.contact.hours')}
-        ctaText={t('services:railings.contact.cta')}
-      />
-    </Layout>
+    <ServicePage
+      service="railings"
+      hero={data.hero}
+      heroFocus="40%"
+      photos={data.photos.nodes}
+      photoRows={[3, 3, 3]}
+    >
+      <CitySection>
+        <CityContainer>
+          <CityTitle>{t('railings.types.title')}</CityTitle>
+          <PhotoTopics
+            headingLevel="h3"
+            topics={['staircase', 'balcony', 'interior', 'exterior'].map(
+              type => ({
+                heading: t(`railings.types.${type}.title`),
+                paragraphs: [t(`railings.types.${type}.text`)],
+                photo: data[type],
+                alt: t(`railings.types.${type}.alt`),
+              })
+            )}
+          />
+        </CityContainer>
+      </CitySection>
+      <CitySection $bg={FORGE_COLORS.sectionBg}>
+        <SplitContainer>
+          <div>
+            <CityTitle $mb="1rem">{t('railings.safety.title')}</CityTitle>
+            <CityText>{t('railings.safety.text')}</CityText>
+          </div>
+          <RailingDrawing
+            height={t('railings.safety.height')}
+            gap={t('railings.safety.gap')}
+            title={t('railings.safety.drawing')}
+          />
+        </SplitContainer>
+      </CitySection>
+    </ServicePage>
   )
 }
 
-export default BalustradyNaZamowieniePage
+export default CustomRailingsPage
 
 export function Head({ location, pageContext }) {
   const language = pageContext?.i18n?.language || 'pl'
@@ -265,6 +182,53 @@ export function Head({ location, pageContext }) {
 
 export const query = graphql`
   query ($language: String!) {
+    hero: file(relativePath: { eq: "gallery/balustrades/exterior/Balustrades_26.jpg" }) {
+      childImageSharp {
+        ...PageHeroPhoto
+      }
+    }
+    staircase: file(relativePath: { eq: "gallery/balustrades/interior/interior_balustrades_6.JPG" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    balcony: file(relativePath: { eq: "gallery/balustrades/exterior/Balustrades_15.JPG" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    interior: file(relativePath: { eq: "gallery/balustrades/interior/interior_balustrades_7.JPG" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    exterior: file(relativePath: { eq: "gallery/balustrades/exterior/Balustrades_25.jpg" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    photos: allFile(
+      filter: {
+        relativePath: {
+          in: [
+            "gallery/balustrades/exterior/Balustrades_7.JPG"
+            "gallery/balustrades/exterior/Balustrades_19.JPG"
+            "gallery/balustrades/exterior/Balustrades_20.JPG"
+            "gallery/balustrades/exterior/Balustrades_30.JPG"
+            "gallery/balustrades/interior/interior_balustrades_1.JPG"
+            "gallery/balustrades/interior/interior_balustrades_3.JPG"
+            "gallery/balustrades/interior/interior_balustrades_5.jpg"
+            "gallery/balustrades/interior/interior_balustrades_8.JPG"
+            "gallery/balustrades/interior/interior_balustrades_13.jpg"
+          ]
+        }
+      }
+      sort: { name: ASC }
+    ) {
+      nodes {
+        ...GalleryPhoto
+      }
+    }
     locales: allLocale(filter: { language: { eq: $language } }) {
       edges {
         node {

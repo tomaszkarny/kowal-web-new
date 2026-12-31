@@ -1,14 +1,16 @@
 {
-  "page": {
-    "title": "Obszar działania - Miasta obsługiwane przez Kowalstwo Karny",
-    "description": "Obsługujemy miasta w województwie podlaskim i mazowieckim. Białystok, Warszawa, Suwałki, Augustów, Łomża - sprawdź obszar naszej działalności.",
+  "index": {
     "heading": "Miasta i regiony, które obsługujemy",
-    "subheading": "Profesjonalne kowalstwo artystyczne w Twoim mieście"
+    "lead": "Warsztat mamy w Hryniewiczach pod Białymstokiem. Stąd dowozimy i montujemy bramy, balustrady i ogrodzenia.",
+    "alt": "Kuta balustrada balkonu",
+    "distances": "Jak daleko mamy do Ciebie",
+    "note": "Montujemy w całej Polsce, także tam, gdzie nie mamy osobnej strony. Zadzwoń i zapytaj o swoją miejscowość.",
+    "free": "Do {{radius}} km transport bezpłatny"
   },
   "cityPage": {
+    "workshopPlace": "Hryniewicze",
     "hero": {
       "ctaButton": "Skontaktuj się z nami",
-      "distanceInfo": "Od naszego warsztatu: ok. {{distance}} km",
       "imageAlt": "{{city}} – kowalstwo artystyczne"
     },
     "topics": {
@@ -24,62 +26,19 @@
     },
     "delivery": {
       "title": "Transport i montaż w {{cityIn}}",
-      "distanceLabel": "Odległość od warsztatu",
       "distance": "ok. {{distance}} km",
-      "travelTimeLabel": "Czas dojazdu",
-      "travelTime": "ok. {{travelTime}}",
-      "costLabel": "Koszt transportu",
-      "free": "GRATIS",
-      "cost": "{{cost}} zł",
-      "note": "Do {{radius}} km od warsztatu dowozimy bezpłatnie. Dalej liczymy 2,5 zł za każdy kolejny kilometr.",
+      "distanceAndTime": "{{distance}}, {{travelTime}} jazdy",
+      "free": "bezpłatnie",
+      "freeTransport": "transport bezpłatny",
+      "cost": "× 2,50 zł = {{cost}} zł",
+      "note": "Do {{radius}} km od warsztatu dowozimy bezpłatnie. Dalej liczymy 2,50 zł za każdy kolejny kilometr.",
       "quoteLink": "Zobacz, jak wygląda wycena"
-    },
-    "contact": {
-      "title": "Kontakt z pracownią",
-      "subtitle": "Zadzwoń albo napisz, czego potrzebujesz. Wycena jest bezpłatna.",
-      "labels": {
-        "address": "Adres:",
-        "phone": "Telefon:",
-        "email": "E-mail:"
-      },
-      "businessHours": {
-        "title": "Godziny otwarcia:",
-        "monFri": "Pon-Pt:",
-        "saturday": "Sobota:",
-        "sunday": "Niedziela:",
-        "closed": "Zamknięte"
-      },
-      "formSection": {
-        "title": "Formularz kontaktowy",
-        "description": "Opisz projekt i podaj przybliżone wymiary. Zdjęcia miejsca lub wzoru wyślij e-mailem.",
-        "buttonText": "Przejdź do formularza"
-      },
-      "info": {
-        "workshop": "Nasza pracownia:"
-      }
     },
     "faq": {
       "title": "Najczęściej zadawane pytania"
     },
     "relatedCities": {
-      "title": "Obsługujemy również",
-      "distanceLabel": "Odległość",
-      "freeDeliveryBadge": "Darmowa dostawa"
-    }
-  },
-  "citiesList": {
-    "featured": "Główne miasta",
-    "all": "Wszystkie obsługiwane miasta",
-    "distance": "{{distance}} km",
-    "population": "{{population}} mieszkańców",
-    "travelTime": "Dojazd: {{travelTime}}",
-    "serviceRadius": "Obsługa w promieniu {{radius}} km",
-    "viewCity": "Zobacz stronę miasta",
-    "statLabels": {
-      "population": "mieszk.",
-      "distance": "dystans",
-      "travelTime": "dojazd",
-      "radius": "zasięg"
+      "title": "Obsługujemy również"
     }
   }
 }

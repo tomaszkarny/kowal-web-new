@@ -4,7 +4,6 @@
  */
 
 export enum CitiesKeys {
-  page = "page",
+  index = "index",
   cityPage = "cityPage",
-  citiesList = "citiesList",
 }

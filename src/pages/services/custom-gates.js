@@ -1,154 +1,51 @@
 import React from 'react'
 import { graphql } from 'gatsby'
-import { useTranslation } from 'react-i18next'
-import { Layout } from 'components/Layout/Layout'
-import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
-import { ServiceSchema } from 'components/SEO/ServiceSchema'
+import { useTranslation } from 'gatsby-plugin-react-i18next'
+
+import { CityContainer, CitySection, CityTitle } from 'components/Cities/styles'
+import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema/LocalBusinessSchema'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
+import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
 import { FAQSchema } from 'components/SEO/FAQSchema'
 import { HowToSchema } from 'components/SEO/HowToSchema'
-import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema/LocalBusinessSchema'
+import { ServiceSchema } from 'components/SEO/ServiceSchema'
+import { GateTypes } from 'components/Services/GatePlans'
+import { ServicePage } from 'components/Services/ServicePage'
+import { PhotoTopics } from 'components/common/PhotoTopics'
 import { WEBSITE_URL } from 'consts/contactDetails'
-import {
-  ServiceHero,
-  ServiceTypes,
-  ServiceFeatures,
-  ServiceGallery,
-  ServiceContact,
-  RelatedServices,
-  DesignIcon,
-  InstallationIcon,
-  WarrantyIcon,
-  ExperienceIcon,
-} from 'components/Services'
 
-function BramyKuteNaZamowieniePage({ pageContext }) {
-  const { t } = useTranslation(['services', 'common'])
-  const language = pageContext?.i18n?.language || 'pl'
-
-  // Gate types data
-  const gateTypes = [
-    {
-      title: t('services:gates.types.doubleLeaf.title'),
-      description: t('services:gates.types.doubleLeaf.text'),
-      features: [
-        t('services:gates.types.doubleLeaf.features.width'),
-        t('services:gates.types.doubleLeaf.features.automation'),
-        t('services:gates.types.doubleLeaf.features.designs'),
-        t('services:gates.types.doubleLeaf.features.wicket'),
-        t('services:gates.types.doubleLeaf.features.protection'),
-        t('services:gates.types.doubleLeaf.features.warranty'),
-      ],
-    },
-    {
-      title: t('services:gates.types.sliding.title'),
-      description: t('services:gates.types.sliding.text'),
-      features: [
-        t('services:gates.types.sliding.features.width'),
-        t('services:gates.types.sliding.features.quiet'),
-        t('services:gates.types.sliding.features.construction'),
-        t('services:gates.types.sliding.features.safety'),
-      ],
-    },
-  ]
-
-  // Gate styles data
-  const gateStyles = [
-    {
-      title: t('services:gates.styles.classic.title'),
-      description: t('services:gates.styles.classic.text'),
-    },
-    {
-      title: t('services:gates.styles.modern.title'),
-      description: t('services:gates.styles.modern.text'),
-    },
-    {
-      title: t('services:gates.styles.artNouveau.title'),
-      description: t('services:gates.styles.artNouveau.text'),
-    },
-  ]
-
-  // Advantages data
-  const advantages = [
-    {
-      icon: <DesignIcon />,
-      title: t('services:gates.advantages.design.title'),
-      text: t('services:gates.advantages.design.text'),
-    },
-    {
-      icon: <InstallationIcon />,
-      title: t('services:gates.advantages.installation.title'),
-      text: t('services:gates.advantages.installation.text'),
-    },
-    {
-      icon: <WarrantyIcon />,
-      title: t('services:gates.advantages.warranty.title'),
-      text: t('services:gates.advantages.warranty.text'),
-    },
-    {
-      icon: <ExperienceIcon />,
-      title: t('services:gates.advantages.experience.title'),
-      text: t('services:gates.advantages.experience.text'),
-    },
-  ]
+function CustomGatesPage({ data }) {
+  const { t } = useTranslation('services')
 
   return (
-    <Layout>
-      <ServiceHero
-        title={t('services:gates.hero.title')}
-        subtitle={t('services:gates.hero.subtitle')}
-        ctaText={t('services:gates.hero.cta')}
-        variant="gates"
-      />
-
-      <ServiceTypes
-        title={t('services:gates.types.title')}
-        types={gateTypes}
-        columns={2}
-      />
-
-      <ServiceTypes
-        title={t('services:gates.styles.title')}
-        types={gateStyles}
-        columns={3}
-        background="light"
-      />
-
-      <ServiceFeatures
-        title={t('services:gates.advantages.title')}
-        features={advantages}
-        columns={4}
-      />
-
-      <ServiceGallery
-        title={t('services:gates.gallery.title')}
-        variant="gates"
-        limit={8}
-        viewMoreText={t('services:gates.gallery.viewMore')}
-        viewMoreHref="/gallery/wrought-iron-gates/"
-      />
-
-      <RelatedServices
-        sectionTitle={t('services:gates.relatedServices.title')}
-        serviceTitle={t('services:gates.relatedServices.fences.title')}
-        serviceDescription={t('services:gates.relatedServices.fences.description')}
-        servicePath="/services/custom-fences/"
-        language={language}
-      />
-
-      <ServiceContact
-        title={t('services:gates.contact.title')}
-        text1={t('services:gates.contact.text1')}
-        text2={t('services:gates.contact.text2')}
-        hours={t('services:gates.contact.hours')}
-        text3={t('services:gates.contact.text3')}
-        ctaText={t('services:gates.contact.cta')}
-      />
-    </Layout>
+    <ServicePage
+      service="gates"
+      hero={data.hero}
+      heroFocus="24%"
+      photos={data.photos.nodes}
+      photoRows={[2, 4]}
+      hasProcess={false}
+    >
+      <GateTypes />
+      <CitySection>
+        <CityContainer>
+          <CityTitle>{t('gates.styles.title')}</CityTitle>
+          <PhotoTopics
+            headingLevel="h3"
+            topics={['classic', 'modern', 'artNouveau'].map(style => ({
+              heading: t(`gates.styles.${style}.title`),
+              paragraphs: [t(`gates.styles.${style}.text`)],
+              photo: data[style],
+              alt: t(`gates.styles.${style}.alt`),
+            }))}
+          />
+        </CityContainer>
+      </CitySection>
+    </ServicePage>
   )
 }
 
-export default BramyKuteNaZamowieniePage
+export default CustomGatesPage
 
 export function Head({ location, pageContext }) {
   const language = pageContext?.i18n?.language || 'pl'
@@ -327,6 +224,45 @@ export function Head({ location, pageContext }) {
 
 export const query = graphql`
   query ($language: String!) {
+    hero: file(relativePath: { eq: "cities/hero-gates.png" }) {
+      childImageSharp {
+        ...PageHeroPhoto
+      }
+    }
+    classic: file(relativePath: { eq: "gallery/gates/gate_9.jpg" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    modern: file(relativePath: { eq: "gallery/gates/gate_5.JPG" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    artNouveau: file(relativePath: { eq: "gallery/gates/gate_1.JPG" }) {
+      childImageSharp {
+        ...TopicPhoto
+      }
+    }
+    photos: allFile(
+      filter: {
+        relativePath: {
+          in: [
+            "gallery/gates/gate_3.JPG"
+            "gallery/gates/gate_2.jpg"
+            "gallery/gates/gate_4.JPG"
+            "gallery/gates/gate_6.JPG"
+            "gallery/gates/gate_7.JPG"
+            "gallery/gates/gate_8.JPG"
+          ]
+        }
+      }
+      sort: { name: ASC }
+    ) {
+      nodes {
+        ...GalleryPhoto
+      }
+    }
     locales: allLocale(filter: { language: { eq: $language } }) {
       edges {
         node {

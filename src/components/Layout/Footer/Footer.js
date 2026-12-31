@@ -2,212 +2,130 @@ import React from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useI18next } from 'gatsby-plugin-react-i18next'
 
-import * as CONTACT_DETAILS from 'consts/contactDetails'
+import {
+  FACEBOOK_URL,
+  GOOGLE_MAPS_URL,
+  PHONE_LINK,
+  getNapInfo,
+} from 'consts/contactDetails'
+import citiesData from 'data/cities'
 import { getCityPath } from 'utils/cityUtils'
+import { keepTogether } from 'utils/polishTypography'
 
+import { Address } from 'components/common/Address'
+import { AsideFooter } from 'components/Layout/AsideFooter/AsideFooter'
 import {
   StyledFooter,
-  FooterSection,
+  FooterGrid,
   FooterTitle,
-  FooterParagraph,
-  FooterLink
+  FooterList,
 } from 'components/Layout/Footer/Footer.styles'
 
-import { StyledAnchor } from 'components/common/StyledAnchor/StyledAnchor'
+const { CITIES } = citiesData
+
+const SERVICES = [
+  { key: 'customGates', to: '/services/custom-gates/' },
+  { key: 'customFences', to: '/services/custom-fences/' },
+  { key: 'customRailings', to: '/services/custom-railings/' },
+  { key: 'galleryGates', to: '/gallery/wrought-iron-gates/' },
+  { key: 'galleryFences', to: '/gallery/wrought-iron-fences/' },
+  { key: 'galleryRailings', to: '/gallery/wrought-iron-railings/' },
+]
+
+const INFORMATION = [
+  { key: 'pricing', to: '/pricing/' },
+  { key: 'gallery', to: '/gallery/' },
+  { key: 'about', to: '/about/' },
+  { key: 'faq', to: '/faq/' },
+  { key: 'contact', to: '/contact/' },
+]
+
+const LANGUAGE_NAMES = { pl: 'Polski', en: 'English' }
 
 export function Footer() {
   const { t } = useTranslation('footer')
   const { languages, originalPath, language } = useI18next()
-  
-  // Hardcode popular cities for footer with proper slugs
-  const popularCities = [
-    { 
-      id: 'bialystok', 
-      slug: { pl: 'bialystok', en: 'bialystok' },
-      name: { pl: 'Białystok', en: 'Białystok' } 
-    },
-    { 
-      id: 'warszawa', 
-      slug: { pl: 'warszawa', en: 'warsaw' },
-      name: { pl: 'Warszawa', en: 'Warsaw' } 
-    },
-    { 
-      id: 'suwalki', 
-      slug: { pl: 'suwalki', en: 'suwalki' },
-      name: { pl: 'Suwałki', en: 'Suwałki' } 
-    },
-    { 
-      id: 'augustow', 
-      slug: { pl: 'augustow', en: 'augustow' },
-      name: { pl: 'Augustów', en: 'Augustów' } 
-    },
-    { 
-      id: 'lomza', 
-      slug: { pl: 'lomza', en: 'lomza' },
-      name: { pl: 'Łomża', en: 'Łomża' } 
-    },
-  ]
-  
+  const { businessName, address, phoneFormatted, email } =
+    getNapInfo(language)
+
+  // Path of this page without the language prefix
+  const cleanPath = (originalPath || '/').replace(/^\/en\//, '/')
+
   return (
     <StyledFooter>
-      <FooterSection>
-        <FooterTitle>{t('pracownia')}</FooterTitle>
-        <FooterParagraph>Tadeusz Karny</FooterParagraph>
-      </FooterSection>
+      <FooterGrid>
+        <section>
+          <FooterTitle>{keepTogether(businessName)}</FooterTitle>
+          <FooterList>
+            <li>
+              <a href={PHONE_LINK} aria-label={`${t('callUs')}: ${phoneFormatted}`}>
+                {phoneFormatted}
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${email}`} aria-label={`${t('emailUs')}: ${email}`}>
+                {email}
+              </a>
+            </li>
+            <li>
+              <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener noreferrer">
+                <Address text={address.full} />
+              </a>
+            </li>
+            <li>
+              <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">
+                Facebook
+              </a>
+            </li>
+          </FooterList>
+        </section>
 
-      <FooterSection>
-        <FooterTitle>{t('informacje')}</FooterTitle>
-        <FooterLink to="/contact/">{t('contact')}</FooterLink>
-        <FooterLink to="/about/">{t('about')}</FooterLink>
-        <FooterLink to="/gallery/">{t('gallery')}</FooterLink>
-        <FooterLink to="/pricing/">{t('pricing')}</FooterLink>
-        <FooterLink to="/faq/">{t('faq')}</FooterLink>
-      </FooterSection>
+        <section>
+          <FooterTitle>{t('services')}</FooterTitle>
+          <FooterList>
+            {SERVICES.map(({ key, to }) => (
+              <li key={key}>
+                <Link to={to}>{t(key)}</Link>
+              </li>
+            ))}
+          </FooterList>
+        </section>
 
-      <FooterSection>
-        <FooterTitle>{t('kontakt')}</FooterTitle>
-        {/* <FooterParagraph>{CONTACT_DETAILS.ADDRESS}</FooterParagraph> */}
+        <section>
+          <FooterTitle>{t('popularCities')}</FooterTitle>
+          <FooterList>
+            {CITIES.map(city => (
+              <li key={city.id}>
+                <Link to={getCityPath(city)}>{city.name[language]}</Link>
+              </li>
+            ))}
+            <li>
+              <Link to="/cities/">{t('allCities')}</Link>
+            </li>
+          </FooterList>
+        </section>
 
-        <StyledAnchor 
-          href={`mailto:${CONTACT_DETAILS.EMAIL_ADDRESS}`}
-          aria-label={t('emailUs')}
-        >
-          {CONTACT_DETAILS.EMAIL_ADDRESS}
-        </StyledAnchor>
-
-        <StyledAnchor 
-          href={`tel:${CONTACT_DETAILS.PHONE_NUMBER}`}
-          aria-label={t('callUs')}
-        >
-          {CONTACT_DETAILS.PHONE_NUMBER}
-        </StyledAnchor>
-        
-        <StyledAnchor 
-          href={CONTACT_DETAILS.GOOGLE_MAPS_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={t('findUs')}
-        >
-          {CONTACT_DETAILS.ADDRESS}
-        </StyledAnchor>
-
-        <StyledAnchor 
-          href={CONTACT_DETAILS.FACEBOOK_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={t('followFacebook')}
-        >
-          {CONTACT_DETAILS.FACEBOOK_URL}
-        </StyledAnchor>
-        
-        <StyledAnchor 
-          href={CONTACT_DETAILS.INSTAGRAM_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={t('followInstagram')}
-        >
-          {CONTACT_DETAILS.INSTAGRAM_URL}
-        </StyledAnchor>
-      </FooterSection>
-
-      <FooterSection>
-        <FooterTitle>{t('services')}</FooterTitle>
-        <FooterLink to="/services/custom-fences/">
-          {t('customFences')}
-        </FooterLink>
-        <FooterLink to="/services/custom-gates/">
-          {t('customGates')}
-        </FooterLink>
-        <FooterLink to="/services/custom-railings/">
-          {t('customRailings')}
-        </FooterLink>
-        <FooterLink to="/gallery/">{t('gallery')}</FooterLink>
-        <FooterLink to="/gallery/wrought-iron-gates/">
-          {t('galleryGates')}
-        </FooterLink>
-        <FooterLink to="/gallery/wrought-iron-railings/">
-          {t('galleryRailings')}
-        </FooterLink>
-        <FooterLink to="/gallery/wrought-iron-fences/">
-          {t('galleryFences')}
-        </FooterLink>
-      </FooterSection>
-      
-      <FooterSection>
-        <FooterTitle>{t('popularCities')}</FooterTitle>
-        {popularCities.map(city => {
-          const cityPath = getCityPath(city)
-          
-          return (
-            <FooterLink 
-              key={city.id}
-              to={cityPath}
-            >
-              {city.name[language]}
-            </FooterLink>
-          )
-        })}
-        <FooterLink 
-          to="/cities/"
-          key="all-cities"
-        >
-          {t('allCities')}
-        </FooterLink>
-      </FooterSection>
-
-      <FooterSection>
-        <FooterTitle>{t('international')}</FooterTitle>
-        {languages.map(lng => {
-          // Remove language prefix from originalPath to get clean path
-          let cleanPath = originalPath || '/'
-          // Remove /en/ prefix if exists
-          if (cleanPath.startsWith('/en/')) {
-            cleanPath = cleanPath.substring(3) // Remove '/en' part
-          }
-          
-          return (
-            <Link
-              key={lng}
-              to={cleanPath}
-              language={lng}
-              style={{
-                textDecoration: lng === language ? 'underline' : 'none',
-                marginBottom: '10px',
-                display: 'block',
-                color: lng === language ? '#ffcc00' : '#ffffff',
-                opacity: lng === language ? '1' : '0.5',
-                fontSize: '18px',
-                lineHeight: '27px',
-                textRendering: 'optimizeLegibility',
-                WebkitFontSmoothing: 'antialiased',
-                cursor: lng === language ? 'default' : 'pointer',
-                transition: 'all 0.3s ease-in-out',
-                fontWeight: lng === language ? 'bold' : 'normal'
-              }}
-              onMouseEnter={(e) => {
-                // Only apply hover effect if not the current language
-                if (lng !== language) {
-                  e.target.style.opacity = '1'
-                  e.target.style.textDecoration = 'underline'
-                }
-              }}
-              onMouseLeave={(e) => {
-                // Only remove hover effect if not the current language
-                if (lng !== language) {
-                  e.target.style.opacity = '0.5'
-                  e.target.style.textDecoration = 'none'
-                }
-              }}
-            >
-              {(() => {
-                const key = lng === 'en' ? 'englishVersion' : 'polishVersion'
-                const fallback = lng === 'en' ? 'English Version' : 'Polish Version'
-                return typeof t === 'function' ? t(key) : fallback
-              })()}
-            </Link>
-          )
-        })}
-      </FooterSection>
+        <section>
+          <FooterTitle>{t('informacje')}</FooterTitle>
+          <FooterList>
+            {INFORMATION.map(({ key, to }) => (
+              <li key={key}>
+                <Link to={to}>{t(key)}</Link>
+              </li>
+            ))}
+            {languages
+              .filter(lng => lng !== language)
+              .map(lng => (
+                <li key={lng}>
+                  <Link to={cleanPath} language={lng} hrefLang={lng}>
+                    {LANGUAGE_NAMES[lng]}
+                  </Link>
+                </li>
+              ))}
+          </FooterList>
+        </section>
+      </FooterGrid>
+      <AsideFooter />
     </StyledFooter>
   )
 }

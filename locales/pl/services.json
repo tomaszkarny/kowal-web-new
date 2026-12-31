@@ -1,80 +1,87 @@
 {
+  "quoteButton": "Zapytaj o wycenę",
+  "related": {
+    "title": "Zobacz też",
+    "gates": "Bramy kute na zamówienie",
+    "fences": "Ogrodzenia na zamówienie",
+    "railings": "Balustrady kute na wymiar"
+  },
   "fences": {
     "hero": {
-      "title": "Ogrodzenia na Zamówienie",
-      "subtitle": "Projektujemy i wykonujemy ekskluzywne ogrodzenia kute",
-      "cta": "Zamów Darmową Wycenę"
-    },
-    "why": {
-      "title": "Dlaczego Nasze Ogrodzenia?",
-      "quality": {
-        "title": "Najwyższa Jakość",
-        "text": "Używamy tylko najlepszej stali i sprawdzonych technik kowalskich. Każde ogrodzenie jest starannie wykonane i zabezpieczone antykorozyjnie."
-      },
-      "design": {
-        "title": "Indywidualne Projekty",
-        "text": "Tworzymy ogrodzenia według Twoich potrzeb i gustu. Od klasycznych wzorów po nowoczesne, minimalistyczne formy."
-      },
-      "warranty": {
-        "title": "5 Lat Gwarancji",
-        "text": "Jesteśmy pewni jakości naszych ogrodzeń, dlatego udzielamy 5-letniej gwarancji na wszystkie wykonane prace."
-      }
+      "title": "Ogrodzenia na zamówienie",
+      "lead": "Projektujemy, kujemy i montujemy ogrodzenia dopasowane do domu, bramy i furtki.",
+      "alt": "Kute ogrodzenie z bramą przed domem"
     },
     "types": {
-      "title": "Rodzaje Ogrodzeń",
+      "title": "Rodzaje ogrodzeń",
       "classic": {
-        "title": "Ogrodzenia Klasyczne",
-        "text": "Eleganckie wzory inspirowane tradycyjnym kowalstwem. Idealne do zabytkowych budynków i klasycznych rezydencji."
+        "title": "Klasyczne",
+        "text": "Groty, łuki i zwoje w tradycyjnym układzie. Pasują do zabytkowych budynków i klasycznych domów.",
+        "alt": "Klasyczne przęsło z łukiem, grotami i zwojami na ceglanym murku"
       },
       "modern": {
-        "title": "Ogrodzenia Nowoczesne",
-        "text": "Minimalistyczne, geometryczne formy dla współczesnej architektury. Proste linie i funkcjonalność."
+        "title": "Nowoczesne",
+        "text": "Proste pręty i geometryczny rytm, bez ozdób. Do współczesnej architektury.",
+        "alt": "Ogrodzenie z prostych prętów między ceglanymi słupkami"
       },
       "decorative": {
-        "title": "Ogrodzenia Ozdobne",
-        "text": "Bogato zdobione ogrodzenia z motywami roślinnymi, zwierzęcymi lub abstrakcyjnymi wzorami."
+        "title": "Ozdobne",
+        "text": "Motywy roślinne, zwierzęce albo abstrakcyjne, kute ręcznie.",
+        "alt": "Ozdobne przęsło ze zwojami i kutymi liśćmi między ceglanymi słupkami"
       }
     },
     "process": {
-      "title": "Jak Zamawiać Ogrodzenie?",
-      "step1": {
-        "title": "Kontakt i Konsultacja",
-        "text": "Skontaktuj się z nami telefonicznie lub przez formularz. Omówimy Twoje potrzeby i zaproponujemy rozwiązania."
-      },
-      "step2": {
-        "title": "Pomiary i Wycena",
-        "text": "Przyjedziemy na miejsce, wykonamy dokładne pomiary i przygotujemy szczegółową wycenę."
-      },
-      "step3": {
-        "title": "Projekt i Akceptacja",
-        "text": "Przygotujemy projekt ogrodzenia. Po Twojej akceptacji rozpoczynamy produkcję."
-      },
-      "step4": {
-        "title": "Produkcja",
-        "text": "W naszym warsztacie wykonujemy ogrodzenie zgodnie z zatwierdzonym projektem."
-      },
-      "step5": {
-        "title": "Montaż",
-        "text": "Nasza ekipa montażowa zainstaluje ogrodzenie na Twojej posesji."
-      }
+      "title": "Jak zamówić ogrodzenie",
+      "items": [
+        {
+          "title": "Rozmowa",
+          "text": "Zadzwoń albo napisz. Omówimy, czego potrzebujesz, i zaproponujemy rozwiązania."
+        },
+        {
+          "title": "Pomiary i wycena",
+          "text": "Przyjedziemy na miejsce, zmierzymy teren i przygotujemy szczegółową wycenę."
+        },
+        {
+          "title": "Projekt",
+          "text": "Rysujemy ogrodzenie. Produkcję zaczynamy dopiero po Twojej akceptacji."
+        },
+        {
+          "title": "Kucie",
+          "text": "Wykonujemy ogrodzenie w naszym warsztacie, zgodnie z zatwierdzonym projektem."
+        },
+        {
+          "title": "Montaż",
+          "text": "Nasza ekipa montuje ogrodzenie na Twojej posesji."
+        }
+      ]
+    },
+    "why": {
+      "title": "Co obejmuje zamówienie",
+      "items": [
+        {
+          "title": "Projekt",
+          "text": "Rysujemy wzór pod Twój dom i gust, od klasycznych form po proste i nowoczesne."
+        },
+        {
+          "title": "Zabezpieczenie",
+          "text": "Każde ogrodzenie cynkujemy ogniowo i malujemy proszkowo."
+        },
+        {
+          "title": "Montaż",
+          "text": "Nasza ekipa montuje ogrodzenia w całej Polsce."
+        },
+        {
+          "title": "Gwarancja",
+          "text": "5 lat na wszystkie wykonane prace."
+        }
+      ]
     },
     "contact": {
-      "title": "Skontaktuj się z Nami",
-      "text1": "Zapraszamy do kontaktu w celu omówienia szczegółów Twojego projektu.",
-      "text2": "Przygotujemy indywidualną wycenę dostosowaną do Twoich potrzeb.",
-      "hours": "Pracujemy: Pon-Pt 7:30-16:00, Sob 9:00-15:00",
-      "cta": "Formularz Kontaktowy"
+      "text": "Opowiedz nam o swoim projekcie. Przygotujemy wycenę dopasowaną do długości, wysokości i wzoru ogrodzenia."
     },
     "gallery": {
-      "title": "Nasze Realizacje - Ogrodzenia Kute",
-      "viewMore": "Zobacz więcej ogrodzeń kutych w galerii"
-    },
-    "relatedServices": {
-      "title": "Zobacz również",
-      "gates": {
-        "title": "Bramy kute na zamówienie",
-        "description": "Projektujemy i wykonujemy ekskluzywne bramy kute do kompletu z Twoim ogrodzeniem."
-      }
+      "title": "Ogrodzenia z naszego warsztatu",
+      "link": "Zobacz wszystkie ogrodzenia w galerii"
     },
     "faq": {
       "q1": {
@@ -83,7 +90,7 @@
       },
       "q2": {
         "question": "Jak długo trwa wykonanie ogrodzenia na zamówienie?",
-        "answer": "Standardowy czas realizacji to 2-4 tygodnie od zatwierdzenia projektu. Dla większych zamówień (powyżej 50mb) czas może się wydłużyć do 6 tygodni."
+        "answer": "Standardowy czas realizacji to 2–4 tygodnie od zatwierdzenia projektu. Dla większych zamówień (powyżej 50mb) czas może się wydłużyć do 6 tygodni."
       },
       "q3": {
         "question": "Czy oferujecie montaż ogrodzeń?",
@@ -101,97 +108,103 @@
   },
   "gates": {
     "hero": {
-      "title": "Montaż Bram Kutych",
-      "subtitle": "Ekskluzywne bramy wjazdowe - projekt, wykonanie, profesjonalny montaż w całej Polsce",
-      "cta": "Zapytaj o Wycenę"
-    },
-    "installation": {
-      "title": "Profesjonalny Montaż Bram Kutych",
-      "text": "Oferujemy kompleksowy montaż bram kutych na terenie całej Polski. Nasza wykwalifikowana ekipa montażowa zapewnia profesjonalną instalację wraz ze słupkami, automatyką i wszystkimi niezbędnymi elementami.",
-      "features": {
-        "nationwide": "Montaż w całej Polsce",
-        "team": "Doświadczona ekipa montażowa",
-        "time": "Montaż w 1-2 dni",
-        "automation": "Instalacja automatyki w cenie"
-      }
+      "title": "Montaż bram kutych",
+      "lead": "Projektujemy, kujemy i montujemy bramy wjazdowe i furtki w całej Polsce.",
+      "alt": "Kuta brama wjazdowa przed domem"
     },
     "types": {
-      "title": "Rodzaje Bram Kutych",
+      "title": "Brama dwuskrzydłowa czy przesuwna?",
+      "lead": "O wyborze najczęściej decyduje miejsce na wjeździe. Na rysunkach szare pole to przestrzeń, którą zajmuje otwarta brama.",
+      "street": "ulica",
+      "yard": "posesja",
       "doubleLeaf": {
-        "title": "Bramy Kute Dwuskrzydłowe",
-        "text": "Bramy kute dwuskrzydłowe to klasyczne rozwiązanie dla eleganckich posesji i rezydencji. Oferujemy szerokości od 3 do 6 metrów z możliwością dodania furtki. Każda brama wykonywana jest z profili stalowych i elementów ozdobnych kutych ręcznie. Dostępne w stylach: klasycznym, nowoczesnym i secesyjnym. Cynkowanie ogniowe + malowanie proszkowe zapewniają trwałość na lata.",
-        "features": {
-          "width": "Szerokość 3-6 metrów",
-          "automation": "Automatyka Nice, FAAC lub BFT",
-          "designs": "Style: klasyczny, nowoczesny, secesyjny",
-          "wicket": "Opcja dodania furtki w komplecie",
-          "protection": "Cynkowanie ogniowe + malowanie proszkowe",
-          "warranty": "5 lat gwarancji"
-        }
+        "title": "Bramy dwuskrzydłowe",
+        "text": "Skrzydła otwierają się do środka, więc podjazd za bramą musi być wolny. To klasyczny wybór na szerokie wjazdy.",
+        "drawing": "Rysunek z góry: dwa skrzydła bramy otwierają się łukiem w głąb posesji",
+        "facts": [
+          {
+            "title": "Szerokość",
+            "text": "od 3 do 6 m"
+          },
+          {
+            "title": "Wysokość",
+            "text": "od 1,5 do 2,5 m"
+          },
+          {
+            "title": "Furtka",
+            "text": "osobna albo w skrzydle bramy"
+          },
+          {
+            "title": "Napęd",
+            "text": "Nice, FAAC lub BFT"
+          }
+        ]
       },
       "sliding": {
-        "title": "Bramy Przesuwne",
-        "text": "Idealne rozwiązanie dla wąskich podjazdów. Oszczędność miejsca i łatwość obsługi.",
-        "features": {
-          "width": "Szerokość do 8 metrów",
-          "quiet": "Cicha praca automatyki",
-          "construction": "Konstrukcja samonośna",
-          "safety": "Fotokomórki bezpieczeństwa"
-        }
+        "title": "Bramy przesuwne",
+        "text": "Skrzydło odjeżdża w bok, wzdłuż ogrodzenia, i nie zajmuje podjazdu. Sprawdza się na krótkich i wąskich wjazdach.",
+        "drawing": "Rysunek z góry: skrzydło bramy przesuwa się w bok wzdłuż ogrodzenia",
+        "facts": [
+          {
+            "title": "Szerokość",
+            "text": "do 8 m"
+          },
+          {
+            "title": "Konstrukcja",
+            "text": "samonośna"
+          },
+          {
+            "title": "Napęd",
+            "text": "cichy, z fotokomórkami"
+          }
+        ]
       }
     },
     "styles": {
-      "title": "Style i Wzornictwo Bram Kutych",
+      "title": "Wzory bram kutych",
       "classic": {
-        "title": "Styl Klasyczny",
-        "text": "Ponadczasowa elegancja z elementami tradycyjnego kowalstwa. Idealne do zabytkowych i klasycznych budynków."
+        "title": "Klasyczne",
+        "text": "Symetryczny układ, zwoje i groty, czyli tradycyjne kowalstwo. Pasują do zabytkowych i klasycznych budynków.",
+        "alt": "Czarna brama dwuskrzydłowa ze zwojami i pełnym dołem między białymi słupkami"
       },
       "modern": {
-        "title": "Styl Nowoczesny",
-        "text": "Minimalistyczne formy, geometryczne wzory. Doskonałe do współczesnej architektury."
+        "title": "Nowoczesne",
+        "text": "Proste pręty i geometryczne podziały. Dobrze wyglądają przy współczesnej architekturze.",
+        "alt": "Brama z prostych prętów w szerokich nitowanych ramach"
       },
       "artNouveau": {
-        "title": "Styl Secesyjny",
-        "text": "Bogate zdobienia, motywy roślinne i organiczne kształty. Dla miłośników sztuki i niepowtarzalnego designu."
+        "title": "Secesyjne",
+        "text": "Motywy roślinne i płynne, organiczne linie. Każdy liść i każde źdźbło kujemy ręcznie.",
+        "alt": "Brama z kutych trzcin i pałek wodnych przed domem"
       }
     },
-    "advantages": {
-      "title": "Dlaczego Montaż Bram Kutych u Nas?",
-      "design": {
-        "title": "Indywidualny Projekt",
-        "text": "Każda brama projektowana specjalnie dla Ciebie"
-      },
-      "installation": {
-        "title": "Profesjonalny Montaż",
-        "text": "Doświadczona ekipa montażowa na terenie całej Polski"
-      },
-      "warranty": {
-        "title": "5 Lat Gwarancji",
-        "text": "Pewność jakości potwierdzona długą gwarancją"
-      },
-      "experience": {
-        "title": "30 Lat Doświadczenia",
-        "text": "Setki zadowolonych klientów w całej Polsce"
-      }
+    "why": {
+      "title": "Co obejmuje zamówienie",
+      "items": [
+        {
+          "title": "Projekt",
+          "text": "Każdą bramę rysujemy osobno, pod wymiar wjazdu i styl domu."
+        },
+        {
+          "title": "Zabezpieczenie",
+          "text": "Stal cynkujemy ogniowo i malujemy proszkowo."
+        },
+        {
+          "title": "Montaż",
+          "text": "Nasza ekipa montuje bramę razem ze słupkami i automatyką. Standardowa brama to 1–2 dni pracy."
+        },
+        {
+          "title": "Gwarancja",
+          "text": "5 lat na wszystkie wykonane prace."
+        }
+      ]
     },
     "contact": {
-      "title": "Skontaktuj się z Nami",
-      "text1": "Zapraszamy do kontaktu w celu omówienia szczegółów Twojego projektu.",
-      "text2": "Każda brama jest indywidualnie wyceniana w zależności od rozmiaru, wzoru i wyposażenia.",
-      "hours": "Godziny pracy: Pon-Pt 7:30-16:00, Sob 9:00-15:00",
-      "text3": "Obsługujemy całą Polskę!",
-      "cta": "Wypełnij Formularz"
+      "text": "Każdą bramę wyceniamy osobno, zależnie od rozmiaru, wzoru i wyposażenia. Wycena jest bezpłatna."
     },
     "gallery": {
-      "title": "Nasze Realizacje - Bramy Kute",
-      "viewMore": "Zobacz więcej bram kutych w galerii"
-    },
-    "relatedServices": {
-      "title": "Zobacz również",
-      "fences": {
-        "title": "Ogrodzenia na zamówienie",
-        "description": "Projektujemy i wykonujemy ekskluzywne ogrodzenia kute pasujące do Twojej bramy."
-      }
+      "title": "Bramy z naszego warsztatu",
+      "link": "Zobacz wszystkie bramy w galerii"
     },
     "faq": {
       "q1": {
@@ -200,7 +213,7 @@
       },
       "q2": {
         "question": "Jak długo trwa wykonanie bramy kutej?",
-        "answer": "Standardowy czas realizacji bramy kutej to 3-4 tygodnie od zatwierdzenia projektu. W sezonie letnim czas może się wydłużyć do 5-6 tygodni ze względu na większą ilość zamówień."
+        "answer": "Standardowy czas realizacji bramy kutej to 3–4 tygodnie od zatwierdzenia projektu. W sezonie letnim czas może się wydłużyć do 5–6 tygodni ze względu na większą ilość zamówień."
       },
       "q3": {
         "question": "Czy montujecie automatykę do bram?",
@@ -212,90 +225,98 @@
       },
       "q5": {
         "question": "Czy bramy kute wymagają konserwacji?",
-        "answer": "Nasze bramy są cynkowane ogniowo i malowane proszkowo, co minimalizuje potrzebę konserwacji. Zalecamy przegląd techniczny raz w roku oraz odświeżenie powłoki lakierniczej co 5-7 lat."
+        "answer": "Nasze bramy są cynkowane ogniowo i malowane proszkowo, co minimalizuje potrzebę konserwacji. Zalecamy przegląd techniczny raz w roku oraz odświeżenie powłoki lakierniczej co 5–7 lat."
       }
     }
   },
   "railings": {
     "hero": {
-      "title": "Balustrady Kute na Wymiar",
-      "subtitle": "Eleganckie balustrady wewnętrzne i zewnętrzne - projekt, wykonanie, profesjonalny montaż",
-      "cta": "Zapytaj o Wycenę"
-    },
-    "why": {
-      "title": "Dlaczego Nasze Balustrady?",
-      "quality": {
-        "title": "Najwyższa Jakość",
-        "text": "Każda balustrada wykonana jest z najlepszej stali i zabezpieczona antykorozyjnie. Gwarantujemy trwałość i bezpieczeństwo na lata."
-      },
-      "design": {
-        "title": "Indywidualne Projekty",
-        "text": "Tworzymy balustrady dopasowane do architektury Twojego domu. Od klasycznych wzorów po nowoczesne, minimalistyczne formy."
-      },
-      "warranty": {
-        "title": "5 Lat Gwarancji",
-        "text": "Jesteśmy pewni jakości naszych balustrad, dlatego udzielamy 5-letniej gwarancji na wszystkie wykonane prace."
-      }
+      "title": "Balustrady kute na wymiar",
+      "lead": "Do schodów, na balkony i tarasy. Projektujemy, kujemy i montujemy w całej Polsce.",
+      "alt": "Narożny balkon domu z kutą balustradą w spiralne wzory"
     },
     "types": {
-      "title": "Rodzaje Balustrad",
-      "interior": {
-        "title": "Balustrady Wewnętrzne",
-        "text": "Eleganckie balustrady do schodów wewnętrznych, antresoli i galerii. Podkreślą charakter Twojego wnętrza."
-      },
-      "exterior": {
-        "title": "Balustrady Zewnętrzne",
-        "text": "Trwałe balustrady na balkony, tarasy i schody zewnętrzne. Odporne na warunki atmosferyczne."
+      "title": "Rodzaje balustrad",
+      "staircase": {
+        "title": "Schodowe",
+        "text": "Balustrady z poręczami na całe klatki schodowe, wygodne i bezpieczne.",
+        "alt": "Kuta balustrada kręconych schodów w salonie"
       },
       "balcony": {
-        "title": "Balustrady Balkonowe",
-        "text": "Bezpieczne i estetyczne balustrady na balkony. Różnorodne wzory dopasowane do elewacji budynku."
+        "title": "Balkonowe",
+        "text": "Wzór dobieramy do elewacji budynku.",
+        "alt": "Zaokrąglona balustrada balkonowa ze zwojami"
       },
-      "staircase": {
-        "title": "Balustrady Schodowe",
-        "text": "Kompleksowe rozwiązania dla klatek schodowych. Balustrady z poręczami zapewniające komfort i bezpieczeństwo."
+      "interior": {
+        "title": "Do wnętrz",
+        "text": "Na schody, antresole i galerie.",
+        "alt": "Balustrada galerii w domu, ze zwojami i drewnianą poręczą"
+      },
+      "exterior": {
+        "title": "Zewnętrzne",
+        "text": "Na tarasy i schody przed domem. Odporne na pogodę.",
+        "alt": "Balustrada tarasu z pionowych prętów i ozdobnych zwojów"
       }
+    },
+    "safety": {
+      "title": "Bezpieczna wysokość i odstępy",
+      "text": "Balustrada ma co najmniej 110 cm wysokości, a odstępy między tralkami najwyżej 12 cm. Jeśli w domu są małe dzieci, możemy dodać kolejne zabezpieczenia.",
+      "height": "min. 110 cm",
+      "gap": "maks. 12 cm",
+      "drawing": "Rysunek balustrady na schodach: wysokość co najmniej 110 cm, odstęp między tralkami najwyżej 12 cm"
     },
     "process": {
-      "title": "Jak Zamówić Balustradę?",
-      "step1": {
-        "title": "Kontakt i Konsultacja",
-        "text": "Skontaktuj się z nami telefonicznie lub przez formularz. Omówimy Twoje potrzeby i zaproponujemy rozwiązania."
-      },
-      "step2": {
-        "title": "Pomiary i Wycena",
-        "text": "Przyjedziemy na miejsce, wykonamy dokładne pomiary i przygotujemy szczegółową wycenę."
-      },
-      "step3": {
-        "title": "Projekt i Akceptacja",
-        "text": "Przygotujemy projekt balustrady. Po Twojej akceptacji rozpoczynamy produkcję."
-      },
-      "step4": {
-        "title": "Produkcja",
-        "text": "W naszym warsztacie wykonujemy balustradę zgodnie z zatwierdzonym projektem."
-      },
-      "step5": {
-        "title": "Montaż",
-        "text": "Nasza ekipa montażowa profesjonalnie zainstaluje balustradę w Twoim domu."
-      }
+      "title": "Jak zamówić balustradę",
+      "items": [
+        {
+          "title": "Rozmowa",
+          "text": "Zadzwoń albo napisz. Omówimy, czego potrzebujesz, i zaproponujemy rozwiązania."
+        },
+        {
+          "title": "Pomiary i wycena",
+          "text": "Przyjedziemy na miejsce, zmierzymy schody lub balkon i przygotujemy szczegółową wycenę."
+        },
+        {
+          "title": "Projekt",
+          "text": "Rysujemy balustradę. Produkcję zaczynamy dopiero po Twojej akceptacji."
+        },
+        {
+          "title": "Kucie",
+          "text": "Wykonujemy balustradę w naszym warsztacie, zgodnie z zatwierdzonym projektem."
+        },
+        {
+          "title": "Montaż",
+          "text": "Nasza ekipa montuje balustradę w Twoim domu."
+        }
+      ]
+    },
+    "why": {
+      "title": "Co obejmuje zamówienie",
+      "items": [
+        {
+          "title": "Projekt",
+          "text": "Rysujemy balustradę pod architekturę domu, od klasycznych wzorów po proste i nowoczesne."
+        },
+        {
+          "title": "Zabezpieczenie",
+          "text": "Stal zabezpieczamy przed korozją."
+        },
+        {
+          "title": "Montaż",
+          "text": "Nasza ekipa montuje balustrady w całej Polsce."
+        },
+        {
+          "title": "Gwarancja",
+          "text": "5 lat na wszystkie wykonane prace."
+        }
+      ]
     },
     "contact": {
-      "title": "Skontaktuj się z Nami",
-      "text1": "Zapraszamy do kontaktu w celu omówienia szczegółów Twojego projektu.",
-      "text2": "Każda balustrada jest indywidualnie wyceniana w zależności od długości, wzoru i miejsca montażu.",
-      "hours": "Godziny pracy: Pon-Pt 7:30-16:00, Sob 9:00-15:00",
-      "cta": "Wypełnij Formularz"
+      "text": "Każdą balustradę wyceniamy osobno, zależnie od długości, wzoru i miejsca montażu. Wycena jest bezpłatna."
     },
     "gallery": {
-      "title": "Nasze Realizacje - Balustrady Kute",
-      "viewMore": "Zobacz więcej balustrad kutych w galerii"
-    },
-    "relatedServices": {
-      "title": "Zobacz również",
-      "gates": {
-        "title": "Bramy kute na zamówienie",
-        "description": "Projektujemy i wykonujemy ekskluzywne bramy kute do kompletu z Twoją balustradą."
-      }
+      "title": "Balustrady z naszego warsztatu",
+      "link": "Zobacz wszystkie balustrady w galerii"
     },
     "faq": {
       "q1": {
@@ -304,7 +325,7 @@
       },
       "q2": {
         "question": "Jak długo trwa wykonanie balustrady?",
-        "answer": "Standardowy czas realizacji to 2-3 tygodnie od zatwierdzenia projektu. Dla większych projektów (całe klatki schodowe lub balkony) czas może się wydłużyć do 4-5 tygodni."
+        "answer": "Standardowy czas realizacji to 2–3 tygodnie od zatwierdzenia projektu. Dla większych projektów (całe klatki schodowe lub balkony) czas może się wydłużyć do 4–5 tygodni."
       },
       "q3": {
         "question": "Czy montujecie balustrady w całej Polsce?",

@@ -1,8 +1,14 @@
 {
-  "h1": "Wycena Kowalstwa Artystycznego – Bramy, Balustrady, Ogrodzenia",
-  "intro": "Każdą bramę, balustradę i ogrodzenie projektujemy i kujemy na zamówienie, dlatego każdy projekt wyceniamy osobno. Opisz nam swój pomysł, a przygotujemy bezpłatną wycenę dopasowaną do wzoru, wymiarów i miejsca montażu.",
+  "h1": "Wycena kowalstwa artystycznego",
+  "intro": "Bramy, balustrady i ogrodzenia kujemy na zamówienie, dlatego każdy projekt wyceniamy osobno. Opisz swój pomysł, a przygotujemy bezpłatną wycenę.",
+  "figure": {
+    "alt": "Kute przęsło ze zwojami i liśćmi między dwoma ceglanymi słupkami",
+    "width": "szerokość",
+    "height": "wysokość",
+    "caption": "Na początek wystarczy zdjęcie miejsca i te dwa wymiary, mogą być przybliżone."
+  },
   "why": {
-    "title": "Kowalstwo artystyczne – cennik czy wycena indywidualna?",
+    "title": "Kowalstwo artystyczne: cennik czy wycena?",
     "text": "Nie publikujemy cennika, bo w kowalstwie artystycznym nie ma dwóch takich samych realizacji. Kwota podana bez znajomości projektu mogłaby wprowadzać w błąd. Wolimy najpierw poznać Twoje potrzeby, a potem przedstawić konkretną ofertę."
   },
   "process": {
@@ -10,55 +16,50 @@
     "items": [
       {
         "title": "Kontakt",
-        "description": "Zadzwoń lub napisz do nas. Na początek wystarczy krótki opis, przybliżone wymiary i zdjęcia miejsca montażu albo wzoru, który Ci się podoba."
+        "text": "Zadzwoń lub napisz do nas. Na początek wystarczy krótki opis, przybliżone wymiary i zdjęcia miejsca montażu albo wzoru, który Ci się podoba."
       },
       {
         "title": "Pomiary",
-        "description": "Umawiamy bezpłatną wizję lokalną i wykonujemy dokładne pomiary."
+        "text": "Umawiamy bezpłatną wizję lokalną i wykonujemy dokładne pomiary."
       },
       {
         "title": "Projekt",
-        "description": "Przygotowujemy indywidualny projekt i wspólnie dobieramy wzór, materiał oraz wykończenie."
+        "text": "Przygotowujemy indywidualny projekt i wspólnie dobieramy wzór, materiał oraz wykończenie."
       },
       {
         "title": "Oferta",
-        "description": "Przedstawiamy szczegółową wycenę. Produkcję rozpoczynamy dopiero po akceptacji projektu."
+        "text": "Przedstawiamy szczegółową wycenę. Produkcję rozpoczynamy dopiero po akceptacji projektu."
       }
     ]
   },
   "factors": {
     "title": "Co wpływa na cenę?",
-    "intro": "Ostateczna cena wyrobu kowalskiego zależy od wielu czynników:",
     "items": [
       {
         "title": "Złożoność wzoru",
-        "description": "Im bardziej rozbudowany i ozdobny wzór, tym więcej czasu i materiałów potrzeba do wykonania. Wzory z elementami roślinnymi lub secesyjnymi są droższe niż proste, geometryczne projekty."
+        "text": "Im bardziej rozbudowany i ozdobny wzór, tym więcej czasu i materiałów potrzeba do wykonania. Wzory z elementami roślinnymi lub secesyjnymi są droższe niż proste, geometryczne projekty."
       },
       {
         "title": "Wymiary",
-        "description": "Większe bramy, dłuższe balustrady czy ogrodzenia wymagają więcej materiału i pracy, dlatego dokładne pomiary są podstawą każdej wyceny."
+        "text": "Większe bramy, dłuższe balustrady czy ogrodzenia wymagają więcej materiału i pracy, dlatego dokładne pomiary są podstawą każdej wyceny."
       },
       {
         "title": "Materiał",
-        "description": "Używamy stali kutej S235 i S355 najwyższej jakości. Na życzenie klienta możemy zastosować stal nierdzewną lub elementy z metali kolorowych, co wpływa na cenę końcową."
+        "text": "Używamy stali kutej S235 i S355 najwyższej jakości. Na życzenie klienta możemy zastosować stal nierdzewną lub elementy z metali kolorowych, co wpływa na cenę końcową."
       },
       {
         "title": "Wykończenie",
-        "description": "Standardowo stosujemy malowanie proszkowe. Opcjonalnie: cynkowanie ogniowe, patynowanie, złocenie. Każde dodatkowe zabezpieczenie antykorozyjne podnosi trwałość i cenę produktu."
+        "text": "Standardowo stosujemy malowanie proszkowe. Opcjonalnie: cynkowanie ogniowe, patynowanie, złocenie. Każde dodatkowe zabezpieczenie antykorozyjne podnosi trwałość i cenę produktu."
       },
       {
         "title": "Automatyka",
-        "description": "Bramy z napędem elektrycznym (automatyką) są droższe o koszt siłownika, pilota i instalacji. Oferujemy renomowane systemy automatyki bramowej."
+        "text": "Bramy z napędem elektrycznym (automatyką) są droższe o koszt siłownika, pilota i instalacji. Oferujemy renomowane systemy automatyki bramowej."
       }
     ]
   },
   "cta": {
-    "title": "Zamów darmową wycenę",
-    "description": "Każdy projekt jest inny. Skontaktuj się z nami, a przygotujemy bezpłatną wycenę dopasowaną do Twoich potrzeb.",
-    "phone": "604 253 145",
-    "phoneLabel": "Zadzwoń teraz",
-    "contactLink": "Przejdź do kontaktu",
-    "contactPath": "/contact/"
+    "button": "Zapytaj o wycenę",
+    "text": "Opisz projekt przez telefon albo w wiadomości. Wycena jest bezpłatna."
   },
   "faq": {
     "title": "Najczęstsze pytania o wycenę",

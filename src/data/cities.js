@@ -61,6 +61,7 @@ const CITIES = [
       lng: 21.0122
     },
     heroImage: 'hero-warszawa.webp',
+    heroFocus: '60%',
     serviceArea: {
       radius: 150 // km - promień obsługi dla Warszawy
     },
@@ -92,6 +93,7 @@ const CITIES = [
       lng: 22.9308
     },
     heroImage: 'hero-suwalki.webp',
+    heroFocus: '62%',
     serviceArea: {
       radius: 100 // km - promień obsługi dla Suwałk
     },
@@ -123,6 +125,7 @@ const CITIES = [
       lng: 23.0181
     },
     heroImage: 'hero-augustow.webp',
+    heroFocus: '42%',
     serviceArea: {
       radius: 80 // km - promień obsługi dla Augustowa
     },
@@ -154,6 +157,7 @@ const CITIES = [
       lng: 22.0585
     },
     heroImage: 'hero-lomza.webp',
+    heroFocus: '42%',
     serviceArea: {
       radius: 100 // km - promień obsługi dla Łomży
     },

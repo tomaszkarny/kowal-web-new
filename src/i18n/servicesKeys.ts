@@ -4,6 +4,8 @@
  */
 
 export enum ServicesKeys {
+  quoteButton = "quoteButton",
+  related = "related",
   fences = "fences",
   gates = "gates",
   railings = "railings",

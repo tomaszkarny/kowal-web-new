@@ -73,6 +73,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
    - Code splitting at route level
    - No service worker. Keep `gatsby-plugin-remove-serviceworker`: it publishes a `/sw.js` that removes the old worker (left by `gatsby-plugin-offline`) from returning visitors' browsers
    - Lazy loading for gallery images
+   - AVIF quality and default image breakpoints are set once in `gatsby-config.js`; photo rows compute their `sizes` in `src/components/common/PhotoRows/rowLayout.js`
 
 6. **Data Management**:
    - City data centralized in `src/data/cities.js`
@@ -80,6 +81,15 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
    - Distance calculations in `src/utils/cityDistanceCalculator.js`
    - Translation files in `locales/[lang]/*.json`
    - Site metadata in `gatsby-config.js`
+
+7. **Visual Design**:
+   - Colours, type and shared layout pieces live in `src/components/Cities/styles/` and serve the whole site, not only city pages. Build new pages from `src/components/common/` (`PageHero`, `PageHeader`, `PhotoTopics`, `PhotoRows`, `FactList`, `Steps`, `QuestionList`, `LinkRow`)
+   - Page openings (`PageHero`): the photo runs edge to edge and the text stands below it, never on the photo. On computers the photo is a wide strip, so set `focus` (home, services, about) or `heroFocus` in `src/data/cities.js` to the part that must stay visible
+   - `ContactBlock` is the dark last section of a page; link rows go above it
+   - No cards with shadows, side stripes, gradients, hover lifts or all-caps labels. Orange means "clickable" or "being drawn right now"
+   - One animation per page: lines are drawn hot and cool to steel (`common/animations/hotMetal.js`, `utils/hooks/useDrawing.js`), and it always explains something, e.g. a distance, a dimension or how a gate opens
+   - Fonts come from `src/html.js`; `common/fallbackFonts.js` holds system stand-ins measured to match them, so change both together
+   - Polish non-breaking spaces are added during the build (`src/utils/polishTypography.js`), do not type them into texts
 
 ### Critical Build & Deploy Notes
 
@@ -107,7 +117,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
    - Run `npm run i18n:generate` after adding new keys to generate TypeScript enums
 
 5. **Common Issues**:
-   - Cache issues: Run `npm run clean` before rebuilding
+   - Cache issues: Run `npm run clean` before rebuilding, always after `npm run develop`, which leaves the image cache incomplete
    - Translation sync: Both language files must have identical keys
    - City validation: All required fields must be present or build fails
    - Image paths: Images must exist in `src/assets/images/`

@@ -1,1 +1,0 @@
-export { ServiceTypes } from './ServiceTypes'
