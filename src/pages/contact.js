@@ -5,13 +5,11 @@ import { Contact } from 'components/Contact/Contact'
 import { Layout } from 'components/Layout/Layout'
 import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
-import { FAQSchema } from 'components/SEO/FAQSchema'
 import { HowToSchema } from 'components/SEO/HowToSchema'
 import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
 import { detectLanguageForSEO, getSEOTranslations } from 'utils/seoLanguageDetection'
 
 import { WEBSITE_URL } from 'consts/contactDetails'
-import { getFAQData } from 'utils/faqData'
 
 function ContactPage() {
   return (
@@ -61,11 +59,6 @@ export function Head({ location, pageContext }) {
       <HowToSchema
         language={language}
         schemaType="ordering"
-      />
-      <FAQSchema 
-        faqData={getFAQData(language, 'contact')}
-        pathname={location.pathname}
-        language={language}
       />
     </>
   )

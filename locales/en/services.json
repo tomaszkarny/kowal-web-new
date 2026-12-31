@@ -88,26 +88,29 @@
       "link": "See all fences in the gallery"
     },
     "faq": {
-      "q1": {
-        "question": "How much do custom fences cost?",
-        "answer": "The price of custom fences depends on length, height and design complexity. Each fence is individually priced. We offer free quotes after consultation and on-site measurements."
-      },
-      "q2": {
-        "question": "How long does it take to make a custom fence?",
-        "answer": "Standard completion time is 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand, the deadline may extend to 8–10 weeks. We inform clients of this in advance."
-      },
-      "q3": {
-        "question": "Do you offer fence installation?",
-        "answer": "Yes, we provide professional installation of all our fences. Our installation team operates throughout Poland."
-      },
-      "q4": {
-        "question": "What fence designs are available?",
-        "answer": "We offer a wide range of designs: classic, modern, Art Nouveau, geometric, and custom designs according to your ideas."
-      },
-      "q5": {
-        "question": "Are the fences protected against corrosion?",
-        "answer": "All our fences are hot-dip galvanized and powder coated, providing corrosion protection for many years. We provide a 5-year warranty."
-      }
+      "title": "Frequently asked questions about fences",
+      "items": [
+        {
+          "question": "How much does a custom wrought iron fence cost?",
+          "answer": "The price depends on the length, height and pattern, so we quote every fence individually. A short description, approximate dimensions and a photo of the site are enough to start. The quote is free."
+        },
+        {
+          "question": "How long does it take to make a fence?",
+          "answer": "Usually 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand it may take 8–10 weeks, and we tell you in advance."
+        },
+        {
+          "question": "Do you install fences throughout Poland?",
+          "answer": "Yes, our team installs fences all over the country. We quote installation together with the project, and its cost depends on the location and scope of work."
+        },
+        {
+          "question": "Can I order a fence to my own design?",
+          "answer": "Yes. We can make a fence to your design or suggest a pattern of our own. The gate and the wicket can be made in the same style."
+        },
+        {
+          "question": "How do you protect fences against corrosion?",
+          "answer": "Every fence is hot-dip galvanised and then powder coated. Zinc protects the steel even where the paint gets scratched."
+        }
+      ]
     }
   },
   "gates": {
@@ -215,26 +218,33 @@
       "link": "See all gates in the gallery"
     },
     "faq": {
-      "q1": {
-        "question": "How much does a custom wrought iron gate cost?",
-        "answer": "The price of a wrought iron gate depends on size, project complexity and chosen design. Each gate is individually priced. We offer free quotes after consultation and on-site measurements."
-      },
-      "q2": {
-        "question": "How long does it take to make a wrought iron gate?",
-        "answer": "Standard completion time for a wrought iron gate is 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand, the deadline may extend to 8–10 weeks. We inform clients of this in advance."
-      },
-      "q3": {
-        "question": "Do you install gate automation?",
-        "answer": "Yes, we offer complete service - from design through gate manufacturing to installation with automation. We work with renowned manufacturers: Nice, FAAC, BFT."
-      },
-      "q4": {
-        "question": "What wrought iron gate designs do you offer?",
-        "answer": "We offer a wide range of designs: classic, modern, Art Nouveau and custom designs. We can create a gate according to your design or propose our own solutions."
-      },
-      "q5": {
-        "question": "Do wrought iron gates require maintenance?",
-        "answer": "Our gates are hot-dip galvanized and powder coated, which minimizes the need for maintenance. We recommend technical inspection once a year and refreshing the paint coating every 5–7 years."
-      }
+      "title": "Frequently asked questions about gates",
+      "items": [
+        {
+          "question": "How much does a custom wrought iron gate cost?",
+          "answer": "The price depends on the size, pattern and equipment, so we quote every gate individually. A short description, the approximate width of the entrance and a photo of the site are enough to start. The quote is free."
+        },
+        {
+          "question": "How long does it take to make a wrought iron gate?",
+          "answer": "Usually 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand it may take 8–10 weeks, and we tell you in advance."
+        },
+        {
+          "question": "Do you install gates throughout Poland?",
+          "answer": "Yes, our team installs gates all over the country, together with posts and automation. We quote installation together with the project, and its cost depends on the location and scope of work."
+        },
+        {
+          "question": "Which gate motors do you install?",
+          "answer": "We install Nice, FAAC and BFT motors. For double-leaf gates we recommend arm or underground operators."
+        },
+        {
+          "question": "Can I order a gate to my own design?",
+          "answer": "Yes. We can make a gate to your design or suggest a pattern of our own. The wicket and the fence can be made in the same style."
+        },
+        {
+          "question": "Does a wrought iron gate need maintenance?",
+          "answer": "Hot-dip galvanising and powder coating keep maintenance to a minimum. We recommend a technical inspection once a year and refreshing the paint every 5–7 years."
+        }
+      ]
     }
   },
   "railings": {
@@ -331,26 +341,29 @@
       "link": "See all railings in the gallery"
     },
     "faq": {
-      "q1": {
-        "question": "How much do custom wrought iron railings cost?",
-        "answer": "The price of custom railings depends on length, design complexity and installation location. Each railing is individually priced. We offer free quotes after consultation and on-site measurements."
-      },
-      "q2": {
-        "question": "How long does it take to make custom railings?",
-        "answer": "Standard completion time is 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand, the deadline may extend to 8–10 weeks. We inform clients of this in advance."
-      },
-      "q3": {
-        "question": "Do you install railings throughout Poland?",
-        "answer": "Yes, we provide professional installation of all our railings. Our installation team operates throughout Poland."
-      },
-      "q4": {
-        "question": "What railing styles do you offer?",
-        "answer": "We offer a wide range of styles: classic, modern, Art Nouveau, geometric, and custom designs. We create interior stair railings, exterior balcony railings, and terrace railings."
-      },
-      "q5": {
-        "question": "Are wrought iron railings safe for children?",
-        "answer": "Yes, all our railings meet safety standards. We use appropriate spacing between balusters (max 12cm) and proper heights (min 110cm for stairs). We can also add additional child safety elements."
-      }
+      "title": "Frequently asked questions about railings",
+      "items": [
+        {
+          "question": "How much do custom wrought iron railings cost?",
+          "answer": "The price depends on the length, the pattern and where the railing will be installed, so we quote every railing individually. A short description, approximate dimensions and a photo of the stairs, balcony or terrace are enough to start. The quote is free."
+        },
+        {
+          "question": "How long does it take to make a railing?",
+          "answer": "Usually 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand it may take 8–10 weeks, and we tell you in advance."
+        },
+        {
+          "question": "Do you install railings throughout Poland?",
+          "answer": "Yes, our team installs railings all over the country. We quote installation together with the project, and its cost depends on the location and scope of work."
+        },
+        {
+          "question": "Can I order a railing to my own design?",
+          "answer": "Yes. We can make a railing to your design or suggest a pattern that suits your interior or facade."
+        },
+        {
+          "question": "How do you protect outdoor railings against corrosion?",
+          "answer": "Balcony and terrace railings can be hot-dip galvanised and then powder coated. Zinc protects the steel even where the paint gets scratched."
+        }
+      ]
     }
   }
 }

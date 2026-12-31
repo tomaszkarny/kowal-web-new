@@ -59,6 +59,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
 
 3. **SEO Implementation**:
    - Enhanced SEO component with structured data (LocalBusiness, Service, FAQ schemas)
+   - `FAQSchema` only for questions that visitors see on the same page, taken from the same texts (Google requires it)
    - City-specific SEO with local business markup
    - Multilingual sitemap with proper hreflang tags
    - Dynamic meta tags based on page content

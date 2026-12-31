@@ -18,6 +18,7 @@ import { FactList } from 'components/common/FactList'
 import { LinkRow } from 'components/common/LinkRow'
 import { HeroActions, PageHero } from 'components/common/PageHero'
 import { PhotoRows } from 'components/common/PhotoRows'
+import { QuestionList } from 'components/common/QuestionList'
 import { Steps } from 'components/common/Steps'
 import { PHONE_LINK, PHONE_NUMBER } from 'consts/contactDetails'
 
@@ -116,6 +117,13 @@ export function ServicePage({
             </TextLink>
           </CityText>
         </CityContainer>
+      </CitySection>
+
+      <CitySection $bg={FORGE_COLORS.sectionBg}>
+        <SplitContainer>
+          <CityTitle $mb="0">{text('faq.title')}</CityTitle>
+          <QuestionList items={list('faq.items')} />
+        </SplitContainer>
       </CitySection>
 
       <LinkRow

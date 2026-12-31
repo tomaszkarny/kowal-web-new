@@ -8,13 +8,11 @@ import { Workshop } from 'components/Home/Workshop/Workshop'
 import { ContactBlock } from 'components/Contact/ContactBlock'
 import { LocalBusinessSchema } from 'components/Contact/LocalBusinessSchema'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
-import { FAQSchema } from 'components/SEO/FAQSchema'
 import { ServiceSchema } from 'components/SEO/ServiceSchema'
 import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
 import { detectLanguageForSEO, getSEOTranslations } from 'utils/seoLanguageDetection'
 
 import { WEBSITE_URL, EMAIL_ADDRESS, FACEBOOK_URL } from 'consts/contactDetails'
-import { getFAQData } from 'utils/faqData'
 
 function IndexPage() {
   return (
@@ -61,11 +59,6 @@ export function Head({ location, pageContext }) {
       <BreadcrumbSchema 
         pathname={location.pathname}
         url={WEBSITE_URL}
-        language={language}
-      />
-      <FAQSchema 
-        faqData={getFAQData(language, 'home')}
-        pathname={location.pathname}
         language={language}
       />
       <ServiceSchema

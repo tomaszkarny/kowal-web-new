@@ -11,6 +11,10 @@ import { FenceTypes } from 'components/Services/FenceSpans'
 import { ServicePage } from 'components/Services/ServicePage'
 import { WEBSITE_URL } from 'consts/contactDetails'
 
+// Import translations directly for Head component (hooks not available in Head)
+import servicesPL from '../../../locales/pl/services.json'
+import servicesEN from '../../../locales/en/services.json'
+
 function CustomFencesPage({ data }) {
   return (
     <ServicePage
@@ -78,60 +82,8 @@ export function Head({ location, pageContext }) {
       <FAQSchema
         faqData={
           isEnglish
-            ? [
-                {
-                  question: 'How much do custom fences cost?',
-                  answer:
-                    'The price of custom fences depends on length, height and design complexity. Each fence is individually priced. We offer free quotes after consultation and on-site measurements.',
-                },
-                {
-                  question: 'How long does it take to make a custom fence?',
-                  answer:
-                    'Standard completion time is 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand, the deadline may extend to 8–10 weeks. We inform clients of this in advance.',
-                },
-                {
-                  question: 'Do you offer fence installation?',
-                  answer:
-                    'Yes, we provide professional installation of all our fences. Our installation team operates throughout Poland.',
-                },
-                {
-                  question: 'What fence designs are available?',
-                  answer:
-                    'We offer a wide range of designs: classic, modern, Art Nouveau, geometric, and custom designs according to your ideas.',
-                },
-                {
-                  question: 'Are the fences protected against corrosion?',
-                  answer:
-                    'All our fences are hot-dip galvanized and powder coated, providing corrosion protection for many years. We provide a 5-year warranty.',
-                },
-              ]
-            : [
-                {
-                  question: 'Ile kosztują ogrodzenia na zamówienie?',
-                  answer:
-                    'Cena ogrodzeń na zamówienie zależy od długości, wysokości i złożoności wzoru. Każde ogrodzenie jest indywidualnie wyceniane. Oferujemy darmową wycenę po konsultacji i pomiarach na miejscu.',
-                },
-                {
-                  question: 'Jak długo trwa wykonanie ogrodzenia na zamówienie?',
-                  answer:
-                    'Standardowy czas realizacji to 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. W przypadku bardzo rozbudowanych projektów lub spiętrzenia zamówień termin może się wydłużyć do 8–10 tygodni. Informujemy o tym z wyprzedzeniem.',
-                },
-                {
-                  question: 'Czy oferujecie montaż ogrodzeń?',
-                  answer:
-                    'Tak, zapewniamy profesjonalny montaż wszystkich naszych ogrodzeń. Nasza ekipa montażowa działa na terenie całej Polski.',
-                },
-                {
-                  question: 'Jakie wzory ogrodzeń są dostępne?',
-                  answer:
-                    'Oferujemy szeroki wybór wzorów: klasyczne, nowoczesne, secesyjne, geometryczne oraz projekty indywidualne według Państwa pomysłu.',
-                },
-                {
-                  question: 'Czy ogrodzenia są zabezpieczone przed korozją?',
-                  answer:
-                    'Wszystkie nasze ogrodzenia są cynkowane ogniowo i malowane proszkowo, co zapewnia ochronę przed korozją na wiele lat. Udzielamy 5-letniej gwarancji.',
-                },
-              ]
+            ? servicesEN.fences.faq.items
+            : servicesPL.fences.faq.items
         }
         pathname={location.pathname}
         language={language}

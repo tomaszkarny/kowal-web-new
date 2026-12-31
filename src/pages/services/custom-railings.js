@@ -21,6 +21,10 @@ import { ServicePage } from 'components/Services/ServicePage'
 import { PhotoTopics } from 'components/common/PhotoTopics'
 import { WEBSITE_URL } from 'consts/contactDetails'
 
+// Import translations directly for Head component (hooks not available in Head)
+import servicesPL from '../../../locales/pl/services.json'
+import servicesEN from '../../../locales/en/services.json'
+
 function CustomRailingsPage({ data }) {
   const { t } = useTranslation('services')
 
@@ -118,60 +122,8 @@ export function Head({ location, pageContext }) {
       <FAQSchema
         faqData={
           isEnglish
-            ? [
-                {
-                  question: 'How much do custom wrought iron railings cost?',
-                  answer:
-                    'The price of custom railings depends on length, design complexity and installation location. Each railing is individually priced. We offer free quotes after consultation and on-site measurements.',
-                },
-                {
-                  question: 'How long does it take to make custom railings?',
-                  answer:
-                    'Standard completion time is 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand, the deadline may extend to 8–10 weeks. We inform clients of this in advance.',
-                },
-                {
-                  question: 'Do you install railings throughout Poland?',
-                  answer:
-                    'Yes, we provide professional installation of all our railings. Our installation team operates throughout Poland.',
-                },
-                {
-                  question: 'What railing styles do you offer?',
-                  answer:
-                    'We offer a wide range of styles: classic, modern, Art Nouveau, geometric, and custom designs. We create interior stair railings, exterior balcony railings, and terrace railings.',
-                },
-                {
-                  question: 'Are wrought iron railings safe for children?',
-                  answer:
-                    'Yes, all our railings meet safety standards. We use appropriate spacing between balusters (max 12cm) and proper heights (min 110cm for stairs). We can also add additional child safety elements.',
-                },
-              ]
-            : [
-                {
-                  question: 'Ile kosztuja balustrady kute na wymiar?',
-                  answer:
-                    'Cena balustrad kutych zalezy od dlugosci, zlozonosci wzoru i miejsca montazu. Kazda balustrada jest indywidualnie wyceniana. Oferujemy darmowa wycene po konsultacji i pomiarach na miejscu.',
-                },
-                {
-                  question: 'Jak długo trwa wykonanie balustrady?',
-                  answer:
-                    'Standardowy czas realizacji to 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. W przypadku bardzo rozbudowanych projektów lub spiętrzenia zamówień termin może się wydłużyć do 8–10 tygodni. Informujemy o tym z wyprzedzeniem.',
-                },
-                {
-                  question: 'Czy montujecie balustrady w calej Polsce?',
-                  answer:
-                    'Tak, zapewniamy profesjonalny montaz wszystkich naszych balustrad. Nasza ekipa montazowa dziala na terenie calej Polski.',
-                },
-                {
-                  question: 'Jakie style balustrad oferujecie?',
-                  answer:
-                    'Oferujemy szeroki wybor stylow: klasyczne, nowoczesne, secesyjne, geometryczne oraz projekty indywidualne. Tworzymy balustrady wewnetrzne do schodow, zewnetrzne balkonowe i tarasowe.',
-                },
-                {
-                  question: 'Czy balustrady kute sa bezpieczne dla dzieci?',
-                  answer:
-                    'Tak, wszystkie nasze balustrady spelniaja normy bezpieczenstwa. Stosujemy odpowiednie odstepy miedzy tralkami (max 12cm) i wlasciwe wysokosci (min 110cm dla schodow). Mozemy rowniez dodac dodatkowe elementy zabezpieczajace.',
-                },
-              ]
+            ? servicesEN.railings.faq.items
+            : servicesPL.railings.faq.items
         }
         pathname={location.pathname}
         language={language}

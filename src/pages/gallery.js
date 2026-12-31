@@ -4,12 +4,10 @@ import { graphql } from 'gatsby'
 import { GalleryPage } from 'components/GalleryPage/GalleryPage'
 import { Layout } from 'components/Layout/Layout'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
-import { FAQSchema } from 'components/SEO/FAQSchema'
 import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
 import { detectLanguageForSEO, getSEOTranslations } from 'utils/seoLanguageDetection'
 
 import { WEBSITE_URL } from 'consts/contactDetails'
-import { getFAQData } from 'utils/faqData'
 
 function GalleryPageTemplate() {
   return (
@@ -44,11 +42,6 @@ export function Head({ location, pageContext }) {
       <BreadcrumbSchema
         pathname={location.pathname}
         url={`${WEBSITE_URL}${location.pathname}`}
-        language={language}
-      />
-      <FAQSchema 
-        faqData={getFAQData(language, 'gallery')}
-        pathname={location.pathname}
         language={language}
       />
     </>

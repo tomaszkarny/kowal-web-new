@@ -88,26 +88,29 @@
       "link": "Zobacz wszystkie ogrodzenia w galerii"
     },
     "faq": {
-      "q1": {
-        "question": "Ile kosztują ogrodzenia na zamówienie?",
-        "answer": "Cena ogrodzeń na zamówienie zależy od długości, wysokości i złożoności wzoru. Każde ogrodzenie jest indywidualnie wyceniane. Oferujemy darmową wycenę po konsultacji i pomiarach na miejscu."
-      },
-      "q2": {
-        "question": "Jak długo trwa wykonanie ogrodzenia na zamówienie?",
-        "answer": "Standardowy czas realizacji to 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. W przypadku bardzo rozbudowanych projektów lub spiętrzenia zamówień termin może się wydłużyć do 8–10 tygodni. Informujemy o tym z wyprzedzeniem."
-      },
-      "q3": {
-        "question": "Czy oferujecie montaż ogrodzeń?",
-        "answer": "Tak, zapewniamy profesjonalny montaż wszystkich naszych ogrodzeń. Nasza ekipa montażowa działa na terenie całej Polski."
-      },
-      "q4": {
-        "question": "Jakie wzory ogrodzeń są dostępne?",
-        "answer": "Oferujemy szeroki wybór wzorów: klasyczne, nowoczesne, secesyjne, geometryczne oraz projekty indywidualne według Państwa pomysłu."
-      },
-      "q5": {
-        "question": "Czy ogrodzenia są zabezpieczone przed korozją?",
-        "answer": "Wszystkie nasze ogrodzenia są cynkowane ogniowo i malowane proszkowo, co zapewnia ochronę przed korozją na wiele lat. Udzielamy 5-letniej gwarancji."
-      }
+      "title": "Najczęstsze pytania o ogrodzenia",
+      "items": [
+        {
+          "question": "Ile kosztuje ogrodzenie kute na zamówienie?",
+          "answer": "Cena zależy od długości, wysokości i wzoru, dlatego każde ogrodzenie wyceniamy indywidualnie. Na początek wystarczy krótki opis, przybliżone wymiary i zdjęcie miejsca montażu. Wycena jest bezpłatna."
+        },
+        {
+          "question": "Jak długo trwa wykonanie ogrodzenia?",
+          "answer": "Standardowo 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. Przy bardzo rozbudowanych projektach lub spiętrzeniu zamówień termin może się wydłużyć do 8–10 tygodni, o czym informujemy z wyprzedzeniem."
+        },
+        {
+          "question": "Czy montujecie ogrodzenia w całej Polsce?",
+          "answer": "Tak, nasza ekipa montuje ogrodzenia na terenie całego kraju. Montaż wyceniamy razem z projektem, a jego koszt zależy od lokalizacji i zakresu prac."
+        },
+        {
+          "question": "Czy mogę zamówić ogrodzenie według własnego projektu?",
+          "answer": "Tak. Wykonamy ogrodzenie według Twojego projektu albo zaproponujemy własny wzór. Bramę i furtkę możemy wykonać w tym samym stylu."
+        },
+        {
+          "question": "Jak zabezpieczacie ogrodzenia przed korozją?",
+          "answer": "Każde ogrodzenie cynkujemy ogniowo, a potem malujemy proszkowo. Cynk chroni stal także tam, gdzie farba się zarysuje."
+        }
+      ]
     }
   },
   "gates": {
@@ -215,26 +218,33 @@
       "link": "Zobacz wszystkie bramy w galerii"
     },
     "faq": {
-      "q1": {
-        "question": "Ile kosztuje brama kuta na zamówienie?",
-        "answer": "Cena bramy kutej zależy od rozmiaru, złożoności projektu i wybranego wzornictwa. Każda brama jest indywidualnie wyceniana. Oferujemy darmową wycenę po konsultacji i pomiarach na miejscu."
-      },
-      "q2": {
-        "question": "Jak długo trwa wykonanie bramy kutej?",
-        "answer": "Standardowy czas realizacji bramy kutej to 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. W przypadku bardzo rozbudowanych projektów lub spiętrzenia zamówień termin może się wydłużyć do 8–10 tygodni. Informujemy o tym z wyprzedzeniem."
-      },
-      "q3": {
-        "question": "Czy montujecie automatykę do bram?",
-        "answer": "Tak, oferujemy kompleksową usługę - od projektu przez wykonanie bramy po montaż wraz z automatyką. Współpracujemy z renomowanymi producentami: Nice, FAAC, BFT."
-      },
-      "q4": {
-        "question": "Jakie wzory bram kutych oferujecie?",
-        "answer": "Oferujemy szeroki wybór wzorów: klasyczne, nowoczesne, secesyjne oraz projekty indywidualne. Możemy wykonać bramę według Twojego projektu lub zaproponować własne rozwiązania."
-      },
-      "q5": {
-        "question": "Czy bramy kute wymagają konserwacji?",
-        "answer": "Nasze bramy są cynkowane ogniowo i malowane proszkowo, co minimalizuje potrzebę konserwacji. Zalecamy przegląd techniczny raz w roku oraz odświeżenie powłoki lakierniczej co 5–7 lat."
-      }
+      "title": "Najczęstsze pytania o bramy",
+      "items": [
+        {
+          "question": "Ile kosztuje brama kuta na zamówienie?",
+          "answer": "Cena zależy od rozmiaru, wzoru i wyposażenia, dlatego każdą bramę wyceniamy indywidualnie. Na początek wystarczy krótki opis, przybliżona szerokość wjazdu i zdjęcie miejsca montażu. Wycena jest bezpłatna."
+        },
+        {
+          "question": "Jak długo trwa wykonanie bramy kutej?",
+          "answer": "Standardowo 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. Przy bardzo rozbudowanych projektach lub spiętrzeniu zamówień termin może się wydłużyć do 8–10 tygodni, o czym informujemy z wyprzedzeniem."
+        },
+        {
+          "question": "Czy montujecie bramy w całej Polsce?",
+          "answer": "Tak, nasza ekipa montuje bramy na terenie całego kraju, razem ze słupkami i automatyką. Montaż wyceniamy razem z projektem, a jego koszt zależy od lokalizacji i zakresu prac."
+        },
+        {
+          "question": "Jaką automatykę montujecie do bram?",
+          "answer": "Montujemy napędy Nice, FAAC i BFT. Do bram dwuskrzydłowych polecamy siłowniki ramionowe lub podziemne."
+        },
+        {
+          "question": "Czy mogę zamówić bramę według własnego projektu?",
+          "answer": "Tak. Wykonamy bramę według Twojego projektu albo zaproponujemy własny wzór. Furtkę i ogrodzenie możemy wykonać w tym samym stylu."
+        },
+        {
+          "question": "Czy brama kuta wymaga konserwacji?",
+          "answer": "Ocynk ogniowy i malowanie proszkowe ograniczają konserwację do minimum. Zalecamy przegląd techniczny raz w roku i odświeżenie powłoki lakierniczej co 5–7 lat."
+        }
+      ]
     }
   },
   "railings": {
@@ -331,26 +341,29 @@
       "link": "Zobacz wszystkie balustrady w galerii"
     },
     "faq": {
-      "q1": {
-        "question": "Ile kosztują balustrady kute na wymiar?",
-        "answer": "Cena balustrad kutych zależy od długości, złożoności wzoru i miejsca montażu. Każda balustrada jest indywidualnie wyceniana. Oferujemy darmową wycenę po konsultacji i pomiarach na miejscu."
-      },
-      "q2": {
-        "question": "Jak długo trwa wykonanie balustrady?",
-        "answer": "Standardowy czas realizacji to 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. W przypadku bardzo rozbudowanych projektów lub spiętrzenia zamówień termin może się wydłużyć do 8–10 tygodni. Informujemy o tym z wyprzedzeniem."
-      },
-      "q3": {
-        "question": "Czy montujecie balustrady w całej Polsce?",
-        "answer": "Tak, zapewniamy profesjonalny montaż wszystkich naszych balustrad. Nasza ekipa montażowa działa na terenie całej Polski."
-      },
-      "q4": {
-        "question": "Jakie style balustrad oferujecie?",
-        "answer": "Oferujemy szeroki wybór stylów: klasyczne, nowoczesne, secesyjne, geometryczne oraz projekty indywidualne. Tworzymy balustrady wewnętrzne do schodów, zewnętrzne balkonowe i tarasowe."
-      },
-      "q5": {
-        "question": "Czy balustrady kute są bezpieczne dla dzieci?",
-        "answer": "Tak, wszystkie nasze balustrady spełniają normy bezpieczeństwa. Stosujemy odpowiednie odstępy między tralkami (max 12cm) i właściwe wysokości (min 110cm dla schodów). Możemy również dodać dodatkowe elementy zabezpieczające."
-      }
+      "title": "Najczęstsze pytania o balustrady",
+      "items": [
+        {
+          "question": "Ile kosztuje balustrada kuta na wymiar?",
+          "answer": "Cena zależy od długości, wzoru i miejsca montażu, dlatego każdą balustradę wyceniamy indywidualnie. Na początek wystarczy krótki opis, przybliżone wymiary i zdjęcie schodów, balkonu lub tarasu. Wycena jest bezpłatna."
+        },
+        {
+          "question": "Jak długo trwa wykonanie balustrady?",
+          "answer": "Standardowo 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. Przy bardzo rozbudowanych projektach lub spiętrzeniu zamówień termin może się wydłużyć do 8–10 tygodni, o czym informujemy z wyprzedzeniem."
+        },
+        {
+          "question": "Czy montujecie balustrady w całej Polsce?",
+          "answer": "Tak, nasza ekipa montuje balustrady na terenie całego kraju. Montaż wyceniamy razem z projektem, a jego koszt zależy od lokalizacji i zakresu prac."
+        },
+        {
+          "question": "Czy mogę zamówić balustradę według własnego projektu?",
+          "answer": "Tak. Wykonamy balustradę według Twojego projektu albo zaproponujemy wzór dopasowany do wnętrza lub elewacji."
+        },
+        {
+          "question": "Jak zabezpieczacie balustrady zewnętrzne przed korozją?",
+          "answer": "Balustrady balkonowe i tarasowe możemy ocynkować ogniowo, a potem pomalować proszkowo. Cynk chroni stal także tam, gdzie farba się zarysuje."
+        }
+      ]
     }
   }
 }
