@@ -3,12 +3,12 @@
   "related": {
     "title": "Zobacz też",
     "gates": "Bramy kute na zamówienie",
-    "fences": "Ogrodzenia na zamówienie",
+    "fences": "Ogrodzenia kute na zamówienie",
     "railings": "Balustrady kute na wymiar"
   },
   "fences": {
     "hero": {
-      "title": "Ogrodzenia na zamówienie",
+      "title": "Ogrodzenia kute na zamówienie",
       "lead": "Projektujemy i kujemy ogrodzenia dopasowane do domu i bramy. Montujemy w całej Polsce, realizujemy też zamówienia z zagranicy.",
       "alt": "Kute ogrodzenie z bramą przed domem"
     },
@@ -115,7 +115,7 @@
   },
   "gates": {
     "hero": {
-      "title": "Montaż bram kutych",
+      "title": "Bramy kute na zamówienie",
       "lead": "Projektujemy, kujemy i montujemy bramy wjazdowe i furtki w całej Polsce. Realizujemy też zamówienia z zagranicy.",
       "alt": "Kuta brama wjazdowa przed domem"
     },

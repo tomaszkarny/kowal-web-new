@@ -6,11 +6,11 @@
   },
   "home": {
     "title": "Kowal Białystok - Ogrodzenia i Bramy na Zamówienie",
-    "description": "Najlepszy kowal w Polsce ⭐ Ogrodzenia na zamówienie, bramy kute, balustrady. Kowalstwo artystyczne Białystok. 30 lat doświadczenia ☎604 253 145. Darmowa wycena!"
+    "description": "Pracownia kowalstwa artystycznego pod Białymstokiem, od 1993 roku. Bramy, balustrady i ogrodzenia kute na zamówienie, montaż w całej Polsce. ☎ 604 253 145"
   },
   "about": {
     "title": "O nas - Kowalstwo Artystyczne Tadeusz Karny",
-    "description": "Pracownia kowalstwa artystycznego Białystok od 1993. Tradycyjne kucie: bramy, balustrady, ogrodzenia kute. Najlepszy kowal podlaskie ✓ Projekty własne"
+    "description": "Pracownia kowalstwa artystycznego pod Białymstokiem, działa od 1993 roku. Sami projektujemy i tradycyjnie kujemy bramy, balustrady i ogrodzenia."
   },
   "gallery": {
     "title": "Galeria Bram Kutych i Balustrad - 500+ Realizacji | Karny",
@@ -21,8 +21,8 @@
     "description": "Kowal Białystok kontakt ☎604 253 145. Zamów bramę kutą, balustradę, ogrodzenie. Darmowa wycena ✓ Doradztwo ✓ Montaż w całej Polsce. Zadzwoń teraz!"
   },
   "cennik": {
-    "title": "Wycena Kowalstwa Artystycznego - Bramy, Balustrady | Karny",
-    "description": "Zamiast cennika – bezpłatna, indywidualna wycena bram kutych, balustrad i ogrodzeń. Zobacz, co wpływa na cenę i jak zamówić wycenę ☎ 604 253 145"
+    "title": "Zamiast cennika: wycena kowalstwa artystycznego | Karny",
+    "description": "Bezpłatna, indywidualna wycena bram kutych, balustrad i ogrodzeń. Zobacz, co wpływa na cenę i jak zamówić wycenę ☎ 604 253 145"
   },
   "breadcrumbs": {
     "home": "Strona główna",
@@ -37,8 +37,8 @@
     "description": "Najczęściej zadawane pytania o kowalstwo artystyczne, bramy kute, balustrady i ogrodzenia. Wycena, terminy realizacji, montaż w całej Polsce.",
     "items": [
       {
-        "question": "Kim jest najlepszy kowal w Polsce?",
-        "answer": "Tadeusz Karny to uznany mistrz kowalstwa artystycznego z ponad 30-letnim doświadczeniem. Jego pracownia w Białymstoku specjalizuje się w tworzeniu unikalnych bram kutych, balustrad i ogrodzeń na zamówienie dla klientów z całej Polski."
+        "question": "Kto prowadzi pracownię?",
+        "answer": "Pracownię prowadzi Tadeusz Karny, kowal z ponad 30-letnim doświadczeniem. Na zamówienie wykonujemy bramy kute, balustrady i ogrodzenia dla klientów z całej Polski i z zagranicy."
       },
       {
         "question": "Jakie usługi kowalstwa artystycznego oferujecie?",
@@ -76,15 +76,15 @@
   },
   "galleryGates": {
     "title": "Galeria Bram Kutych ⭐ Wzory i Realizacje | Kowal Karny",
-    "description": "Galeria bram kutych – 200+ realizacji bram wjazdowych dwuskrzydłowych i przesuwnych. Wzory bram kutych klasycznych i nowoczesnych. Darmowa wycena ☎ 604 253 145"
+    "description": "Galeria bram kutych: bramy wjazdowe dwuskrzydłowe i przesuwne z naszej pracowni. Wzory bram kutych klasycznych i nowoczesnych. Darmowa wycena ☎ 604 253 145"
   },
   "galleryBalustrades": {
     "title": "Galeria Balustrad Kutych ⭐ Schodowe, Balkonowe | Karny",
-    "description": "Galeria balustrad kutych – 300+ realizacji balustrad schodowych, balkonowych i tarasowych. Balustrady wewnętrzne i zewnętrzne. Darmowa wycena ☎ 604 253 145"
+    "description": "Galeria balustrad kutych: balustrady schodowe, balkonowe i tarasowe z naszej pracowni, wewnętrzne i zewnętrzne. Darmowa wycena ☎ 604 253 145"
   },
   "galleryFences": {
     "title": "Galeria Ogrodzeń Kutych ⭐ Projekty i Wzory | Karny",
-    "description": "Galeria ogrodzeń kutych – 150+ realizacji ogrodzeń posesji. Ogrodzenia kute klasyczne i nowoczesne. Projekt i montaż. Darmowa wycena ☎ 604 253 145"
+    "description": "Galeria ogrodzeń kutych: ogrodzenia posesji z naszej pracowni, klasyczne i nowoczesne. Projekt i montaż. Darmowa wycena ☎ 604 253 145"
   },
   "schema": {
     "services": {

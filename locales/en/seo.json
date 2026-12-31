@@ -10,7 +10,7 @@
   },
   "about": {
     "title": "About Us - Artistic Blacksmithing Workshop",
-    "description": "Artistic blacksmithing workshop Białystok since 1993. Traditional forging: wrought iron gates, railings, fences. Best blacksmith in Podlaskie ✓ Custom designs"
+    "description": "Artistic blacksmithing workshop near Białystok, Poland, since 1993. We design and forge wrought iron gates, railings and fences in the traditional way."
   },
   "gallery": {
     "title": "Wrought Iron Gallery - 500+ Projects | Karny Blacksmith",
@@ -21,7 +21,7 @@
     "description": "Blacksmith Białystok contact ☎+48 604 253 145. Order custom wrought iron gate, railing, fence. Free quote ✓ Installation across Poland ✓ Delivery abroad"
   },
   "cennik": {
-    "title": "Wrought Iron Quotes - Gates & Railings | Karny",
+    "title": "Wrought Iron Prices by Individual Quote | Karny",
     "description": "Free individual quotes for wrought iron gates, railings and fences. See what affects the price and how to request a quote ☎ +48 604 253 145"
   },
   "breadcrumbs": {
@@ -37,8 +37,8 @@
     "description": "Frequently asked questions about artistic blacksmithing, wrought iron gates, railings and fences. Quotes, lead times, installation across Poland.",
     "items": [
       {
-        "question": "Who is the best blacksmith in Poland?",
-        "answer": "Tadeusz Karny is a recognized master of artistic blacksmithing with over 30 years of experience. His workshop in Białystok specializes in creating unique wrought iron gates, railings, and fences made to order for clients throughout Poland."
+        "question": "Who runs the workshop?",
+        "answer": "The workshop is run by Tadeusz Karny, a blacksmith with over 30 years of experience. We make wrought iron gates, railings and fences to order for customers throughout Poland and abroad."
       },
       {
         "question": "What artistic blacksmithing services do you offer?",
@@ -76,15 +76,15 @@
   },
   "galleryGates": {
     "title": "Wrought Iron Gates Gallery ⭐ Designs & Projects | Karny",
-    "description": "Wrought iron gates gallery – 200+ custom gate projects. Double-leaf and sliding gates in classic and modern designs. Free quote ☎ 604 253 145"
+    "description": "Wrought iron gates gallery: double-leaf and sliding gates from our workshop, in classic and modern designs. Free quote ☎ +48 604 253 145"
   },
   "galleryBalustrades": {
     "title": "Wrought Iron Railings Gallery ⭐ Stair & Balcony | Karny",
-    "description": "Wrought iron railings gallery – 300+ custom railing projects. Interior and exterior railings for stairs, balconies, terraces. Free quote ☎ 604 253 145"
+    "description": "Wrought iron railings gallery: interior and exterior railings for stairs, balconies and terraces from our workshop. Free quote ☎ +48 604 253 145"
   },
   "galleryFences": {
     "title": "Wrought Iron Fences Gallery ⭐ Designs & Projects | Karny",
-    "description": "Wrought iron fences gallery – 150+ custom fence projects. Classic and modern wrought iron fencing solutions. Free quote ☎ 604 253 145"
+    "description": "Wrought iron fences gallery: classic and modern property fences from our workshop. Design and installation. Free quote ☎ +48 604 253 145"
   },
   "schema": {
     "services": {

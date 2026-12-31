@@ -1,7 +1,7 @@
 module.exports = {
   pl: {
     seo: {
-      title: 'Balustrady kute Białystok – balkonowe i schodowe | Karny',
+      title: 'Balustrady, bramy i ogrodzenia kute Białystok | Karny',
       description:
         'Balustrady, bramy i ogrodzenia kute z pracowni pod Białymstokiem. Pomiar, projekt, transport i montaż. Bezpłatna wycena: 604 253 145',
     },
@@ -81,7 +81,7 @@ module.exports = {
   },
   en: {
     seo: {
-      title: 'Wrought Iron Railings Białystok – Balcony & Stair | Karny',
+      title: 'Wrought Iron Railings, Gates & Fences Białystok | Karny',
       description:
         'Railings, gates and fences forged just outside Białystok. Measurement, design, delivery and installation. Free quote: +48 604 253 145',
     },

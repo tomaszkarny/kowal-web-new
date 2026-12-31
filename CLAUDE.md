@@ -61,7 +61,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
    - Enhanced SEO component with structured data (LocalBusiness, Service, FAQ schemas)
    - `FAQSchema` only for questions that visitors see on the same page, taken from the same texts (Google requires it)
    - City-specific SEO with local business markup
-   - Multilingual sitemap with proper hreflang tags
+   - Multilingual sitemap with proper hreflang tags. Its `lastmod` dates come from `src/data/pageDates.js`: when the texts, photos or links of a page change, set the date there
    - Dynamic meta tags based on page content
 
 4. **Component Patterns**:

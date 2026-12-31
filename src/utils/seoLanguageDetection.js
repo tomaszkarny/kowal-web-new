@@ -47,7 +47,7 @@ export const getSEOTranslations = (language, pageType) => {
       },
       about: {
         title: 'About Us - Artistic Blacksmithing Workshop',
-        description: 'Artistic blacksmithing workshop Białystok since 1993. Traditional forging: wrought iron gates, railings, fences. Best blacksmith in Podlaskie ✓ Custom designs'
+        description: 'Artistic blacksmithing workshop near Białystok, Poland, since 1993. We design and forge wrought iron gates, railings and fences in the traditional way.'
       },
       gallery: {
         title: 'Wrought Iron Gallery - 500+ Projects | Karny Blacksmith',
@@ -67,11 +67,11 @@ export const getSEOTranslations = (language, pageType) => {
       siteDescription: 'Kowalstwo artystyczne – bramy, balustrady i ogrodzenia na zamówienie.',
       home: {
         title: 'Kowal Białystok - Ogrodzenia i Bramy na Zamówienie',
-        description: 'Najlepszy kowal w Polsce ⭐ Ogrodzenia na zamówienie, bramy kute, balustrady. Kowalstwo artystyczne Białystok. 30 lat doświadczenia ☎604 253 145. Darmowa wycena!'
+        description: 'Pracownia kowalstwa artystycznego pod Białymstokiem, od 1993 roku. Bramy, balustrady i ogrodzenia kute na zamówienie, montaż w całej Polsce. ☎ 604 253 145'
       },
       about: {
         title: 'O nas - Kowalstwo Artystyczne Tadeusz Karny',
-        description: 'Pracownia kowalstwa artystycznego Białystok od 1993. Tradycyjne kucie: bramy, balustrady, ogrodzenia kute. Najlepszy kowal podlaskie ✓ Projekty własne'
+        description: 'Pracownia kowalstwa artystycznego pod Białymstokiem, działa od 1993 roku. Sami projektujemy i tradycyjnie kujemy bramy, balustrady i ogrodzenia.'
       },
       gallery: {
         title: 'Galeria Bram Kutych i Balustrad - 500+ Realizacji | Karny',

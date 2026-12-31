@@ -1,5 +1,6 @@
 const path = require('path')
 const { SITE_DOMAIN, SITEMAP_URL } = require('./gatsby-config-utils')
+const { getPageDate } = require('./src/data/pageDates')
 
 module.exports = {
   
@@ -238,9 +239,6 @@ module.exports = {
           }
         `,
         serialize: ({ path }) => {
-          // Fixed lastmod date (avoid dynamic build-time dates)
-          const lastmod = '2026-02-20';
-          
           // Is this an English page?
           const isEnglish = path.startsWith('/en');
           
@@ -326,7 +324,7 @@ module.exports = {
 
           return {
             url: pathWithSlash,
-            lastmod: lastmod,
+            lastmod: getPageDate(plPath),
             changefreq: changefreq,
             priority: priority,
             links: [

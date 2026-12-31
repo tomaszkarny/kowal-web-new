@@ -22,19 +22,19 @@
     "gates": {
       "title": "Wrought iron gates",
       "text": "Double-leaf gates, sliding gates and wickets. With a motor if you need one.",
-      "link": "Custom gates",
+      "link": "Custom wrought iron gates",
       "alt": "Forged gate with a reed and cattail pattern"
     },
     "railings": {
       "title": "Railings",
       "text": "For balconies, stairs and interiors.",
-      "link": "Custom railings",
+      "link": "Custom wrought iron railings",
       "alt": "Forged balcony railing with branches and leaves"
     },
     "fences": {
       "title": "Fences",
       "text": "Panels that match the pattern of your gate and wicket.",
-      "link": "Custom fences",
+      "link": "Custom wrought iron fences",
       "alt": "Forged fence panel with an arch and spearheads on a low wall"
     },
     "other": {
