@@ -57,7 +57,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: "Jak zamówić ogrodzenie kute na wymiar?",
-        answer: "Proces zamówienia ogrodzenia kutego obejmuje: bezpłatną wizję lokalną i pomiary, przygotowanie indywidualnego projektu, przedstawienie wyceny, akceptację i rozpoczęcie produkcji (3-6 tygodni), transport oraz profesjonalny montaż z gwarancją."
+        answer: "Proces zamówienia ogrodzenia kutego obejmuje: wizję lokalną i pomiary, przygotowanie indywidualnego projektu, przedstawienie wyceny, akceptację i rozpoczęcie produkcji (3-6 tygodni), transport oraz profesjonalny montaż z gwarancją."
       },
       {
         question: "Jaka automatyka do bram kutych jest najlepsza?",
@@ -172,7 +172,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: "How to order a custom wrought iron fence?",
-        answer: "The custom fence ordering process includes: free on-site visit and measurements, preparation of an individual design, presenting the quote, approval and starting production (3-6 weeks), transport, and professional installation with warranty."
+        answer: "The custom fence ordering process includes: on-site visit and measurements, preparation of an individual design, presenting the quote, approval and starting production (3-6 weeks), transport, and professional installation with warranty."
       },
       {
         question: "What is the best automation for wrought iron gates?",
