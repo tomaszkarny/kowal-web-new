@@ -6,14 +6,12 @@ import {
   Line,
   Tick,
 } from 'components/common/DimensionLine/DimensionLine.styles'
-import { FREE_DELIVERY_RADIUS } from 'utils/cityDistanceCalculator'
 import { getCityPath } from 'utils/cityUtils'
 import { useDrawing } from 'utils/hooks/useDrawing'
 
 import {
   Ladder,
   Workshop,
-  FreeZone,
   Rungs,
   Rung,
   CityLink,
@@ -46,19 +44,14 @@ export function DistanceLadder({ cities, language, abroadHref }) {
   return (
     <Ladder ref={ref} data-stage={stage}>
       <Workshop>{t('cityPage.workshopPlace')}</Workshop>
-      <FreeZone $share={share(FREE_DELIVERY_RADIUS)}>
-        <span>{t('index.free', { radius: FREE_DELIVERY_RADIUS })}</span>
-      </FreeZone>
       <Rungs>
         {nearestFirst.map(city => (
           <Rung key={city.id}>
             <CityLink to={getCityPath(city)}>{city.name[language]}</CityLink>
             <Distance $share={share(city.distance)}>
               <Label>
-                {t('cityPage.delivery.distanceAndTime', {
-                  distance: t('cityPage.delivery.distance', {
-                    distance: city.distance,
-                  }),
+                {t('cityPage.delivery.distance', {
+                  distance: city.distance,
                   travelTime: city.travelTime,
                 })}
               </Label>

@@ -6,8 +6,6 @@ const WORKSHOP_LOCATION = {
 }
 
 // Configuration
-const FREE_DELIVERY_RADIUS = 25 // km
-const DELIVERY_RATE = 2.5 // PLN per km beyond the free radius
 const AVERAGE_SPEED = 70 // km/h for travel time estimation
 
 /**
@@ -62,17 +60,11 @@ const processCityData = (city) => {
   )
   
   const travelTime = calculateTravelTime(distance)
-  const freeDelivery = distance <= FREE_DELIVERY_RADIUS
-  const deliveryCost = freeDelivery
-    ? 0
-    : (distance - FREE_DELIVERY_RADIUS) * DELIVERY_RATE
   
   return {
     ...city,
     distance,
-    travelTime,
-    freeDelivery,
-    deliveryCost
+    travelTime
   }
 }
 
@@ -86,13 +78,6 @@ const getCitiesSortedByDistance = (cities) => cities
     .sort((a, b) => a.distance - b.distance)
 
 /**
- * Check if delivery is free for a given distance
- * @param {number} distance - Distance in kilometers
- * @returns {boolean} True if delivery is free
- */
-const isDeliveryFree = (distance) => distance <= FREE_DELIVERY_RADIUS
-
-/**
  * Process all cities with calculated distances
  * @param {array} cities - Array of city objects
  * @returns {array} Cities with calculated data
@@ -101,10 +86,8 @@ const processAllCities = (cities) => getCitiesSortedByDistance(cities)
 
 module.exports = {
   WORKSHOP_LOCATION,
-  FREE_DELIVERY_RADIUS,
   calculateDistance,
   processCityData,
   getCitiesSortedByDistance,
-  isDeliveryFree,
   processAllCities
 }

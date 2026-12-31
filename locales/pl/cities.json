@@ -4,12 +4,11 @@
     "lead": "Realizujemy zamówienia z całego kraju i z zagranicy. W Polsce zapewniamy transport i montaż, a do innych krajów dostarczamy gotowe wyroby pod wskazany adres.",
     "alt": "Kuta balustrada balkonu",
     "distances": "Odległość od warsztatu",
-    "note": "Miasta na rysunku to przykłady. W całej Polsce obowiązuje jedna stawka: do {{radius}} km od warsztatu transport jest bezpłatny, a za każdy kolejny kilometr doliczamy 2,50 zł.",
-    "free": "Do {{radius}} km transport bezpłatny",
+    "note": "Miasta na rysunku to przykłady. Zapewniamy transport w całej Polsce i za granicę, a każde zamówienie wyceniamy indywidualnie.",
     "poland": "Cała Polska",
     "polandText": "transport i montaż",
     "abroad": "Zagranica",
-    "abroadText": "transport wyceniany indywidualnie",
+    "abroadText": "transport pod wskazany adres",
     "abroadOrder": {
       "title": "Zamówienia z zagranicy",
       "steps": [
@@ -47,12 +46,8 @@
     },
     "delivery": {
       "title": "Transport i montaż w {{cityIn}}",
-      "distance": "ok. {{distance}} km",
-      "distanceAndTime": "{{distance}}, {{travelTime}} jazdy",
-      "free": "bezpłatnie",
-      "freeTransport": "transport bezpłatny",
-      "cost": "× 2,50 zł = {{cost}} zł",
-      "note": "Do {{radius}} km od warsztatu transport jest bezpłatny. Za każdy kolejny kilometr doliczamy 2,50 zł.",
+      "distance": "ok. {{distance}} km, {{travelTime}} jazdy",
+      "note": "Koszt transportu ustalamy indywidualnie.",
       "quoteLink": "Zobacz, jak wygląda wycena"
     },
     "faq": {

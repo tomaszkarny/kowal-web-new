@@ -3,12 +3,12 @@ module.exports = {
     seo: {
       title: 'Balustrady kute Białystok – balkonowe i schodowe | Karny',
       description:
-        'Balustrady, bramy i ogrodzenia kute z pracowni pod Białymstokiem. Pomiar, projekt i montaż, bezpłatna wycena i transport. Zadzwoń: 604 253 145',
+        'Balustrady, bramy i ogrodzenia kute z pracowni pod Białymstokiem. Pomiar, projekt, transport i montaż. Bezpłatna wycena: 604 253 145',
     },
     hero: {
       title: 'Balustrady i bramy kute w Białymstoku',
       subtitle:
-        'Warsztat mamy w Hryniewiczach, kilka kilometrów od miasta. Transport do Białegostoku jest bezpłatny.',
+        'Warsztat mamy w Hryniewiczach, kilka kilometrów od miasta. Zapewniamy transport i montaż.',
     },
     intro: {
       heading: 'Kowal tuż pod miastem',
@@ -60,7 +60,7 @@ module.exports = {
       },
     ],
     delivery:
-      'Cały Białystok leży w strefie bezpłatnego transportu. Obejmuje ona również Choroszcz, Wasilków, Supraśl, Zabłudów i Łapy.',
+      'Realizujemy zamówienia w całym Białymstoku i w okolicznych miejscowościach, m.in. w Choroszczy, Wasilkowie, Supraślu, Zabłudowie i Łapach.',
     faq: [
       {
         question: 'Jak wysoka musi być balustrada na balkonie w bloku?',
@@ -83,12 +83,12 @@ module.exports = {
     seo: {
       title: 'Wrought Iron Railings Białystok – Balcony & Stair | Karny',
       description:
-        'Railings, gates and fences forged just outside Białystok. Measurement, design and installation, free quote and delivery. Call: +48 604 253 145',
+        'Railings, gates and fences forged just outside Białystok. Measurement, design, delivery and installation. Free quote: +48 604 253 145',
     },
     hero: {
       title: 'Wrought iron railings and gates in Białystok',
       subtitle:
-        'Our workshop is in Hryniewicze, a few kilometres from the city. Delivery to Białystok is free.',
+        'Our workshop is in Hryniewicze, a few kilometres from the city. We deliver and install what we forge.',
     },
     intro: {
       heading: 'A blacksmith just outside the city',
@@ -140,7 +140,7 @@ module.exports = {
       },
     ],
     delivery:
-      'All of Białystok is in our free delivery zone. The zone also covers Choroszcz, Wasilków, Supraśl, Zabłudów and Łapy.',
+      'We work throughout Białystok and in the nearby towns, including Choroszcz, Wasilków, Supraśl, Zabłudów and Łapy.',
     faq: [
       {
         question: 'How high must a balcony railing be in a block of flats?',

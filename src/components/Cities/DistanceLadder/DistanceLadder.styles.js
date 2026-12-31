@@ -41,29 +41,19 @@ export const Workshop = styled.p`
   margin: 0;
 `
 
-// Starts at the workshop, as wide as the distance with free delivery
-export const FreeZone = styled.div`
-  position: absolute;
-  inset: 2.5rem auto 2.25rem var(--names);
-  width: calc((100% - var(--names)) * ${({ $share }) => $share});
-  background: ${FORGE_COLORS.white};
-  border-left: 1px solid ${FORGE_COLORS.iron};
-
-  span {
-    position: absolute;
-    top: calc(100% + 0.5rem);
-    left: 0;
-    font-size: 1.0625rem;
-    line-height: 1.5;
-    white-space: nowrap;
-  }
-`
-
 export const Rungs = styled.ul`
   position: relative;
   list-style: none;
   margin: 0;
-  padding: 0 0 3.25rem;
+  padding: 0 0 1rem;
+
+  /* The workshop, where all distances start */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0 auto 0 var(--names);
+    border-left: 1px solid ${FORGE_COLORS.iron};
+  }
 `
 
 export const Rung = styled.li`

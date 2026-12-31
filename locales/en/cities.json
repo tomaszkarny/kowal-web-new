@@ -4,12 +4,11 @@
     "lead": "We accept orders from all over Poland and from abroad. Within Poland we deliver and install. Outside Poland we deliver the finished work to the address you give us.",
     "alt": "Forged balcony railing",
     "distances": "Distance from the workshop",
-    "note": "The cities in the drawing are examples. One rate applies throughout Poland: delivery within {{radius}} km of the workshop is free, and each further kilometre costs PLN 2.50.",
-    "free": "Free delivery within {{radius}} km",
+    "note": "The cities in the drawing are examples. We deliver throughout Poland and abroad, and we quote every order individually.",
     "poland": "All of Poland",
     "polandText": "delivery and installation",
     "abroad": "Abroad",
-    "abroadText": "delivery quoted individually",
+    "abroadText": "delivery to the address you give us",
     "abroadOrder": {
       "title": "Orders from abroad",
       "steps": [
@@ -47,12 +46,8 @@
     },
     "delivery": {
       "title": "Delivery and installation in {{cityIn}}",
-      "distance": "about {{distance}} km",
-      "distanceAndTime": "{{distance}}, {{travelTime}} drive",
-      "free": "free",
-      "freeTransport": "free transport",
-      "cost": "× PLN 2.50 = PLN {{cost}}",
-      "note": "Delivery within {{radius}} km of the workshop is free. Each further kilometre costs PLN 2.50.",
+      "distance": "about {{distance}} km, {{travelTime}} drive",
+      "note": "The cost of delivery is set individually.",
       "quoteLink": "See how our quotes work"
     },
     "faq": {

@@ -44,7 +44,7 @@ export function MeasuredPhoto({ photo, alt, width, height, caption }) {
           <HeightLabel>{height}</HeightLabel>
         </Height>
       </Frame>
-      <Width $length={1} $start={0} $share={1}>
+      <Width>
         <Label>{width}</Label>
         <Line />
         <Tick $end="left" />

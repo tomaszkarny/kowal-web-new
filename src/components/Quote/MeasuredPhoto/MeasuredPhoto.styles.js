@@ -2,9 +2,9 @@ import styled from '@emotion/styled'
 
 import { FORGE_COLORS } from 'components/Cities/styles'
 import {
+  Dimension,
   Label,
   Line,
-  Segment,
   Tick,
 } from 'components/common/DimensionLine/DimensionLine.styles'
 import {
@@ -52,7 +52,7 @@ export const Photo = styled.div`
   }
 `
 
-export const Width = styled(Segment)`
+export const Width = styled(Dimension)`
   margin-left: calc(${MARGIN} + (100% - ${MARGIN}) * ${PANEL.left});
   margin-right: calc((100% - ${MARGIN}) * ${PANEL.right});
   border: ${GUIDE};

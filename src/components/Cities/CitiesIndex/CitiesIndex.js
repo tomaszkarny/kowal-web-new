@@ -5,7 +5,6 @@ import { DistanceLadder } from 'components/Cities/DistanceLadder'
 import { ContactBlock } from 'components/Contact/ContactBlock'
 import { PageHero } from 'components/common/PageHero'
 import { Steps } from 'components/common/Steps'
-import { FREE_DELIVERY_RADIUS } from 'utils/cityDistanceCalculator'
 
 import { CityContainer, CityText, CityTitle, SplitContainer } from '../styles'
 import { AbroadSection, DistancesSection } from './CitiesIndex.styles'
@@ -36,9 +35,7 @@ export function CitiesIndex({ cities, language, photo }) {
             language={language}
             abroadHref={`#${ABROAD_ANCHOR}`}
           />
-          <CityText style={{ marginTop: '2.5rem' }}>
-            {t('index.note', { radius: FREE_DELIVERY_RADIUS })}
-          </CityText>
+          <CityText style={{ marginTop: '2.5rem' }}>{t('index.note')}</CityText>
         </CityContainer>
       </DistancesSection>
       <AbroadSection id={ABROAD_ANCHOR}>

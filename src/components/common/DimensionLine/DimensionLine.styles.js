@@ -41,7 +41,7 @@ export const Label = styled.span`
   display: flex;
   align-items: center;
   justify-content: center;
-  /* A label wider than its segment starts at the left end of it */
+  /* A label wider than its line starts at the left end of it */
   justify-content: safe center;
   height: var(--label-height);
   padding: 0 0.375rem;
@@ -51,28 +51,11 @@ export const Label = styled.span`
   animation: ${appear} 0.4s linear calc(var(--start) + var(--time) / 2) both;
 `
 
-export const Note = styled(Label)`
-  height: auto;
-  padding: 0.5rem 0.375rem 0;
-  font-size: 1.0625rem;
-  font-weight: 400;
-`
-
-export const Segment = styled.div`
+export const Dimension = styled.div`
   --label-height: 2.25rem;
-  --start: ${({ $start }) => `${$start.toFixed(2)}s`};
-  --time: ${({ $share }) => `${$share.toFixed(2)}s`};
+  --start: 0s;
+  --time: 1s;
   position: relative;
-  flex: ${({ $length }) => $length} 0 0;
-  min-width: 0;
-`
-
-export const Chain = styled.div`
-  display: flex;
-
-  & + & {
-    margin-top: 0.75rem;
-  }
 `
 
 export const Ends = styled.div`
@@ -85,11 +68,12 @@ export const Ends = styled.div`
   padding: 0 0 0.375rem;
 `
 
-// The thin lines on both sides lead from the names down to the dimensions
+// The thin lines on both sides lead from the names down to the dimension
 export const Drawing = styled.div`
   position: relative;
+  padding-bottom: 0.75rem;
   color: ${FORGE_COLORS.iron};
-  ${drawingStages(Line, Tick, Label, Note)}
+  ${drawingStages(Line, Tick, Label)}
 
   &::before {
     content: '';

@@ -21,7 +21,6 @@ CITIES.forEach(city => {
   console.log(`   Coordinates: ${city.coordinates.lat}, ${city.coordinates.lng}`)
   console.log(`   Distance: ${processedCity.distance} km`)
   console.log(`   Travel Time: ${processedCity.travelTime}`)
-  console.log(`   Free Delivery: ${processedCity.freeDelivery ? '✅ Yes' : '❌ No'}`)
   
   // Verify Białystok is close (should be ~10km from Hryniewicze)
   if (city.id === 'bialystok' && processedCity.distance > 15) {
