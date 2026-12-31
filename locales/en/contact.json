@@ -1,7 +1,7 @@
 {
   "block": {
     "title": "Contact the workshop",
-    "text": "Call us or write what you need. The quote is free.",
+    "text": "Call us or write what you need. The quote is free. We accept orders from all over Poland and from abroad.",
     "formText": "Describe the project and give approximate dimensions. Send photos of the site or the pattern by email.",
     "formLink": "Go to contact form"
   },
@@ -9,7 +9,7 @@
   "email": "Email",
   "social_media": "Profile",
   "writeToUs": "Write to us",
-  "formLead": "Tell us what you would like made, the approximate dimensions and where it will be installed.",
+  "formLead": "Tell us what you would like made, the approximate dimensions, and your city and country.",
   "form_fullName": "Full name",
   "form_email": "Email",
   "form_subject": "Subject",

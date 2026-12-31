@@ -20,4 +20,5 @@ export {
   CityText,
   TextLink,
   TextAnchor,
+  TextLinks,
 } from './sharedStyles'

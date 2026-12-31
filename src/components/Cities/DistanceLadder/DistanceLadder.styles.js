@@ -1,4 +1,5 @@
 import styled from '@emotion/styled'
+import { css } from '@emotion/react'
 
 import {
   Label,
@@ -7,7 +8,15 @@ import {
 } from 'components/common/DimensionLine/DimensionLine.styles'
 import { drawingStages } from 'components/common/animations/hotMetal'
 
-import { FORGE_COLORS, FORGE_MEDIA, FORGE_TYPOGRAPHY, TextLink } from '../styles'
+import {
+  FORGE_COLORS,
+  FORGE_MEDIA,
+  FORGE_TYPOGRAPHY,
+  PAGE_GUTTER,
+  PAGE_WIDTH,
+  TextAnchor,
+  TextLink,
+} from '../styles'
 
 export const Ladder = styled.div`
   --names: 12rem;
@@ -69,7 +78,7 @@ export const Rung = styled.li`
   }
 `
 
-export const CityLink = styled(TextLink)`
+const placeName = css`
   align-self: end;
   justify-self: start;
   font-family: ${FORGE_TYPOGRAPHY.heading};
@@ -82,12 +91,14 @@ export const CityLink = styled(TextLink)`
   }
 `
 
-export const Distance = styled.div`
+export const CityLink = styled(TextLink)(placeName)
+export const RegionLink = styled(TextAnchor)(placeName)
+export const RegionName = styled.span(placeName)
+
+const Drawn = styled.div`
   --label-height: 2rem;
   --start: 0s;
-  --time: ${({ $share }) => `${($share * 1.6).toFixed(2)}s`};
   position: relative;
-  width: ${({ $share }) => `${$share * 100}%`};
 
   ${Label} {
     justify-content: flex-start;
@@ -95,4 +106,16 @@ export const Distance = styled.div`
     font-size: 1.125rem;
     font-weight: 400;
   }
+`
+
+// Two seconds for the whole width
+export const Distance = styled(Drawn)`
+  --time: ${({ $share }) => `${($share * 2).toFixed(2)}s`};
+  width: ${({ $share }) => `${$share * 100}%`};
+`
+
+// Reaches the edge of the window, the section around it cuts off the rest
+export const Endless = styled(Drawn)`
+  --time: 2s;
+  width: calc(100% + ${PAGE_GUTTER} + max(0px, (100vw - ${PAGE_WIDTH}) / 2));
 `

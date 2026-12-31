@@ -1,5 +1,5 @@
 {
-  "lead": "Driveway gates, stair and balcony railings, fences and decorative pieces from our workshop. We can fit any pattern to your dimensions.",
+  "lead": "Driveway gates, stair and balcony railings, fences and decorative pieces from our workshop. We can make any pattern to your dimensions and deliver it in Poland or abroad.",
   "filterBar": {
     "showing": "Number of photos: {{count}}",
     "ariaLabel": "Filter gallery by category"
@@ -32,17 +32,17 @@
   "categoryPages": {
     "gates": {
       "h1": "Wrought iron gates gallery: designs and projects",
-      "intro": "Double-leaf gates, sliding gates and wickets we have made to order. Choose a pattern and we will fit it to your entrance.",
+      "intro": "Double-leaf gates, sliding gates and wickets we have made to order. Choose a pattern and we will adapt it to your entrance. We deliver throughout Poland and abroad.",
       "ctaService": "Custom gates"
     },
     "balustrades": {
       "h1": "Wrought iron railings gallery: stair, balcony, terrace",
-      "intro": "Interior and exterior railings, forged by hand and protected against corrosion. We can fit any pattern to your stairs, balcony or terrace.",
+      "intro": "Interior and exterior railings, forged by hand and protected against corrosion. We can adapt any pattern to your stairs, balcony or terrace. We deliver throughout Poland and abroad.",
       "ctaService": "Custom railings"
     },
     "fences": {
       "h1": "Wrought iron fences gallery: designs and inspiration",
-      "intro": "Classic and modern property fences made of galvanised steel, with a 5-year warranty. Choose a pattern or order a fence to your own design.",
+      "intro": "Classic and modern property fences made of galvanised steel, with a 5-year warranty. Choose a pattern or order a fence to your own design. We deliver throughout Poland and abroad.",
       "ctaService": "Custom fences"
     },
     "ctaGallery": "All photos"

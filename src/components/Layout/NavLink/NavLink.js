@@ -9,7 +9,7 @@ export function NavLink({ text, onClick, to }) {
       to={to}
       onClick={onClick}
       activeClassName="current-page"
-      partiallyActive={to !== '/'} // a city page belongs to "Cities"
+      partiallyActive={to !== '/'} // a city page belongs to "Delivery"
     >
       {text}
     </StyledNavLink>

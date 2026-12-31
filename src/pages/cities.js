@@ -32,12 +32,12 @@ export function Head({ location, pageContext }) {
   
   // Dynamic translations for Head component
   const title = language === 'pl' 
-    ? 'Obszar działania - Miasta obsługiwane przez Kowalstwo Karny'
-    : 'Service Area - Cities served by Karny Blacksmithing'
+    ? 'Bramy kute: transport w Polsce i za granicę'
+    : 'Wrought Iron Delivered in Poland and Abroad'
     
   const description = language === 'pl'
-    ? 'Obsługujemy miasta w województwach podlaskim i mazowieckim. Białystok, Warszawa, Suwałki, Augustów, Łomża - sprawdź nasz obszar działania.'
-    : 'We serve cities in Podlaskie and Masovian voivodeships. Białystok, Warsaw, Suwałki, Augustów, Łomża - check our service area.'
+    ? 'Bramy, balustrady i ogrodzenia kute na zamówienie, z całej Polski i z zagranicy. W kraju transport i montaż, do innych krajów dostawa pod wskazany adres.'
+    : 'Wrought iron gates, railings and fences made to order for customers across Poland and abroad. Delivery and installation in Poland, delivery to other countries.'
   
   const breadcrumbs = [
     {
@@ -76,7 +76,7 @@ export function Head({ location, pageContext }) {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          "name": language === 'pl' ? "Miasta obsługiwane przez Kowalstwo Karny" : "Cities served by Karny Blacksmithing",
+          "name": language === 'pl' ? "Kowalstwo Karny – transport w całej Polsce i za granicę" : "Karny Blacksmithing – delivery in Poland and abroad",
           "description": description,
           "url": `${WEBSITE_URL}${location.pathname}`,
           "breadcrumb": {

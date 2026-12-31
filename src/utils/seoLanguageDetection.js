@@ -43,7 +43,7 @@ export const getSEOTranslations = (language, pageType) => {
       siteDescription: 'Artistic blacksmithing – bespoke gates, railings, fences and decorative ironwork.',
       home: {
         title: 'Artistic Blacksmith Poland | Iron Gates - T. Karny',
-        description: 'Best artistic blacksmith in Poland ⭐ Custom wrought iron gates, railings, fences. Traditional blacksmithing Białystok. 30+ years experience ☎+48 604 253 145'
+        description: 'Custom wrought iron gates, railings and fences, forged by hand in Poland and delivered abroad. 30+ years of experience, free quote ☎ +48 604 253 145'
       },
       about: {
         title: 'About Us - Artistic Blacksmithing Workshop',
@@ -55,7 +55,7 @@ export const getSEOTranslations = (language, pageType) => {
       },
       contact: {
         title: 'Contact - Blacksmith Białystok',
-        description: 'Blacksmith Białystok contact ☎+48 604 253 145. Order custom wrought iron gate, railing, fence. Free quote ✓ Consultation ✓ Installation across Poland'
+        description: 'Blacksmith Białystok contact ☎+48 604 253 145. Order custom wrought iron gate, railing, fence. Free quote ✓ Installation across Poland ✓ Delivery abroad'
       },
       faq: {
         title: 'FAQ - Artistic Blacksmithing Questions',

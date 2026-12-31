@@ -89,10 +89,3 @@ export const Places = styled.ul`
     margin: 0 0 0.75rem;
   }
 `
-
-export const PlaceLinks = styled.div`
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.75rem;
-  font-size: 1.125rem;
-`

@@ -9,7 +9,7 @@
   "fences": {
     "hero": {
       "title": "Ogrodzenia na zamówienie",
-      "lead": "Projektujemy, kujemy i montujemy ogrodzenia dopasowane do domu, bramy i furtki.",
+      "lead": "Projektujemy i kujemy ogrodzenia dopasowane do domu i bramy. Montujemy w całej Polsce, realizujemy też zamówienia z zagranicy.",
       "alt": "Kute ogrodzenie z bramą przed domem"
     },
     "types": {
@@ -67,6 +67,10 @@
           "text": "Każde ogrodzenie cynkujemy ogniowo i malujemy proszkowo."
         },
         {
+          "title": "Transport",
+          "text": "Dostarczamy pod wskazany adres, w Polsce i za granicą."
+        },
+        {
           "title": "Montaż",
           "text": "Nasza ekipa montuje ogrodzenia w całej Polsce."
         },
@@ -109,7 +113,7 @@
   "gates": {
     "hero": {
       "title": "Montaż bram kutych",
-      "lead": "Projektujemy, kujemy i montujemy bramy wjazdowe i furtki w całej Polsce.",
+      "lead": "Projektujemy, kujemy i montujemy bramy wjazdowe i furtki w całej Polsce. Realizujemy też zamówienia z zagranicy.",
       "alt": "Kuta brama wjazdowa przed domem"
     },
     "types": {
@@ -190,6 +194,10 @@
           "text": "Stal cynkujemy ogniowo i malujemy proszkowo."
         },
         {
+          "title": "Transport",
+          "text": "Dostarczamy pod wskazany adres, w Polsce i za granicą."
+        },
+        {
           "title": "Montaż",
           "text": "Nasza ekipa montuje bramę razem ze słupkami i automatyką. Standardowa brama to 1–2 dni pracy."
         },
@@ -232,7 +240,7 @@
   "railings": {
     "hero": {
       "title": "Balustrady kute na wymiar",
-      "lead": "Do schodów, na balkony i tarasy. Projektujemy, kujemy i montujemy w całej Polsce.",
+      "lead": "Do schodów, na balkony i tarasy. Projektujemy, kujemy i montujemy w całej Polsce, realizujemy też zamówienia z zagranicy.",
       "alt": "Narożny balkon domu z kutą balustradą w spiralne wzory"
     },
     "types": {
@@ -302,6 +310,10 @@
           "text": "Stal zabezpieczamy przed korozją."
         },
         {
+          "title": "Transport",
+          "text": "Dostarczamy pod wskazany adres, w Polsce i za granicą."
+        },
+        {
           "title": "Montaż",
           "text": "Nasza ekipa montuje balustrady w całej Polsce."
         },
@@ -329,7 +341,7 @@
       },
       "q3": {
         "question": "Czy montujecie balustrady w całej Polsce?",
-        "answer": "Tak, zapewniamy profesjonalny montaż wszystkich naszych balustrad. Nasza ekipa montażowa działa na terenie całej Polski, z bezpłatnym transportem do 50km od Białegostoku."
+        "answer": "Tak, zapewniamy profesjonalny montaż wszystkich naszych balustrad. Nasza ekipa montażowa działa na terenie całej Polski."
       },
       "q4": {
         "question": "Jakie style balustrad oferujecie?",

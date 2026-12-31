@@ -8,6 +8,7 @@ import {
   FORGE_COLORS,
   SplitContainer,
   TextLink,
+  TextLinks,
 } from 'components/Cities/styles'
 
 /**
@@ -24,9 +25,11 @@ export function Workshop() {
           <CityText>{t('workshop.experience')}</CityText>
           <CityText>{t('workshop.project')}</CityText>
           <CityText>{t('workshop.finish')}</CityText>
-          <CityText>
+          <CityText>{t('workshop.delivery')}</CityText>
+          <TextLinks>
             <TextLink to="/pricing/">{t('workshop.quoteLink')}</TextLink>
-          </CityText>
+            <TextLink to="/cities/">{t('workshop.deliveryLink')}</TextLink>
+          </TextLinks>
         </div>
       </SplitContainer>
     </CitySection>

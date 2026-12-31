@@ -9,6 +9,7 @@ import {
   TextAnchor,
 } from 'components/Cities/styles'
 import { heatOnHover } from 'components/common/animations/hotMetal'
+import { StyledNavLink } from 'components/Layout/NavLink/NavLink.styles'
 import { mq } from 'utils/mediaQueries'
 
 export const HEADER_HEIGHT = '4.5rem'
@@ -92,7 +93,7 @@ export const NavItems = styled.ul`
 
   ${mq('medium')} {
     display: flex;
-    gap: clamp(1rem, 1.9vw, 1.625rem);
+    gap: clamp(1rem, 1.7vw, 1.375rem);
 
     li {
       border: 0;
@@ -102,6 +103,22 @@ export const NavItems = styled.ul`
     li:first-of-type {
       display: none;
     }
+  }
+`
+
+/** Last in the menu of a phone, with the whole name of the language */
+export const MenuLanguage = styled.li`
+  ${mq('medium')} {
+    display: none;
+  }
+`
+
+/** Next to the menu of a computer, only the code of the language */
+export const HeaderLanguage = styled(StyledNavLink)`
+  display: none;
+
+  ${mq('medium')} {
+    display: block;
   }
 `
 

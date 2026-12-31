@@ -73,6 +73,10 @@
         "answer": "We quote installation together with the project, as a separate item in the offer. Its cost depends on the location and scope of work."
       },
       {
+        "question": "Does the quote include delivery?",
+        "answer": "Yes. Delivery within 25 km of the workshop is free, and each further kilometre in Poland costs PLN 2.50. The cost of delivery abroad is set individually and included in the quote."
+      },
+      {
         "question": "How long does it take to complete an order?",
         "answer": "Standard completion time is 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand, the deadline may extend to 8–10 weeks. We inform clients of this in advance."
       },

@@ -4,17 +4,17 @@ import { useTranslation } from 'gatsby-plugin-react-i18next'
 import { DistanceLadder } from 'components/Cities/DistanceLadder'
 import { ContactBlock } from 'components/Contact/ContactBlock'
 import { PageHero } from 'components/common/PageHero'
+import { Steps } from 'components/common/Steps'
+import { FREE_DELIVERY_RADIUS } from 'utils/cityDistanceCalculator'
 
-import {
-  CitySection,
-  CityContainer,
-  CityText,
-  CityTitle,
-  FORGE_COLORS,
-} from '../styles'
+import { CityContainer, CityText, CityTitle, SplitContainer } from '../styles'
+import { AbroadSection, DistancesSection } from './CitiesIndex.styles'
+
+const ABROAD_ANCHOR = 'abroad'
 
 /**
- * Page with all cities that have a page of their own
+ * How far the workshop delivers: cities that have a page of their own, the
+ * whole country and other countries
  */
 export function CitiesIndex({ cities, language, photo }) {
   const { t } = useTranslation('cities')
@@ -28,13 +28,27 @@ export function CitiesIndex({ cities, language, photo }) {
         alt={t('index.alt')}
         focus="52%"
       />
-      <CitySection $bg={FORGE_COLORS.sectionBg}>
+      <DistancesSection>
         <CityContainer>
           <CityTitle>{t('index.distances')}</CityTitle>
-          <DistanceLadder cities={cities} language={language} />
-          <CityText style={{ marginTop: '2.5rem' }}>{t('index.note')}</CityText>
+          <DistanceLadder
+            cities={cities}
+            language={language}
+            abroadHref={`#${ABROAD_ANCHOR}`}
+          />
+          <CityText style={{ marginTop: '2.5rem' }}>
+            {t('index.note', { radius: FREE_DELIVERY_RADIUS })}
+          </CityText>
         </CityContainer>
-      </CitySection>
+      </DistancesSection>
+      <AbroadSection id={ABROAD_ANCHOR}>
+        <SplitContainer>
+          <CityTitle $mb="0">{t('index.abroadOrder.title')}</CityTitle>
+          <Steps
+            items={t('index.abroadOrder.steps', { returnObjects: true })}
+          />
+        </SplitContainer>
+      </AbroadSection>
       <ContactBlock />
     </>
   )

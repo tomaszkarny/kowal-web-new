@@ -14,6 +14,7 @@ import { keepTogether } from 'utils/polishTypography'
 
 import { Address } from 'components/common/Address'
 import { AsideFooter } from 'components/Layout/AsideFooter/AsideFooter'
+import { LanguageLink } from 'components/Layout/LanguageLink'
 import {
   StyledFooter,
   FooterGrid,
@@ -40,16 +41,11 @@ const INFORMATION = [
   { key: 'contact', to: '/contact/' },
 ]
 
-const LANGUAGE_NAMES = { pl: 'Polski', en: 'English' }
-
 export function Footer() {
   const { t } = useTranslation('footer')
-  const { languages, originalPath, language } = useI18next()
+  const { language } = useI18next()
   const { businessName, address, phoneFormatted, email } =
     getNapInfo(language)
-
-  // Path of this page without the language prefix
-  const cleanPath = (originalPath || '/').replace(/^\/en\//, '/')
 
   return (
     <StyledFooter>
@@ -113,15 +109,9 @@ export function Footer() {
                 <Link to={to}>{t(key)}</Link>
               </li>
             ))}
-            {languages
-              .filter(lng => lng !== language)
-              .map(lng => (
-                <li key={lng}>
-                  <Link to={cleanPath} language={lng} hrefLang={lng}>
-                    {LANGUAGE_NAMES[lng]}
-                  </Link>
-                </li>
-              ))}
+            <li>
+              <LanguageLink />
+            </li>
           </FooterList>
         </section>
       </FooterGrid>

@@ -2,7 +2,7 @@
   "business": {
     "name": "Pracownia Kowalstwa Artystycznego Tadeusz Karny",
     "title": "Kowalstwo Artystyczne – Usługi",
-    "description": "Specjalistyczne kowalstwo artystyczne: bramy, balustrady i ogrodzenia wykonywane na miarę od 1985 roku."
+    "description": "Specjalistyczne kowalstwo artystyczne: bramy, balustrady i ogrodzenia wykonywane na miarę od 1993 roku."
   },
   "home": {
     "title": "Kowal Białystok - Ogrodzenia i Bramy na Zamówienie",
@@ -51,6 +51,10 @@
       {
         "question": "Czy wykonujecie montaż bram kutych w całej Polsce?",
         "answer": "Tak, wykonujemy profesjonalny montaż naszych wyrobów na terenie całej Polski. Dysponujemy własnym transportem i wykwalifikowaną ekipą montażową. Koszt montażu ustalany jest indywidualnie w zależności od lokalizacji i zakresu prac."
+      },
+      {
+        "question": "Czy realizujecie zamówienia z zagranicy?",
+        "answer": "Tak. Wykonujemy bramy, balustrady i ogrodzenia także dla klientów z innych krajów i dostarczamy je pod wskazany adres. W zapytaniu podaj wymiary, miasto i kraj, a w wycenie uwzględnimy koszt transportu."
       },
       {
         "question": "Jak długo trwa realizacja zamówienia na balustradę kutą?",

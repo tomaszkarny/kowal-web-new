@@ -55,6 +55,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
    - Translation keys can be typed using generated enums from `src/i18n/`
    - Always update both `locales/pl/*.json` and `locales/en/*.json` when adding keys
    - Use enums in components: `import { CommonKeys } from '../i18n'; t(CommonKeys.siteTitle)`
+   - `LanguageLink` (header, phone menu, footer) opens the same page in the other language. `ForeignNote` is one English line on top of Polish pages, shown only to visitors with neither Polish in the browser nor the Polish time zone; `src/html.js` decides that before the first frame
 
 3. **SEO Implementation**:
    - Enhanced SEO component with structured data (LocalBusiness, Service, FAQ schemas)
@@ -79,6 +80,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
    - City data centralized in `src/data/cities.js`
    - City page texts, FAQ, SEO titles and photo choices (PL/EN) live in `src/data/cityContent/{city}.js`, not in `locales/`; the build fails when a text or photo is missing
    - Distance calculations in `src/utils/cityDistanceCalculator.js`
+   - The workshop delivers and installs throughout Poland and also delivers abroad. The cities are only examples: texts must not suggest that nobody else is served. `/cities/` (menu: "Transport") is the page about delivery
    - Translation files in `locales/[lang]/*.json`
    - Site metadata in `gatsby-config.js`
 

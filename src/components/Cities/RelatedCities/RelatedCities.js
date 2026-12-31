@@ -21,10 +21,13 @@ export function RelatedCities({ currentCity, allCities, language }) {
   return (
     <LinkRow
       title={t('cityPage.relatedCities.title')}
-      links={otherCities.map(city => ({
-        to: getCityPath(city),
-        label: city.name[language],
-      }))}
+      links={[
+        ...otherCities.map(city => ({
+          to: getCityPath(city),
+          label: city.name[language],
+        })),
+        { to: '/cities/', label: t('cityPage.relatedCities.all') },
+      ]}
     />
   )
 }

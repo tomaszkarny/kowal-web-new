@@ -2,11 +2,11 @@
   "business": {
     "name": "Artistic Blacksmithing Workshop Tadeusz Karny",
     "title": "Artistic Blacksmithing – Services",
-    "description": "Custom artistic blacksmithing: gates, railings and fences made to order. Craftsmanship and tradition since 1985."
+    "description": "Custom artistic blacksmithing: gates, railings and fences made to order. Craftsmanship and tradition since 1993."
   },
   "home": {
     "title": "Artistic Blacksmith Poland | Iron Gates - T. Karny",
-    "description": "Best artistic blacksmith in Poland ⭐ Custom wrought iron gates, railings, fences. Traditional blacksmithing Białystok. 30+ years experience ☎+48 604 253 145"
+    "description": "Custom wrought iron gates, railings and fences, forged by hand in Poland and delivered abroad. 30+ years of experience, free quote ☎ +48 604 253 145"
   },
   "about": {
     "title": "About Us - Artistic Blacksmithing Workshop",
@@ -18,7 +18,7 @@
   },
   "contact": {
     "title": "Contact - Blacksmith Białystok",
-    "description": "Blacksmith Białystok contact ☎+48 604 253 145. Order custom wrought iron gate, railing, fence. Free quote ✓ Consultation ✓ Installation across Poland"
+    "description": "Blacksmith Białystok contact ☎+48 604 253 145. Order custom wrought iron gate, railing, fence. Free quote ✓ Installation across Poland ✓ Delivery abroad"
   },
   "cennik": {
     "title": "Wrought Iron Quotes - Gates & Railings | Karny",
@@ -51,6 +51,10 @@
       {
         "question": "Do you install wrought iron gates throughout Poland?",
         "answer": "Yes, we provide professional installation of our products throughout Poland. We have our own transport and qualified installation team. Installation costs are determined individually based on location and scope of work."
+      },
+      {
+        "question": "Do you accept orders from outside Poland?",
+        "answer": "Yes. We also make gates, railings and fences for customers in other countries and deliver them to the address you give us. Include the dimensions, your city and country in your enquiry, and the quote will cover the cost of delivery."
       },
       {
         "question": "How long does it take to complete a wrought iron railing order?",

@@ -8,6 +8,10 @@ const FONTS_URL =
 // HTML would hold back the first paint until Google Fonts responds
 const LOAD_FONTS = `(function(){var l=document.createElement("link");l.rel="stylesheet";l.href="${FONTS_URL}";document.head.appendChild(l)})()`
 
+// Marks visitors from abroad who do not read Polish, see ForeignNote. Here in
+// the head, so the note is on the first frame and does not push the page down.
+const MARK_FOREIGN = `(function(){var l=navigator.languages||[navigator.language||""],z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}if(z!=="Europe/Warsaw"&&!/(^|,)pl/i.test(l.join()))document.documentElement.setAttribute("data-foreign","")})()`
+
 // HTML component that allows Gatsby's Head API to manage titles properly
 // lang="pl" is the default; htmlAttributes from the Head API override it per page
 export default function HTML({
@@ -27,6 +31,7 @@ export default function HTML({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <script dangerouslySetInnerHTML={{ __html: LOAD_FONTS }} />
+        <script dangerouslySetInnerHTML={{ __html: MARK_FOREIGN }} />
         <noscript>
           <link rel="stylesheet" href={FONTS_URL} />
         </noscript>

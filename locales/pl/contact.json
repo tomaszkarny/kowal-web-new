@@ -1,7 +1,7 @@
 {
   "block": {
     "title": "Kontakt z pracownią",
-    "text": "Zadzwoń albo napisz, czego potrzebujesz. Wycena jest bezpłatna.",
+    "text": "Zadzwoń albo napisz, czego potrzebujesz. Wycena jest bezpłatna. Realizujemy zamówienia z całej Polski i z zagranicy.",
     "formText": "Opisz projekt i podaj przybliżone wymiary. Zdjęcia miejsca lub wzoru wyślij e-mailem.",
     "formLink": "Przejdź do formularza"
   },
@@ -9,7 +9,7 @@
   "email": "E-mail",
   "social_media": "Profil",
   "writeToUs": "Napisz do nas",
-  "formLead": "Napisz, co mamy wykonać, i podaj przybliżone wymiary oraz miejsce montażu.",
+  "formLead": "Napisz, co mamy wykonać, i podaj przybliżone wymiary oraz miejscowość. Przy zamówieniu z zagranicy podaj też kraj.",
   "form_fullName": "Imię i nazwisko",
   "form_email": "E-mail",
   "form_subject": "Temat",

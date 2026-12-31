@@ -9,7 +9,7 @@
   "fences": {
     "hero": {
       "title": "Custom wrought iron fences",
-      "lead": "We design, forge and install fences that match the house, the gate and the wicket.",
+      "lead": "We design and forge fences that match the house, the gate and the wicket. We install throughout Poland and also deliver abroad.",
       "alt": "Forged fence with a gate in front of a house"
     },
     "types": {
@@ -67,6 +67,10 @@
           "text": "Every fence is hot-dip galvanised and powder coated."
         },
         {
+          "title": "Delivery",
+          "text": "We deliver to the address you give us, in Poland and abroad."
+        },
+        {
           "title": "Installation",
           "text": "Our team installs fences throughout Poland."
         },
@@ -109,7 +113,7 @@
   "gates": {
     "hero": {
       "title": "Wrought iron gate installation",
-      "lead": "We design, forge and install driveway gates and wickets throughout Poland.",
+      "lead": "We design, forge and install driveway gates and wickets throughout Poland. We also deliver abroad.",
       "alt": "Forged driveway gate in front of a house"
     },
     "types": {
@@ -190,6 +194,10 @@
           "text": "The steel is hot-dip galvanised and powder coated."
         },
         {
+          "title": "Delivery",
+          "text": "We deliver to the address you give us, in Poland and abroad."
+        },
+        {
           "title": "Installation",
           "text": "Our team installs the gate together with posts and automation. A standard gate takes 1–2 days."
         },
@@ -232,7 +240,7 @@
   "railings": {
     "hero": {
       "title": "Custom wrought iron railings",
-      "lead": "For stairs, balconies and terraces. We design, forge and install them throughout Poland.",
+      "lead": "For stairs, balconies and terraces. We design, forge and install them throughout Poland, and also deliver abroad.",
       "alt": "Corner balcony of a house with a forged scrollwork railing"
     },
     "types": {
@@ -302,6 +310,10 @@
           "text": "We protect the steel against corrosion."
         },
         {
+          "title": "Delivery",
+          "text": "We deliver to the address you give us, in Poland and abroad."
+        },
+        {
           "title": "Installation",
           "text": "Our team installs railings throughout Poland."
         },
@@ -329,7 +341,7 @@
       },
       "q3": {
         "question": "Do you install railings throughout Poland?",
-        "answer": "Yes, we provide professional installation of all our railings. Our installation team operates throughout Poland, with free transport within 50km of Bialystok."
+        "answer": "Yes, we provide professional installation of all our railings. Our installation team operates throughout Poland."
       },
       "q4": {
         "question": "What railing styles do you offer?",

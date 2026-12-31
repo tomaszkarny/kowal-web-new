@@ -73,6 +73,10 @@
         "answer": "Montaż wyceniamy razem z projektem, jako osobną pozycję oferty. Jego koszt zależy od lokalizacji i zakresu prac."
       },
       {
+        "question": "Czy wycena obejmuje transport?",
+        "answer": "Tak. Do 25 km od warsztatu transport jest bezpłatny, a za każdy kolejny kilometr w Polsce doliczamy 2,50 zł. Koszt transportu za granicę ustalamy indywidualnie i podajemy w wycenie."
+      },
+      {
         "question": "Jak długo czekać na realizację?",
         "answer": "Standardowy czas realizacji to 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. W przypadku bardzo rozbudowanych projektów lub spiętrzenia zamówień, termin może się wydłużyć do 8–10 tygodni. Informujemy o tym z wyprzedzeniem."
       },

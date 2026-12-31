@@ -1,11 +1,32 @@
 {
   "index": {
-    "heading": "Cities and regions we serve",
-    "lead": "Our workshop is in Hryniewicze near Białystok. From here we deliver and install gates, railings and fences.",
+    "heading": "Delivery across Poland and abroad",
+    "lead": "We accept orders from all over Poland and from abroad. Within Poland we deliver and install. Outside Poland we deliver the finished work to the address you give us.",
     "alt": "Forged balcony railing",
-    "distances": "How far we are from you",
-    "note": "We install throughout Poland, also in places without a page of their own. Call us and ask about your town.",
-    "free": "Free delivery up to {{radius}} km"
+    "distances": "Distance from the workshop",
+    "note": "The cities in the drawing are examples. One rate applies throughout Poland: delivery within {{radius}} km of the workshop is free, and each further kilometre costs PLN 2.50.",
+    "free": "Free delivery within {{radius}} km",
+    "poland": "All of Poland",
+    "polandText": "delivery and installation",
+    "abroad": "Abroad",
+    "abroadText": "delivery quoted individually",
+    "abroadOrder": {
+      "title": "Orders from abroad",
+      "steps": [
+        {
+          "title": "Enquiry",
+          "text": "Describe what you need and give the approximate dimensions, your city and country. You can email photos of the site or of a pattern you like."
+        },
+        {
+          "title": "Design and quote",
+          "text": "We prepare a design and a quote that already includes the cost of delivery. Production starts once you approve them."
+        },
+        {
+          "title": "Production and delivery",
+          "text": "We deliver the finished order to the address you give us."
+        }
+      ]
+    }
   },
   "cityPage": {
     "workshopPlace": "Hryniewicze",
@@ -31,14 +52,15 @@
       "free": "free",
       "freeTransport": "free transport",
       "cost": "× PLN 2.50 = PLN {{cost}}",
-      "note": "Delivery within {{radius}} km of the workshop is free. Beyond that we charge PLN 2.50 for each further kilometre.",
+      "note": "Delivery within {{radius}} km of the workshop is free. Each further kilometre costs PLN 2.50.",
       "quoteLink": "See how our quotes work"
     },
     "faq": {
       "title": "Frequently asked questions"
     },
     "relatedCities": {
-      "title": "We also serve"
+      "title": "We also serve",
+      "all": "All of Poland and abroad"
     }
   }
 }

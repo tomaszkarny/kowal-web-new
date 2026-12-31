@@ -2,7 +2,7 @@
   "siteTitle": "Tadeusz Karny Artistic Blacksmith",
   "siteDescription": "Artistic blacksmithing – bespoke gates, railings, fences and decorative ironwork.",
   "heroTitle": "Artistic Blacksmithing Workshop Tadeusz Karny",
-  "heroDescription": "We forge gates, railings, fences and grilles to measure. Our workshop is in Hryniewicze near Białystok.",
+  "heroDescription": "We forge made-to-measure gates, railings, fences and grilles near Białystok, Poland, and deliver them across the country and abroad.",
   "seeOurWork": "See our work",
   "craft": "artistic blacksmithing",
   "menu": "Menu",
@@ -11,7 +11,7 @@
   "about": "About",
   "gallery": "Gallery",
   "contact": "Contact",
-  "cities": "Cities",
+  "cities": "Delivery",
   "faq": "FAQ",
   "gates": "Iron gates",
   "fences": "Fences",
@@ -49,7 +49,9 @@
     "experience": "We have been forging for over 30 years and have completed over 500 projects. Every piece is made by hand in our workshop.",
     "project": "We work from our own designs and from designs our clients bring. We help you choose a pattern that suits the house and the rest of the fence.",
     "finish": "We protect the steel against corrosion with paint or galvanising. You choose the colour, for example classic black, silver or antique gold.",
-    "quoteLink": "See how our quotes work"
+    "delivery": "We accept orders from all over Poland, including delivery and installation. We also work for customers in other countries and deliver the finished pieces to their address.",
+    "quoteLink": "See how our quotes work",
+    "deliveryLink": "Delivery in Poland and abroad"
   },
   "notFoundTitle": "This page does not exist",
   "notFoundMessage": "The address may have changed or contain a typo. Were you looking for one of these pages?",

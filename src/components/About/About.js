@@ -10,12 +10,13 @@ import {
   SplitContainer,
   TextAnchor,
   TextLink,
+  TextLinks,
 } from 'components/Cities/styles'
 import { ContactBlock } from 'components/Contact/ContactBlock'
 import { PageHero } from 'components/common/PageHero'
 import { GOOGLE_REVIEWS_URL } from 'consts/contactDetails'
 
-import { Craft, PhotoSplit, PlaceLinks, Places } from './About.styles'
+import { Craft, PhotoSplit, Places } from './About.styles'
 import { HeatFilm } from './HeatFilm'
 
 export function About() {
@@ -83,7 +84,7 @@ export function About() {
                 <li key={place}>{place}</li>
               ))}
             </Places>
-            <PlaceLinks>
+            <TextLinks>
               <TextLink to="/gallery/">{t('places.gallery')}</TextLink>
               <TextAnchor
                 href={GOOGLE_REVIEWS_URL}
@@ -92,7 +93,7 @@ export function About() {
               >
                 {t('places.reviews')}
               </TextAnchor>
-            </PlaceLinks>
+            </TextLinks>
           </div>
         </SplitContainer>
       </CitySection>

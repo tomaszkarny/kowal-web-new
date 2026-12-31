@@ -132,7 +132,7 @@ export function Head({ location, pageContext }) {
                 {
                   question: 'Do you install railings throughout Poland?',
                   answer:
-                    'Yes, we provide professional installation of all our railings. Our installation team operates throughout Poland, with free transport within 50km of Bialystok.',
+                    'Yes, we provide professional installation of all our railings. Our installation team operates throughout Poland.',
                 },
                 {
                   question: 'What railing styles do you offer?',
@@ -159,7 +159,7 @@ export function Head({ location, pageContext }) {
                 {
                   question: 'Czy montujecie balustrady w calej Polsce?',
                   answer:
-                    'Tak, zapewniamy profesjonalny montaz wszystkich naszych balustrad. Nasza ekipa montazowa dziala na terenie calej Polski, z bezplatnym transportem do 50km od Bialymstoku.',
+                    'Tak, zapewniamy profesjonalny montaz wszystkich naszych balustrad. Nasza ekipa montazowa dziala na terenie calej Polski.',
                 },
                 {
                   question: 'Jakie style balustrad oferujecie?',

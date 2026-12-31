@@ -9,6 +9,7 @@ import { GlobalStyles } from 'components/common/GlobalStyles'
 // Import moved to individual page components
 
 import { MainNav } from 'components/Layout/MainNav/MainNav'
+import { ForeignNote } from 'components/Layout/ForeignNote'
 import { Footer } from 'components/Layout/Footer/Footer'
 
 import { LayoutContent } from 'components/Layout/Layout.styles'
@@ -47,7 +48,10 @@ export function Layout({ children }) {
 
       <MainNav />
 
-      <LayoutContent>{children}</LayoutContent>
+      <LayoutContent>
+        <ForeignNote />
+        {children}
+      </LayoutContent>
       <Footer />
     </ThemeProvider>
   )

@@ -88,3 +88,12 @@ export const TextLink = styled(Link)(linkStyles)
 
 /** Phone, e-mail and links that leave the site */
 export const TextAnchor = styled.a(linkStyles)
+
+/** A few links next to each other below a text */
+export const TextLinks = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  font-size: 1.125rem;
+  line-height: 1.65;
+`
