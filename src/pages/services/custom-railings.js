@@ -127,7 +127,7 @@ export function Head({ location, pageContext }) {
                 {
                   question: 'How long does it take to make custom railings?',
                   answer:
-                    'Standard completion time is 2-3 weeks from design approval. For larger projects (whole staircases or balconies) the time may extend to 4-5 weeks.',
+                    'Standard completion time is 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand, the deadline may extend to 8–10 weeks. We inform clients of this in advance.',
                 },
                 {
                   question: 'Do you install railings throughout Poland?',
@@ -152,9 +152,9 @@ export function Head({ location, pageContext }) {
                     'Cena balustrad kutych zalezy od dlugosci, zlozonosci wzoru i miejsca montazu. Kazda balustrada jest indywidualnie wyceniana. Oferujemy darmowa wycene po konsultacji i pomiarach na miejscu.',
                 },
                 {
-                  question: 'Jak dlugo trwa wykonanie balustrady?',
+                  question: 'Jak długo trwa wykonanie balustrady?',
                   answer:
-                    'Standardowy czas realizacji to 2-3 tygodnie od zatwierdzenia projektu. Dla wiekszych projektow (cale klatki schodowe lub balkony) czas moze sie wydluzyc do 4-5 tygodni.',
+                    'Standardowy czas realizacji to 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. W przypadku bardzo rozbudowanych projektów lub spiętrzenia zamówień termin może się wydłużyć do 8–10 tygodni. Informujemy o tym z wyprzedzeniem.',
                 },
                 {
                   question: 'Czy montujecie balustrady w calej Polsce?',

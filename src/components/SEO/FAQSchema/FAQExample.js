@@ -26,7 +26,7 @@ export function FAQExample({ pathname }) {
   const builderFAQs = createFAQList([
     [
       t('faq.q3', 'What is your typical project timeline?'),
-      t('faq.a3', 'Project timelines vary based on complexity, typically 2-6 weeks.')
+      t('faq.a3', 'Project timelines vary based on complexity, typically 4–6 weeks.')
     ],
     [
       t('faq.q4', 'Do you provide custom design services?'),

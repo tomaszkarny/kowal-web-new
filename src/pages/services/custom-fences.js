@@ -87,7 +87,7 @@ export function Head({ location, pageContext }) {
                 {
                   question: 'How long does it take to make a custom fence?',
                   answer:
-                    'Standard completion time is 2-4 weeks from design approval. For larger orders (over 50m) the time may extend to 6 weeks.',
+                    'Standard completion time is 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand, the deadline may extend to 8–10 weeks. We inform clients of this in advance.',
                 },
                 {
                   question: 'Do you offer fence installation?',
@@ -114,7 +114,7 @@ export function Head({ location, pageContext }) {
                 {
                   question: 'Jak długo trwa wykonanie ogrodzenia na zamówienie?',
                   answer:
-                    'Standardowy czas realizacji to 2-4 tygodnie od zatwierdzenia projektu. Dla większych zamówień (powyżej 50mb) czas może się wydłużyć do 6 tygodni.',
+                    'Standardowy czas realizacji to 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. W przypadku bardzo rozbudowanych projektów lub spiętrzenia zamówień termin może się wydłużyć do 8–10 tygodni. Informujemy o tym z wyprzedzeniem.',
                 },
                 {
                   question: 'Czy oferujecie montaż ogrodzeń?',

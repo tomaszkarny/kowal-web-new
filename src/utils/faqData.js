@@ -37,7 +37,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: "Jak długo trwa realizacja zamówienia na ogrodzenie kute?",
-        answer: "Czas realizacji ogrodzenia kutego wynosi zazwyczaj 3-6 tygodni w zależności od wielkości zamówienia i stopnia skomplikowania projektu. Dokładny termin ustalamy indywidualnie po zapoznaniu się z projektem."
+        answer: "Czas realizacji ogrodzenia kutego wynosi zazwyczaj 4–6 tygodni w zależności od wielkości zamówienia i stopnia skomplikowania projektu. Dokładny termin ustalamy indywidualnie po zapoznaniu się z projektem."
       },
       {
         question: "Czy oferujecie montaż wyrobów kowalskich?",
@@ -57,7 +57,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: "Jak zamówić ogrodzenie kute na wymiar?",
-        answer: "Proces zamówienia ogrodzenia kutego obejmuje: wizję lokalną i pomiary, przygotowanie indywidualnego projektu, przedstawienie wyceny, akceptację i rozpoczęcie produkcji (3-6 tygodni), transport oraz profesjonalny montaż z gwarancją."
+        answer: "Proces zamówienia ogrodzenia kutego obejmuje: wizję lokalną i pomiary, przygotowanie indywidualnego projektu, przedstawienie wyceny, akceptację i rozpoczęcie produkcji (4–6 tygodni), transport oraz profesjonalny montaż z gwarancją."
       },
       {
         question: "Jaka automatyka do bram kutych jest najlepsza?",
@@ -101,7 +101,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: 'Jak długo trwa wykonanie bramy lub balustrady na zamówienie?',
-        answer: 'Czas realizacji bramy lub balustrady na zamówienie wynosi zazwyczaj od 2 do 6 tygodni, w zależności od złożoności projektu, wymiarów i ilości elementów dekoracyjnych. Proces rozpoczynamy od konsultacji i ustalenia projektu, następnie przechodzimy do produkcji i wykończenia. Dokładny termin realizacji ustalamy indywidualnie podczas rozmowy.',
+        answer: 'Czas realizacji bramy lub balustrady na zamówienie wynosi zazwyczaj 4–6 tygodni, w zależności od złożoności projektu, wymiarów i ilości elementów dekoracyjnych. Proces rozpoczynamy od konsultacji i ustalenia projektu, następnie przechodzimy do produkcji i wykończenia. Dokładny termin realizacji ustalamy indywidualnie podczas rozmowy.',
       },
       {
         question: 'Czy wykonujecie montaż bram i balustrad w całej Polsce?',
@@ -152,7 +152,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: "How long does it take to complete a wrought iron fence order?",
-        answer: "Wrought iron fence completion typically takes 3-6 weeks depending on order size and design complexity. We establish exact timelines individually after reviewing the project."
+        answer: "Wrought iron fence completion typically takes 4–6 weeks depending on order size and design complexity. We establish exact timelines individually after reviewing the project."
       },
       {
         question: "Do you offer installation of blacksmith products?",
@@ -172,7 +172,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: "How to order a custom wrought iron fence?",
-        answer: "The custom fence ordering process includes: on-site visit and measurements, preparation of an individual design, presenting the quote, approval and starting production (3-6 weeks), transport, and professional installation with warranty."
+        answer: "The custom fence ordering process includes: on-site visit and measurements, preparation of an individual design, presenting the quote, approval and starting production (4–6 weeks), transport, and professional installation with warranty."
       },
       {
         question: "What is the best automation for wrought iron gates?",
@@ -216,7 +216,7 @@ export const getFAQData = (language, page) => {
       },
       {
         question: 'How long does it take to make a custom gate or railing?',
-        answer: 'The production time for a custom gate or railing typically ranges from 2 to 6 weeks, depending on the complexity of the design, dimensions, and number of decorative elements. We begin with a consultation to finalize the design, then proceed to production and finishing. The exact timeline is determined individually during our initial conversation.',
+        answer: 'The production time for a custom gate or railing is typically 4–6 weeks, depending on the complexity of the design, dimensions, and number of decorative elements. We begin with a consultation to finalize the design, then proceed to production and finishing. The exact timeline is determined individually during our initial conversation.',
       },
       {
         question: 'Do you install gates and railings throughout Poland?',

@@ -107,7 +107,7 @@ export const getHowToSchemaData = (language, schemaType, businessName, phoneNumb
       "name": t('howTo.ordering.name'),
       "description": t('howTo.ordering.description'),
       "image": `${websiteUrl}/images/anvil_2.webp`,
-      "totalTime": "PT4W",
+      "totalTime": "P6W",
       "estimatedCost": {
         "@type": "MonetaryAmount",
         "currency": "PLN",

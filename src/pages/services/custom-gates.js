@@ -124,7 +124,7 @@ export function Head({ location, pageContext }) {
                 {
                   question: 'How does the double-leaf gate ordering process work?',
                   answer:
-                    'The process includes: consultation and measurements, design preparation, approval, workshop production (3-4 weeks), transport and professional installation. We offer free quotes.',
+                    'The process includes: consultation and measurements, design preparation, approval, workshop production (4–6 weeks), transport and professional installation. We offer free quotes.',
                 },
                 {
                   question: 'How does wrought iron gate installation work?',
@@ -139,7 +139,7 @@ export function Head({ location, pageContext }) {
                 {
                   question: 'How long does it take to make a wrought iron gate?',
                   answer:
-                    'Standard completion time for a wrought iron gate is 3-4 weeks from design approval. During summer season the time may extend to 5-6 weeks due to higher order volume.',
+                    'Standard completion time for a wrought iron gate is 4–6 weeks from design approval and deposit payment. For very large projects or during peak demand, the deadline may extend to 8–10 weeks. We inform clients of this in advance.',
                 },
                 {
                   question: 'Do you install gate automation?',
@@ -181,7 +181,7 @@ export function Head({ location, pageContext }) {
                 {
                   question: 'Jak wygląda proces zamówienia bramy dwuskrzydłowej?',
                   answer:
-                    'Proces obejmuje: konsultację i pomiary, przygotowanie projektu, akceptację, wykonanie w warsztacie (3-4 tygodnie), transport i profesjonalny montaż. Oferujemy darmową wycenę.',
+                    'Proces obejmuje: konsultację i pomiary, przygotowanie projektu, akceptację, wykonanie w warsztacie (4–6 tygodni), transport i profesjonalny montaż. Oferujemy darmową wycenę.',
                 },
                 {
                   question: 'Jak wygląda montaż bram kutych?',
@@ -196,7 +196,7 @@ export function Head({ location, pageContext }) {
                 {
                   question: 'Jak długo trwa wykonanie bramy kutej?',
                   answer:
-                    'Standardowy czas realizacji bramy kutej to 3-4 tygodnie od zatwierdzenia projektu. W sezonie letnim czas może się wydłużyć do 5-6 tygodni ze względu na większą ilość zamówień.',
+                    'Standardowy czas realizacji bramy kutej to 4–6 tygodni od zatwierdzenia projektu i wpłaty zaliczki. W przypadku bardzo rozbudowanych projektów lub spiętrzenia zamówień termin może się wydłużyć do 8–10 tygodni. Informujemy o tym z wyprzedzeniem.',
                 },
                 {
                   question: 'Czy montujecie automatykę do bram?',
