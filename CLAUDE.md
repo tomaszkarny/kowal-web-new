@@ -73,7 +73,6 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
    - Code splitting at route level
    - No service worker. Keep `gatsby-plugin-remove-serviceworker`: it publishes a `/sw.js` that removes the old worker (left by `gatsby-plugin-offline`) from returning visitors' browsers
    - Lazy loading for gallery images
-   - Web Vitals monitoring
 
 6. **Data Management**:
    - City data centralized in `src/data/cities.js`
