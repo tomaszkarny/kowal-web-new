@@ -18,6 +18,7 @@ import { HowToSchema } from 'components/SEO/HowToSchema'
 import { ServiceSchema } from 'components/SEO/ServiceSchema'
 import { RailingDrawing } from 'components/Services/RailingDrawing'
 import { ServicePage } from 'components/Services/ServicePage'
+import { FactList } from 'components/common/FactList'
 import { PhotoTopics } from 'components/common/PhotoTopics'
 import { WEBSITE_URL } from 'consts/contactDetails'
 
@@ -25,7 +26,15 @@ import { WEBSITE_URL } from 'consts/contactDetails'
 import servicesPL from '../../../locales/pl/services.json'
 import servicesEN from '../../../locales/en/services.json'
 
-function CustomRailingsPage({ data }) {
+// Types of railings with the groups of photos that show them in the gallery
+const GALLERY_GROUPS = {
+  staircase: 'stairs',
+  balcony: 'balconies',
+  interior: 'mezzanines',
+  exterior: 'outdoor',
+}
+
+function CustomRailingsPage({ data, pageContext }) {
   const { t } = useTranslation('services')
 
   return (
@@ -34,6 +43,8 @@ function CustomRailingsPage({ data }) {
       hero={data.hero}
       heroFocus="40%"
       photos={data.photos.nodes}
+      guide={pageContext.guide}
+      guidePhotos={data.guidePhotos.nodes}
       photoRows={[3, 3, 3]}
     >
       <CitySection>
@@ -41,14 +52,18 @@ function CustomRailingsPage({ data }) {
           <CityTitle>{t('railings.types.title')}</CityTitle>
           <PhotoTopics
             headingLevel="h3"
-            topics={['staircase', 'balcony', 'interior', 'exterior'].map(
-              type => ({
-                heading: t(`railings.types.${type}.title`),
-                paragraphs: [t(`railings.types.${type}.text`)],
-                photo: data[type],
-                alt: t(`railings.types.${type}.alt`),
-              })
-            )}
+            topics={Object.entries(GALLERY_GROUPS).map(([type, group]) => ({
+              heading: t(`railings.types.${type}.title`),
+              paragraphs: [t(`railings.types.${type}.text`)],
+              photo: data[type],
+              alt: t(`railings.types.${type}.alt`),
+              links: [
+                {
+                  to: `/gallery/wrought-iron-railings/#${group}`,
+                  label: t(`railings.types.${type}.link`),
+                },
+              ],
+            }))}
           />
         </CityContainer>
       </CitySection>
@@ -57,6 +72,9 @@ function CustomRailingsPage({ data }) {
           <div>
             <CityTitle $mb="1rem">{t('railings.safety.title')}</CityTitle>
             <CityText>{t('railings.safety.text')}</CityText>
+            <FactList
+              items={t('railings.safety.facts', { returnObjects: true })}
+            />
           </div>
           <RailingDrawing
             height={t('railings.safety.height')}
@@ -133,7 +151,7 @@ export function Head({ location, pageContext }) {
 }
 
 export const query = graphql`
-  query ($language: String!) {
+  query ($language: String!, $guideImages: [String]!) {
     hero: file(relativePath: { eq: "gallery/balustrades/exterior/Balustrades_26.jpg" }) {
       childImageSharp {
         ...PageHeroPhoto
@@ -154,7 +172,7 @@ export const query = graphql`
         ...TopicPhoto
       }
     }
-    exterior: file(relativePath: { eq: "gallery/balustrades/exterior/Balustrades_25.jpg" }) {
+    exterior: file(relativePath: { eq: "gallery/balustrades/exterior/Balustrades_19.JPG" }) {
       childImageSharp {
         ...TopicPhoto
       }
@@ -164,8 +182,8 @@ export const query = graphql`
         relativePath: {
           in: [
             "gallery/balustrades/exterior/Balustrades_7.JPG"
-            "gallery/balustrades/exterior/Balustrades_19.JPG"
             "gallery/balustrades/exterior/Balustrades_20.JPG"
+            "gallery/balustrades/exterior/Balustrades_25.jpg"
             "gallery/balustrades/exterior/Balustrades_30.JPG"
             "gallery/balustrades/interior/interior_balustrades_1.JPG"
             "gallery/balustrades/interior/interior_balustrades_3.JPG"
@@ -179,6 +197,19 @@ export const query = graphql`
     ) {
       nodes {
         ...GalleryPhoto
+      }
+    }
+    guidePhotos: allFile(
+      filter: {
+        sourceInstanceName: { eq: "images" }
+        relativePath: { in: $guideImages }
+      }
+    ) {
+      nodes {
+        relativePath
+        childImageSharp {
+          ...TopicPhoto
+        }
       }
     }
     locales: allLocale(filter: { language: { eq: $language } }) {

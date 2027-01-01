@@ -17,16 +17,19 @@
       "classic": {
         "title": "Klasyczne",
         "text": "Groty, łuki i zwoje w tradycyjnym układzie. Pasują do zabytkowych budynków i klasycznych domów.",
+        "link": "Zdjęcia klasycznych ogrodzeń",
         "alt": "Klasyczne przęsło z łukiem, grotami i zwojami na ceglanym murku"
       },
       "modern": {
         "title": "Nowoczesne",
         "text": "Proste pręty i geometryczny rytm, bez ozdób. Do współczesnej architektury.",
+        "link": "Zdjęcia nowoczesnych ogrodzeń",
         "alt": "Ogrodzenie z prostych prętów między ceglanymi słupkami"
       },
       "decorative": {
         "title": "Ozdobne",
         "text": "Motywy roślinne, zwierzęce albo abstrakcyjne, kute ręcznie.",
+        "link": "Zdjęcia ozdobnych ogrodzeń",
         "alt": "Ozdobne przęsło ze zwojami i kutymi liśćmi między ceglanymi słupkami"
       }
     },
@@ -145,7 +148,8 @@
             "title": "Napęd",
             "text": "Nice, FAAC lub BFT"
           }
-        ]
+        ],
+        "link": "Zdjęcia bram dwuskrzydłowych"
       },
       "sliding": {
         "title": "Bramy przesuwne",
@@ -164,7 +168,8 @@
             "title": "Napęd",
             "text": "cichy, z fotokomórkami"
           }
-        ]
+        ],
+        "link": "Zdjęcia bram przesuwnych"
       }
     },
     "styles": {
@@ -177,11 +182,13 @@
       "modern": {
         "title": "Nowoczesne",
         "text": "Proste pręty i geometryczne podziały. Dobrze wyglądają przy współczesnej architekturze.",
+        "link": "Zdjęcia nowoczesnych bram",
         "alt": "Brama z prostych prętów w szerokich nitowanych ramach"
       },
       "artNouveau": {
         "title": "Secesyjne",
         "text": "Motywy roślinne i płynne, organiczne linie. Każdy liść i każde źdźbło kujemy ręcznie.",
+        "link": "Zdjęcia bram z motywem roślinnym",
         "alt": "Brama z kutych trzcin i pałek wodnych przed domem"
       }
     },
@@ -258,27 +265,41 @@
       "staircase": {
         "title": "Schodowe",
         "text": "Balustrady z poręczami na całe klatki schodowe, wygodne i bezpieczne.",
+        "link": "Zdjęcia balustrad schodowych",
         "alt": "Kuta balustrada kręconych schodów w salonie"
       },
       "balcony": {
         "title": "Balkonowe",
         "text": "Wzór dobieramy do elewacji budynku.",
+        "link": "Zdjęcia balustrad balkonowych",
         "alt": "Zaokrąglona balustrada balkonowa ze zwojami"
       },
       "interior": {
         "title": "Do wnętrz",
         "text": "Na schody, antresole i galerie.",
+        "link": "Zdjęcia balustrad antresol",
         "alt": "Balustrada galerii w domu, ze zwojami i drewnianą poręczą"
       },
       "exterior": {
         "title": "Zewnętrzne",
         "text": "Na tarasy i schody przed domem. Odporne na pogodę.",
-        "alt": "Balustrada tarasu z pionowych prętów i ozdobnych zwojów"
+        "link": "Zdjęcia balustrad zewnętrznych",
+        "alt": "Balustrada schodów wejściowych z kutych trzcin i pałek wodnych"
       }
     },
     "safety": {
       "title": "Bezpieczna wysokość i odstępy",
-      "text": "Balustrada ma co najmniej 110 cm wysokości, a odstępy między tralkami najwyżej 12 cm. Jeśli w domu są małe dzieci, możemy dodać kolejne zabezpieczenia.",
+      "text": "Najmniejsze dozwolone wymiary zależą od budynku. Te z rysunku obowiązują w budynkach wielorodzinnych i publicznych, ale polecamy je także w domu, zwłaszcza gdy są w nim małe dzieci.",
+      "facts": [
+        {
+          "title": "Dom jednorodzinny",
+          "text": "co najmniej 90 cm wysokości, odstępów przepisy nie określają"
+        },
+        {
+          "title": "Budynek wielorodzinny lub publiczny",
+          "text": "co najmniej 110 cm wysokości, odstępy do 12 cm"
+        }
+      ],
       "height": "min. 110 cm",
       "gap": "maks. 12 cm",
       "drawing": "Rysunek balustrady na schodach: wysokość co najmniej 110 cm, odstęp między tralkami najwyżej 12 cm"

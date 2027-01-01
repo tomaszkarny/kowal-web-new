@@ -80,6 +80,10 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
 6. **Data Management**:
    - City data centralized in `src/data/cities.js`
    - City page texts, FAQ, SEO titles and photo choices (PL/EN) live in `src/data/cityContent/{city}.js`, not in `locales/`; the build fails when a text or photo is missing
+   - Service page components are in `src/templates/services/`. Their guides ("Co ustalić, zanim zamówisz bramę") are data in `src/data/serviceGuides/` (PL/EN, the kinds of blocks are described in `index.js`), shown by `components/Services/ServiceGuide`
+   - Gallery category pages are divided into groups in `src/data/galleryGroups.js`. Every photo in `gallery/gates`, `balustrades` and `fences` needs a group and a caption in both `gallery.json` files, otherwise the build stops. Photos that are not to be shown go to `src/assets/images/not-shown/`
+   - Group and chapter ids are linked from other pages (`/gallery/wrought-iron-gates/#sliding`, `/services/custom-gates/#motor`), so when renaming one, search for the old id
+   - Dimensions required by Polish law (gate, wicket, spearheads, fence and railing heights) come from the technical conditions in force since 1 December 2026 (Dz.U. 2026 poz. 1579). They appear in the guides, in `galleryGroups.js`, `cityContent/` and `locales/*/services.json`: when the law changes, update all of them
    - Powder coating is the standard finish. Hot-dip galvanising is done only on request, so no text may present it as standard or call a product galvanised
    - Distance calculations in `src/utils/cityDistanceCalculator.js`
    - The workshop delivers and installs throughout Poland and also delivers abroad. The cities are only examples: texts must not suggest that nobody else is served. No prices on the site, delivery rates included: every order is quoted individually. `/cities/` (menu: "Transport") is the page about delivery

@@ -34,6 +34,10 @@ function Picture({ photo, sizes, alt, loading, priority }) {
   )
 }
 
+// Photos that do not wait for the rest of the page. In rows that start off the
+// screen all of them wait.
+const FIRST_PHOTOS = 6
+
 /**
  * Photos in rows of equal height
  *
@@ -51,7 +55,11 @@ export function PhotoRows({ photos, onOpen, eager = 0, rows }) {
   const rowHeights = rows && getRowHeights(ratios, rows)
 
   return (
-    <Rows $isOpenEnded={!rows} $isLoading={!isPageLoaded}>
+    <Rows
+      $isOpenEnded={!rows}
+      $isLoading={!isPageLoaded}
+      $first={eager > 0 ? FIRST_PHOTOS : 0}
+    >
       {photos.map(({ id, photo, alt }, index) => {
         const picture = (
           <Picture

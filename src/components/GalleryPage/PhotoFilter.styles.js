@@ -47,6 +47,7 @@ export const Filter = styled.button`
   font: inherit;
   font-size: 1.0625em;
   line-height: 1.4;
+  text-decoration: none;
   cursor: pointer;
   ${heatOnHover}
 

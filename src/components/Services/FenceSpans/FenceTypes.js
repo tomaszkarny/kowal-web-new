@@ -8,6 +8,7 @@ import {
   CityText,
   CityTitle,
   FORGE_COLORS,
+  TextLink,
 } from 'components/Cities/styles'
 
 import { FenceSpan } from './FenceSpan'
@@ -38,6 +39,11 @@ export function FenceTypes({ photos }) {
               />
               <TypeTitle as="h3">{t(`fences.types.${type}.title`)}</TypeTitle>
               <CityText>{t(`fences.types.${type}.text`)}</CityText>
+              <CityText>
+                <TextLink to={`/gallery/wrought-iron-fences/#${type}`}>
+                  {t(`fences.types.${type}.link`)}
+                </TextLink>
+              </CityText>
             </Type>
           ))}
         </Types>

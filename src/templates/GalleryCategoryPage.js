@@ -1,10 +1,9 @@
-import React, { useMemo, useState } from 'react'
+import React from 'react'
 import { graphql } from 'gatsby'
 import { Link, useTranslation } from 'gatsby-plugin-react-i18next'
 
 import { CityCtaButton } from 'components/Cities/CtaButton'
 import {
-  CityContainer,
   CitySection,
   CityTitle,
   FORGE_COLORS,
@@ -12,15 +11,13 @@ import {
   TextLink,
 } from 'components/Cities/styles'
 import { ContactBlock } from 'components/Contact/ContactBlock'
-import { getGalleryPhotos } from 'components/GalleryPage/galleryPhotos'
+import { GalleryGroups } from 'components/GalleryPage/GalleryGroups'
 import { Layout } from 'components/Layout/Layout'
 import { BreadcrumbSchema } from 'components/SEO/BreadcrumbSchema'
 import { EnhancedSEO } from 'components/SEO/EnhancedSEO'
 import { FAQSchema } from 'components/SEO/FAQSchema'
 import { HeroActions } from 'components/common/PageHero'
 import { PageHeader } from 'components/common/PageHeader'
-import { PhotoLightbox } from 'components/common/PhotoLightbox'
-import { PhotoRows } from 'components/common/PhotoRows'
 import { QuestionList } from 'components/common/QuestionList'
 import { WEBSITE_URL } from 'consts/contactDetails'
 import { detectLanguageForSEO } from 'utils/seoLanguageDetection'
@@ -44,14 +41,11 @@ const SERVICE_PAGES = {
   fences: '/services/custom-fences/',
 }
 
-function GalleryCategoryPageTemplate({ data, pageContext: { category } }) {
+function GalleryCategoryPageTemplate({
+  data,
+  pageContext: { category, groups },
+}) {
   const { t } = useTranslation(['gallery', 'faq'])
-  const [openPhoto, setOpenPhoto] = useState(null)
-
-  const photos = useMemo(
-    () => getGalleryPhotos(data.files.nodes, t),
-    [data.files, t]
-  )
 
   return (
     <Layout>
@@ -67,16 +61,7 @@ function GalleryCategoryPageTemplate({ data, pageContext: { category } }) {
         </HeroActions>
       </PageHeader>
 
-      <CitySection style={{ paddingTop: 0 }}>
-        <CityContainer>
-          <PhotoRows photos={photos} onOpen={setOpenPhoto} eager={3} />
-        </CityContainer>
-      </CitySection>
-      <PhotoLightbox
-        photos={photos}
-        index={openPhoto}
-        onChange={setOpenPhoto}
-      />
+      <GalleryGroups groups={groups} files={data.files.nodes} />
 
       <CitySection $bg={FORGE_COLORS.sectionBg}>
         <SplitContainer>
@@ -134,11 +119,12 @@ export function Head({ location, pageContext }) {
 export default GalleryCategoryPageTemplate
 
 export const query = graphql`
-  query GalleryCategoryQuery($language: String!, $photoPattern: String!) {
+  query GalleryCategoryQuery($language: String!, $photoNames: [String]!) {
     files: allFile(
       filter: {
         sourceInstanceName: { eq: "images" }
-        relativePath: { regex: $photoPattern }
+        relativeDirectory: { regex: "/^gallery/" }
+        name: { in: $photoNames }
       }
     ) {
       nodes {

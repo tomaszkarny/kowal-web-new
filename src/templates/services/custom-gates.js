@@ -18,7 +18,10 @@ import { WEBSITE_URL } from 'consts/contactDetails'
 import servicesPL from '../../../locales/pl/services.json'
 import servicesEN from '../../../locales/en/services.json'
 
-function CustomGatesPage({ data }) {
+// Styles with a group of their own in the gallery
+const GALLERY_GROUPS = { modern: 'modern', artNouveau: 'floral' }
+
+function CustomGatesPage({ data, pageContext }) {
   const { t } = useTranslation('services')
 
   return (
@@ -27,6 +30,8 @@ function CustomGatesPage({ data }) {
       hero={data.hero}
       heroFocus="24%"
       photos={data.photos.nodes}
+      guide={pageContext.guide}
+      guidePhotos={data.guidePhotos.nodes}
       photoRows={[2, 4]}
       hasProcess={false}
     >
@@ -41,6 +46,12 @@ function CustomGatesPage({ data }) {
               paragraphs: [t(`gates.styles.${style}.text`)],
               photo: data[style],
               alt: t(`gates.styles.${style}.alt`),
+              links: GALLERY_GROUPS[style] && [
+                {
+                  to: `/gallery/wrought-iron-gates/#${GALLERY_GROUPS[style]}`,
+                  label: t(`gates.styles.${style}.link`),
+                },
+              ],
             }))}
           />
         </CityContainer>
@@ -115,7 +126,7 @@ export function Head({ location, pageContext }) {
 }
 
 export const query = graphql`
-  query ($language: String!) {
+  query ($language: String!, $guideImages: [String]!) {
     hero: file(relativePath: { eq: "cities/hero-gates.png" }) {
       childImageSharp {
         ...PageHeroPhoto
@@ -153,6 +164,19 @@ export const query = graphql`
     ) {
       nodes {
         ...GalleryPhoto
+      }
+    }
+    guidePhotos: allFile(
+      filter: {
+        sourceInstanceName: { eq: "images" }
+        relativePath: { in: $guideImages }
+      }
+    ) {
+      nodes {
+        relativePath
+        childImageSharp {
+          ...TopicPhoto
+        }
       }
     }
     locales: allLocale(filter: { language: { eq: $language } }) {

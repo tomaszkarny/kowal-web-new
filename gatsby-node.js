@@ -9,6 +9,8 @@ const fs = require('fs')
 const path = require('path')
 const { CITIES } = require('./src/data/cities')
 const { getCityContent } = require('./src/data/cityContent')
+const { GALLERY_GROUPS } = require('./src/data/galleryGroups')
+const { SERVICE_GUIDES, getGuideImages } = require('./src/data/serviceGuides')
 const { processCityData } = require('./src/utils/cityDistanceCalculator')
 const { keepNameAndPhone, keepTogether } = require('./src/utils/polishTypography')
 
@@ -29,6 +31,19 @@ exports.createResolvers = ({ createResolvers }) => {
     },
   })
 }
+
+// The same for texts that reach their pages through the context
+const keepTextsTogether = (texts, language) => {
+  const keep = language === 'pl' ? keepTogether : keepNameAndPhone
+  return JSON.parse(keep(JSON.stringify(texts)))
+}
+
+// Paths below src/assets/images, spelled as on the disk. On a Mac
+// fs.existsSync finds photo.JPG also under the name photo.jpg, GraphQL and
+// Netlify do not.
+const IMAGE_PATHS = fs.readdirSync(path.resolve('./src/assets/images'), {
+  recursive: true,
+})
 
 // Validation function for city data
 const validateCityData = (city, reporter) => {
@@ -80,6 +95,77 @@ const getCityPageContent = (city, language, reporter) => {
       : content
 
   return { content: texts, heroImage, topicImages }
+}
+
+// Guide for one service page, with the paths of its photos
+const getServiceGuide = (service, language, reporter) => {
+  const guide = SERVICE_GUIDES[service][language]
+  const guideImages = getGuideImages(guide)
+
+  guideImages
+    .filter(image => !IMAGE_PATHS.includes(image))
+    .forEach(image => {
+      reporter.panicOnBuild(`Guide ${service} (${language}) uses a missing photo: ${image}`)
+    })
+
+  return { guide: keepTextsTogether(guide, language), guideImages }
+}
+
+// Names of the photos that have to be in some group of a gallery page
+const getGalleryPhotoNames = ({ imageDir, imagePrefix }) =>
+  IMAGE_PATHS.filter(
+    image =>
+      image.startsWith(`gallery/${imageDir}/`) ||
+      image.startsWith(`gallery/${imagePrefix}`)
+  )
+    .filter(image => path.extname(image))
+    .map(image => path.parse(image).name)
+
+// Every photo needs a place in the galleries and a caption. Without this check
+// a new one would silently not appear.
+const validateGalleryGroups = (categories, reporter) => {
+  const galleryNames = IMAGE_PATHS.filter(image => image.startsWith('gallery/')).map(
+    image => path.parse(image).name
+  )
+  const shown = Object.values(GALLERY_GROUPS)
+    .flat()
+    .flatMap(({ rows }) => rows.flat())
+
+  categories
+    .flatMap(getGalleryPhotoNames)
+    .filter(name => !shown.includes(name))
+    .forEach(name => {
+      reporter.panicOnBuild(`Photo ${name} is in no group in src/data/galleryGroups.js`)
+    })
+
+  shown
+    .filter(name => !galleryNames.includes(name))
+    .forEach(name => {
+      reporter.panicOnBuild(`src/data/galleryGroups.js uses a missing photo: ${name}`)
+    })
+
+  const LANGUAGES = ['pl', 'en']
+  LANGUAGES.forEach(language => {
+    const { images } = JSON.parse(
+      fs.readFileSync(path.resolve(`./locales/${language}/gallery.json`), 'utf8')
+    )
+    shown
+      .filter(name => !images[name])
+      .forEach(name => {
+        reporter.panicOnBuild(`Photo ${name} has no caption in locales/${language}/gallery.json`)
+      })
+  })
+}
+
+// Groups of photos for one gallery page, in one language
+const getGalleryContent = (category, language) => {
+  const groups = GALLERY_GROUPS[category].map(({ id, rows, [language]: texts }) => ({
+    id,
+    rows,
+    ...keepTextsTogether(texts, language),
+  }))
+
+  return { groups, photoNames: groups.flatMap(({ rows }) => rows.flat()) }
 }
 
 // Create city pages programmatically
@@ -175,27 +261,31 @@ exports.createPages = async ({ actions, reporter }) => {
     {
       plPath: '/services/custom-fences/',
       enPath: '/en/services/custom-fences/',
-      component: path.resolve('./src/pages/services/custom-fences.js')
+      service: 'fences',
+      component: path.resolve('./src/templates/services/custom-fences.js')
     },
     {
       plPath: '/services/custom-gates/',
       enPath: '/en/services/custom-gates/',
-      component: path.resolve('./src/pages/services/custom-gates.js')
+      service: 'gates',
+      component: path.resolve('./src/templates/services/custom-gates.js')
     },
     {
       plPath: '/services/custom-railings/',
       enPath: '/en/services/custom-railings/',
-      component: path.resolve('./src/pages/services/custom-railings.js')
+      service: 'railings',
+      component: path.resolve('./src/templates/services/custom-railings.js')
     }
   ]
   
-  servicePages.forEach(({ plPath, enPath, component }) => {
+  servicePages.forEach(({ plPath, enPath, service, component }) => {
     // Create Polish version (without /pl/ prefix)
     console.log(`[gatsby-node] Creating Polish service page: ${plPath}`)
     createPage({
       path: plPath,
       component,
       context: {
+        ...getServiceGuide(service, 'pl', reporter),
         language: 'pl',
         i18n: {
           language: 'pl',
@@ -216,6 +306,7 @@ exports.createPages = async ({ actions, reporter }) => {
       path: enPath,
       component,
       context: {
+        ...getServiceGuide(service, 'en', reporter),
         language: 'en',
         i18n: {
           language: 'en',
@@ -258,6 +349,7 @@ exports.createPages = async ({ actions, reporter }) => {
     { id: 'balustrades', slug: 'wrought-iron-railings', imagePrefix: 'balu', imageDir: 'balustrades' },
     { id: 'fences', slug: 'wrought-iron-fences', imagePrefix: 'ogrodz', imageDir: 'fences' },
   ]
+  validateGalleryGroups(galleryCategories, reporter)
 
   galleryCategories.forEach(category => {
     const plPath = `/gallery/${category.slug}/`
@@ -269,8 +361,7 @@ exports.createPages = async ({ actions, reporter }) => {
       component: galleryCategoryTemplate,
       context: {
         category: category.id,
-        categorySlug: category.slug,
-        photoPattern: `/^gallery/(${category.imageDir}/|${category.imagePrefix})/`,
+        ...getGalleryContent(category.id, 'pl'),
         language: 'pl',
         i18n: {
           language: 'pl',
@@ -290,8 +381,7 @@ exports.createPages = async ({ actions, reporter }) => {
       component: galleryCategoryTemplate,
       context: {
         category: category.id,
-        categorySlug: category.slug,
-        photoPattern: `/^gallery/(${category.imageDir}/|${category.imagePrefix})/`,
+        ...getGalleryContent(category.id, 'en'),
         language: 'en',
         i18n: {
           language: 'en',

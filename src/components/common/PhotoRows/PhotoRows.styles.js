@@ -14,9 +14,9 @@ const openEnd = css`
 
 // On a slow phone the photos further down would hold up the first ones. The
 // boxes keep their size, so nothing moves when the photos come in.
-const firstPhotosOnly = css`
+const firstPhotosOnly = count => css`
   @media (scripting: enabled) {
-    > li:nth-of-type(n + 7) {
+    > li:nth-of-type(n + ${count + 1}) {
       content-visibility: hidden;
     }
   }
@@ -34,7 +34,7 @@ export const Rows = styled.ul`
   margin: 0;
   padding: 0;
   ${({ $isOpenEnded }) => $isOpenEnded && openEnd}
-  ${({ $isLoading }) => $isLoading && firstPhotosOnly}
+  ${({ $isLoading, $first }) => $isLoading && firstPhotosOnly($first)}
 
   ${FORGE_MEDIA.tablet} {
     --row-height: 27.5vw;

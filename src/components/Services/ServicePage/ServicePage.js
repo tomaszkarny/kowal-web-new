@@ -14,6 +14,7 @@ import {
 } from 'components/Cities/styles'
 import { ContactBlock, CONTACT_ANCHOR } from 'components/Contact/ContactBlock'
 import { Layout } from 'components/Layout/Layout'
+import { ServiceGuide } from 'components/Services/ServiceGuide'
 import { FactList } from 'components/common/FactList'
 import { LinkRow } from 'components/common/LinkRow'
 import { HeroActions, PageHero } from 'components/common/PageHero'
@@ -46,6 +47,8 @@ const SERVICES = {
  * @param {string} [heroFocus] - `focus` of the PageHero
  * @param {Object[]} photos - File nodes with the GalleryPhoto fragment
  * @param {number[]} photoRows - Number of photos in each row
+ * @param {Object} guide - From src/data/serviceGuides, in one language
+ * @param {Object[]} guidePhotos - File nodes for the ServiceGuide
  * @param {boolean} [hasProcess] - Whether services.json describes the order
  */
 export function ServicePage({
@@ -54,6 +57,8 @@ export function ServicePage({
   heroFocus,
   photos,
   photoRows,
+  guide,
+  guidePhotos,
   hasProcess = true,
   children,
 }) {
@@ -119,7 +124,9 @@ export function ServicePage({
         </CityContainer>
       </CitySection>
 
-      <CitySection $bg={FORGE_COLORS.sectionBg}>
+      <ServiceGuide guide={guide} photos={guidePhotos} />
+
+      <CitySection>
         <SplitContainer>
           <CityTitle $mb="0">{text('faq.title')}</CityTitle>
           <QuestionList items={list('faq.items')} />

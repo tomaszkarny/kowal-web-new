@@ -17,16 +17,19 @@
       "classic": {
         "title": "Classic",
         "text": "Spearheads, arches and scrolls in a traditional layout. They suit historic buildings and classic houses.",
+        "link": "Photos of classic fences",
         "alt": "Classic fence panel with an arch, spearheads and scrolls on a brick wall"
       },
       "modern": {
         "title": "Modern",
         "text": "Straight bars and a geometric rhythm, no ornament. For contemporary architecture.",
+        "link": "Photos of modern fences",
         "alt": "Fence of straight bars between brick posts"
       },
       "decorative": {
         "title": "Decorative",
         "text": "Plant, animal or abstract motifs, forged by hand.",
+        "link": "Photos of decorative fences",
         "alt": "Decorative fence panel with scrolls and forged leaves between brick posts"
       }
     },
@@ -145,7 +148,8 @@
             "title": "Motor",
             "text": "Nice, FAAC or BFT"
           }
-        ]
+        ],
+        "link": "Photos of double-leaf gates"
       },
       "sliding": {
         "title": "Sliding gates",
@@ -164,7 +168,8 @@
             "title": "Motor",
             "text": "quiet, with photocells"
           }
-        ]
+        ],
+        "link": "Photos of sliding gates"
       }
     },
     "styles": {
@@ -177,11 +182,13 @@
       "modern": {
         "title": "Modern",
         "text": "Straight bars and geometric divisions. They look good next to contemporary architecture.",
+        "link": "Photos of modern gates",
         "alt": "Gate of straight bars in wide riveted frames"
       },
       "artNouveau": {
         "title": "Art Nouveau",
         "text": "Plant motifs and flowing, organic lines. We forge every leaf and every reed by hand.",
+        "link": "Photos of gates with plant motifs",
         "alt": "Gate of forged reeds and bulrushes in front of a house"
       }
     },
@@ -258,27 +265,41 @@
       "staircase": {
         "title": "Staircase",
         "text": "Railings with handrails for whole staircases, comfortable and safe.",
+        "link": "Photos of stair railings",
         "alt": "Forged railing of a winding staircase in a living room"
       },
       "balcony": {
         "title": "Balcony",
         "text": "We match the pattern to the facade of the building.",
+        "link": "Photos of balcony railings",
         "alt": "Curved balcony railing with scrolls"
       },
       "interior": {
         "title": "Interior",
         "text": "For stairs, mezzanines and galleries.",
+        "link": "Photos of mezzanine railings",
         "alt": "Gallery railing inside a house, with scrolls and a wooden handrail"
       },
       "exterior": {
         "title": "Exterior",
         "text": "For terraces and stairs in front of the house. Weather-resistant.",
-        "alt": "Terrace railing with vertical bars and decorative scrolls"
+        "link": "Photos of outdoor railings",
+        "alt": "Entrance stair railing of forged reeds and bulrushes"
       }
     },
     "safety": {
       "title": "Safe height and spacing",
-      "text": "The railing is at least 110 cm high and the gaps between balusters are 12 cm at most. If there are small children at home, we can add further protection.",
+      "text": "The smallest dimensions allowed depend on the building. Those in the drawing apply to blocks of flats and public buildings in Poland, but we recommend them at home as well, especially with small children.",
+      "facts": [
+        {
+          "title": "Single-family house",
+          "text": "at least 90 cm high, the gaps are not regulated"
+        },
+        {
+          "title": "Block of flats or public building",
+          "text": "at least 110 cm high, gaps of up to 12 cm"
+        }
+      ],
       "height": "min. 110 cm",
       "gap": "max. 12 cm",
       "drawing": "Drawing of a stair railing: at least 110 cm high, gaps between balusters 12 cm at most"

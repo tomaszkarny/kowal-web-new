@@ -15,13 +15,15 @@ import { WEBSITE_URL } from 'consts/contactDetails'
 import servicesPL from '../../../locales/pl/services.json'
 import servicesEN from '../../../locales/en/services.json'
 
-function CustomFencesPage({ data }) {
+function CustomFencesPage({ data, pageContext }) {
   return (
     <ServicePage
       service="fences"
       hero={data.hero}
       heroFocus="25%"
       photos={data.photos.nodes}
+      guide={pageContext.guide}
+      guidePhotos={data.guidePhotos.nodes}
       photoRows={[2, 2]}
     >
       <FenceTypes photos={data} />
@@ -93,7 +95,7 @@ export function Head({ location, pageContext }) {
 }
 
 export const query = graphql`
-  query ($language: String!) {
+  query ($language: String!, $guideImages: [String]!) {
     hero: file(relativePath: { eq: "cities/hero-fences.png" }) {
       childImageSharp {
         ...PageHeroPhoto
@@ -129,6 +131,19 @@ export const query = graphql`
     ) {
       nodes {
         ...GalleryPhoto
+      }
+    }
+    guidePhotos: allFile(
+      filter: {
+        sourceInstanceName: { eq: "images" }
+        relativePath: { in: $guideImages }
+      }
+    ) {
+      nodes {
+        relativePath
+        childImageSharp {
+          ...TopicPhoto
+        }
       }
     }
     locales: allLocale(filter: { language: { eq: $language } }) {
