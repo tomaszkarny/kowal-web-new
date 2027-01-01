@@ -43,7 +43,7 @@ module.exports = {
         alt: 'Balustrada schodów wejściowych z kutymi trawami i pałkami wodnymi',
         heading: 'Dom, który pół roku stoi pusty',
         paragraphs: [
-          'Przy domu sezonowym nikt nie ogląda balustrady co tydzień, więc zabezpieczenie musi wytrzymać bez doglądania. Ocynk ogniowy i farba proszkowa dobrze znoszą wilgoć znad wody.',
+          'Przy domu sezonowym nikt nie ogląda balustrady co tydzień, więc zabezpieczenie musi wytrzymać bez doglądania. Warto wtedy zamówić pod farbę cynkowanie ogniowe, bo cynk dobrze znosi wilgoć znad wody.',
           'Latem na realizację czeka się dłużej. Jeśli brama ma być gotowa przed sezonem, odezwij się zimą lub wczesną wiosną.',
         ],
       },
@@ -112,7 +112,7 @@ module.exports = {
         alt: 'Entrance stair railing with forged grasses and bulrushes',
         heading: 'A house that stands empty half the year',
         paragraphs: [
-          'Nobody inspects the railing of a holiday home every week, so its protection has to last without attention. Hot-dip galvanising and powder coating cope well with moisture from the water.',
+          'Nobody inspects the railing of a holiday home every week, so its protection has to last without attention. Here it is worth ordering hot-dip galvanising under the paint, because zinc copes well with moisture from the water.',
           'Orders take longer in summer. If the gate has to be ready before the season, get in touch in winter or early spring.',
         ],
       },

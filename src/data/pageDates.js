@@ -7,7 +7,15 @@ const LAST_SITE_WIDE_CHANGE = '2026-12-31'
 
 // Polish paths; the English version of a page shares its date
 const CHANGED_LATER = {
-  // '/cities/bialystok/': '2027-01-15',
+  '/': '2027-01-02',
+  '/cities/augustow/': '2027-01-02',
+  '/cities/suwalki/': '2027-01-02',
+  '/contact/': '2027-01-02',
+  '/faq/': '2027-01-02',
+  '/gallery/wrought-iron-fences/': '2027-01-02',
+  '/services/custom-fences/': '2027-01-02',
+  '/services/custom-gates/': '2027-01-02',
+  '/services/custom-railings/': '2027-01-02',
 }
 
 const getPageDate = polishPath =>

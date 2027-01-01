@@ -3,7 +3,7 @@ module.exports = {
     seo: {
       title: 'Kowal Suwałki – bramy, ogrodzenia i balustrady kute | Karny',
       description:
-        'Kute bramy i ogrodzenia na suwalską zimę: ocynk, malowanie proszkowe, bramy przesuwne bez szyny w podjeździe. Bezpłatna wycena: 604 253 145',
+        'Kute bramy i ogrodzenia na suwalską zimę: malowanie proszkowe, ocynk na życzenie, bramy przesuwne bez szyny w podjeździe. Wycena: 604 253 145',
     },
     hero: {
       title: 'Bramy i ogrodzenia kute w Suwałkach',
@@ -43,7 +43,7 @@ module.exports = {
         alt: 'Nowoczesna balustrada schodów zewnętrznych z ozdobnie wygiętymi prętami',
         heading: 'Cynk pod farbą',
         paragraphs: [
-          'Elementy na zewnątrz możemy ocynkować ogniowo, a potem pomalować proszkowo. Cynk chroni stal także tam, gdzie farba się zarysuje.',
+          'Elementy na zewnątrz malujemy proszkowo, a na życzenie najpierw cynkujemy ogniowo. Cynk chroni stal także tam, gdzie farba się zarysuje.',
           'To ważne zwłaszcza przy schodach wejściowych, bo zimą balustrada styka się tam z solą i piaskiem.',
         ],
       },
@@ -72,7 +72,7 @@ module.exports = {
     seo: {
       title: 'Blacksmith Suwałki – Iron Gates, Fences & Railings | Karny',
       description:
-        'Wrought iron gates and fences for Suwałki winters: galvanising, powder coating, sliding gates without a ground rail. Quote: +48 604 253 145',
+        'Wrought iron gates and fences for Suwałki winters: powder coating, galvanising on request, sliding gates without a ground rail. Quote: +48 604 253 145',
     },
     hero: {
       title: 'Wrought iron gates and fences in Suwałki',
@@ -112,7 +112,7 @@ module.exports = {
         alt: 'Modern outdoor stair railing with decoratively bent bars',
         heading: 'Zinc under the paint',
         paragraphs: [
-          'Outdoor pieces can be hot-dip galvanised and then powder coated. Zinc protects the steel even where the paint gets scratched.',
+          'We powder coat outdoor pieces and, on request, hot-dip galvanise them first. Zinc protects the steel even where the paint gets scratched.',
           'This matters most by the entrance stairs, where the railing meets salt and grit all winter.',
         ],
       },

@@ -80,6 +80,7 @@ This is a multilingual (PL/EN) Gatsby static site for an artistic blacksmithing 
 6. **Data Management**:
    - City data centralized in `src/data/cities.js`
    - City page texts, FAQ, SEO titles and photo choices (PL/EN) live in `src/data/cityContent/{city}.js`, not in `locales/`; the build fails when a text or photo is missing
+   - Powder coating is the standard finish. Hot-dip galvanising is done only on request, so no text may present it as standard or call a product galvanised
    - Distance calculations in `src/utils/cityDistanceCalculator.js`
    - The workshop delivers and installs throughout Poland and also delivers abroad. The cities are only examples: texts must not suggest that nobody else is served. No prices on the site, delivery rates included: every order is quoted individually. `/cities/` (menu: "Transport") is the page about delivery
    - Translation files in `locales/[lang]/*.json`
