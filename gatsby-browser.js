@@ -101,20 +101,3 @@ exports.onRouteUpdate = ({ location, prevLocation }) => {
     document.body.focus();
   }
 };
-
-// Improve page transitions by preserving i18next context between route changes
-exports.shouldUpdateScroll = ({ routerProps: { location }, prevRouterProps }) => {
-  // Prevent unnecessary scrolling during translation-related page updates
-  // Return false if transition is only due to language change
-  if (window.location.search.includes('i18n=')) {
-    return false;
-  }
-
-  // If it's a new page navigation (not just a hash change), scroll to top
-  if (prevRouterProps && location.pathname !== prevRouterProps.location.pathname) {
-    window.scrollTo(0, 0);
-    return false; // We've handled scrolling manually
-  }
-
-  return true; // Let Gatsby handle other scroll updates
-};
